@@ -1,0 +1,725 @@
+{
+  "date": "2026-12-05",
+  "items": [
+    {
+      "category": "财经",
+      "source": "华尔街日报-市场",
+      "original_link": "https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main",
+      "title_cn": "中国DeepSeek引发AI股广泛抛售，市场震荡",
+      "title_en": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
+      "summary_cn": "中国AI公司DeepSeek的突破性进展引发全球AI概念股广泛抛售，市场担忧技术竞争格局生变。本文深入分析抛售背后的逻辑：DeepSeek以低成本实现高性能，可能颠覆现有AI商业模式，促使投资者重新评估科技巨头估值。值得看的是，这场震荡不仅反映短期情绪，更揭示AI产业从资本密集向效率驱动转型的潜在趋势，对长期投资布局具有警示意义。",
+      "summary_en": "The breakthrough progress of Chinese AI company DeepSeek triggered a broad sell-off in global AI-related stocks, with markets worried about a shift in the competitive landscape. This article analyzes the logic behind the rout: DeepSeek achieves high performance at low cost, potentially disrupting existing AI business models and prompting investors to reassess tech giant valuations. Worth reading because the turmoil reflects not just short-term sentiment but also a potential shift in the AI industry from capital-intensive to efficiency-driven, offering cautionary insights for long-term investment strategies."
+    },
+    {
+      "category": "财经",
+      "source": "华尔街日报-市场",
+      "original_link": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main",
+      "title_cn": "Comex黄金与白银期货收低",
+      "title_en": "Comex Gold, Silver Settle Lower",
+      "summary_cn": "Comex黄金和白银期货周三收低，受美元走强及美联储降息预期降温打压。金价从近期高位回落，白银跌幅更大，反映市场对工业需求前景的担忧。值得关注的是，尽管短期回调，地缘政治风险和央行购金仍为金价提供支撑，投资者需留意本周晚些时候的通胀数据以判断下一步走势。",
+      "summary_en": "Comex gold and silver futures settled lower on Wednesday, pressured by a stronger dollar and fading expectations of Federal Reserve rate cuts. Gold pulled back from recent highs, while silver fell more sharply, reflecting concerns over industrial demand prospects. Notably, despite the short-term correction, geopolitical risks and central bank buying continue to support gold prices. Investors should watch inflation data later this week for further direction."
+    },
+    {
+      "category": "财经",
+      "source": "华尔街日报-市场",
+      "original_link": "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main",
+      "title_cn": "DeepSeek 撼动不了美国 AI 巨头",
+      "title_en": "DeepSeek Won't Sink U.S. AI Titans",
+      "summary_cn": "本文深入剖析了 DeepSeek 的崛起是否真正威胁美国 AI 巨头。作者指出，尽管 DeepSeek 在成本效率和模型性能上令人瞩目，但其开源模式、算力限制及生态短板使其难以撼动微软、谷歌、Meta 等巨头在基础设施、商业化与生态闭环上的深厚护城河。文章提醒投资者避免过度反应，值得一读以厘清竞争格局与投资逻辑。",
+      "summary_en": "This article examines whether DeepSeek's rise truly threatens U.S. AI titans. The author argues that despite DeepSeek's impressive cost efficiency and model performance, its open-source model, compute constraints, and ecosystem gaps make it difficult to challenge the deep moats of giants like Microsoft, Google, and Meta in infrastructure, commercialization, and closed-loop ecosystems. It cautions investors against overreaction and is worth reading to clarify the competitive landscape and investment logic."
+    },
+    {
+      "category": "财经",
+      "source": "华尔街日报-市场",
+      "original_link": "https://www.wsj.com/articles/financial-services-roundup-market-talk-94f52cba?mod=rss_markets_main",
+      "title_cn": "金融服务市场综述：市场动态与观点",
+      "title_en": "Financial Services Roundup: Market Talk",
+      "summary_cn": "该综述汇集了金融服务领域的最新市场动态与专家观点，涵盖银行、保险、资产管理等细分行业。内容聚焦于利率变化、监管政策、并购活动及企业财报等关键议题，为投资者提供及时的市场情绪与趋势洞察。通过梳理多家机构的分析评论，帮助读者快速把握金融板块的短期波动与长期结构性变化，是跟踪行业热点、辅助决策的实用参考。",
+      "summary_en": "This roundup gathers the latest market developments and expert commentary in the financial services sector, covering banking, insurance, and asset management. It focuses on key topics such as interest rate changes, regulatory policies, M&A activities, and corporate earnings, offering investors timely insights into market sentiment and trends. By synthesizing analyses from multiple institutions, it helps readers quickly grasp short-term fluctuations and long-term structural shifts in the financial sector, serving as a practical reference for tracking industry hotspots and supporting decision-making."
+    },
+    {
+      "category": "财经",
+      "source": "华尔街日报-市场",
+      "original_link": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main",
+      "title_cn": "美哥关税争端推动阿拉比卡咖啡价格创历史新高",
+      "title_en": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
+      "summary_cn": "阿拉比卡咖啡价格因美国与哥伦比亚之间的关税争端而飙升至历史新高。这场贸易摩擦直接冲击了全球咖啡供应链，导致市场对供应短缺的担忧加剧。对于投资者和消费者而言，此举不仅推高了咖啡期货价格，还可能传导至终端零售市场，值得密切关注后续谈判进展及对通胀的潜在影响。",
+      "summary_en": "Arabica coffee prices have surged to a record high due to a tariff dispute between the U.S. and Colombia. This trade friction directly disrupts the global coffee supply chain, intensifying market concerns over shortages. For investors and consumers, it not only drives up coffee futures but may also pass through to retail prices, making it worth closely watching the negotiations and potential inflationary impact."
+    },
+    {
+      "category": "财经",
+      "source": "华尔街日报-市场",
+      "original_link": "https://www.wsj.com/articles/safe-haven-currencies-strengthen-amid-fears-over-global-tariffs-9964e17a?mod=rss_markets_main",
+      "title_cn": "DeepSeek消息提振避险需求，瑞郎与日元走强",
+      "title_en": "Swiss franc, Japanese yen Rise as DeepSeek News Boosts Safe Havens",
+      "summary_cn": "DeepSeek相关消息引发市场避险情绪升温，推动瑞士法郎和日元等传统避险货币走高。这一动向值得关注，因为它反映出投资者对科技领域不确定性及潜在风险溢出的担忧，可能预示资金正从风险资产向安全资产转移，对汇率和全球资本流动产生连锁影响。",
+      "summary_en": "News related to DeepSeek has heightened market risk aversion, driving traditional safe-haven currencies such as the Swiss franc and Japanese yen higher. This development is noteworthy because it reflects investor concerns over uncertainties in the tech sector and potential risk spillovers, potentially signaling a shift from risk assets to safe havens with knock-on effects on exchange rates and global capital flows."
+    },
+    {
+      "category": "财经",
+      "source": "华尔街日报-市场",
+      "original_link": "https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main",
+      "title_cn": "天气预报变化致天然气价格下跌",
+      "title_en": "Natural Gas Falls on Shifting Weather Forecasts",
+      "summary_cn": "近期天然气价格因天气预报调整而出现下跌，市场对取暖需求预期的变化成为主要推手。天气模型显示未来气温可能高于此前预测，削弱了天然气消费前景，导致期货价格承压。这一波动凸显了天气因素在能源市场中的关键作用，也提醒投资者关注短期气候数据对价格的影响。值得关注的是，此次下跌是否意味着趋势反转，还是仅为短期调整，将取决于后续库存数据和实际天气演变。",
+      "summary_en": "Natural gas prices recently fell due to shifting weather forecasts, with changes in heating demand expectations being the main driver. Weather models indicate temperatures may be higher than previously predicted, weakening the outlook for natural gas consumption and putting pressure on futures prices. This volatility highlights the critical role of weather factors in energy markets and reminds investors to monitor short-term climate data for price impacts. It is worth noting whether this decline signals a trend reversal or just a short-term adjustment, which will depend on upcoming inventory data and actual weather developments."
+    },
+    {
+      "category": "财经",
+      "source": "华尔街日报-市场",
+      "original_link": "https://www.wsj.com/articles/building-products-distributor-qxo-launching-hostile-bid-for-beacon-de024410?mod=rss_markets_main",
+      "title_cn": "建材分销商QXO对Beacon发起敌意收购",
+      "title_en": "Building-Products Distributor QXO Launches Hostile Bid for Beacon",
+      "summary_cn": "建材分销商QXO对同业Beacon发起敌意收购，此举可能重塑行业竞争格局。值得关注的是，敌意收购在建材分销领域较为罕见，反映出QXO急于扩张市场份额的战略意图，同时可能引发行业整合浪潮，投资者需关注Beacon的防御策略及监管审批风险。",
+      "summary_en": "Building-products distributor QXO has launched a hostile bid for peer Beacon, a move that could reshape the industry's competitive landscape. Notably, hostile takeovers are rare in the building-products distribution sector, reflecting QXO's strategic urgency to expand market share. This could trigger a wave of industry consolidation, and investors should watch Beacon's defensive strategy and regulatory approval risks."
+    },
+    {
+      "category": "财经",
+      "source": "CNBC-财经",
+      "original_link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
+      "title_cn": "黄仁勋国会作证后，离开英伟达的可能性再度上升",
+      "title_en": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
+      "summary_cn": "英伟达CEO黄仁勋在国会作证时，因与前Megaspeed高管Alice Huang的关系而遭到两党议员的严厉质询。这一事件再次引发外界对黄仁勋可能离开英伟达的猜测。作为全球AI芯片龙头企业的掌舵人，黄仁勋的去留不仅关乎公司命运，更牵动整个科技与财经界的神经。国会质询的激烈程度暗示监管压力升级，投资者需关注此事对英伟达治理结构及股价的潜在影响。",
+      "summary_en": "Nvidia CEO Jensen Huang faced tough questions from lawmakers on both sides of the aisle during congressional testimony over his relationship with former Megaspeed executive Alice Huang. The episode has reignited speculation that Huang might depart Nvidia. As the head of the world's leading AI chip company, Huang's fate affects not only the company but also the broader tech and financial markets. The intensity of the congressional scrutiny signals rising regulatory pressure, and investors should watch for potential impacts on Nvidia's governance and stock price."
+    },
+    {
+      "category": "财经",
+      "source": "CNBC-财经",
+      "original_link": "https://www.cnbc.com/2026/12/04/china-golf-course-shutdown.html",
+      "title_cn": "中国顶级高尔夫球场突遭关停，整治规模空前",
+      "title_en": "Top Chinese golf courses shut abruptly in 'biggest scale' crackdown",
+      "summary_cn": "北京长期对高尔夫运动持矛盾态度：既想培养国际冠军，又严控球场开发。此次突袭式关停顶级球场，规模号称史上最大，凸显政策风向突变。值得关注的是，这不仅是环保或土地整治的延续，更可能预示体育产业监管逻辑的深层调整，对投资者、高尔夫从业者及体育政策观察者具有重要信号意义。",
+      "summary_en": "Beijing has long held a contradictory stance on golf: seeking to cultivate international champions while strictly curbing course development. The abrupt closure of top courses, described as the largest-scale crackdown to date, highlights a sudden policy shift. This is worth watching not merely as an extension of environmental or land-use rectification, but as a potential signal of deeper changes in the regulatory logic of the sports industry—carrying significant implications for investors, golf operators, and sports policy observers."
+    },
+    {
+      "category": "财经",
+      "source": "CNBC-财经",
+      "original_link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+      "title_cn": "机器人初创公司Foundation CEO因460万美元贷款纠纷解雇联合创始人Mike LeBlanc",
+      "title_en": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+      "summary_cn": "据CNBC消息，机器人初创公司Foundation的CEO Sankaet Pathak在联合创始人Mike LeBlanc催促其偿还公司借给Pathak的460万美元贷款后，解雇了LeBlanc。这一事件凸显了初创公司内部治理与财务透明度的风险，值得关注的是高管个人借款与公司资金混同可能引发的冲突，以及其对团队稳定性和投资者信心的潜在影响。",
+      "summary_en": "According to CNBC sources, Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup had made to Pathak. This incident highlights risks in startup governance and financial transparency, particularly the conflicts arising from commingling personal loans with company funds and the potential impact on team stability and investor confidence."
+    },
+    {
+      "category": "财经",
+      "source": "CNBC-财经",
+      "original_link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+      "title_cn": "美国监管机构拟收紧预测市场激励计划与营销行为",
+      "title_en": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+      "summary_cn": "美国商品期货交易委员会（CFTC）最新举措旨在约束预测市场的激励计划与营销行为，尽管该机构同时表态支持行业增长。这一矛盾姿态值得关注：它揭示了监管层在鼓励金融创新与防范消费者风险之间的艰难平衡。对于预测市场参与者而言，合规成本可能上升，营销策略需调整；对于观察者，这反映了新兴金融业态在监管夹缝中求发展的典型困境。",
+      "summary_en": "The Commodity Futures Trading Commission's latest move aims to curb incentive programs and marketing practices in prediction markets, even as it voices support for the industry's growth. This contradictory stance is noteworthy: it reveals regulators' difficult balance between encouraging financial innovation and preventing consumer risks. For prediction market participants, compliance costs may rise and marketing strategies need adjustment; for observers, it reflects the typical dilemma of emerging financial formats seeking development within regulatory constraints."
+    },
+    {
+      "category": "财经",
+      "source": "CNBC-财经",
+      "original_link": "https://www.cnbc.com/2026/12/03/gold-jumps-2percent-as-bitcoin-slides-on-latest-encryption-panic-.html",
+      "title_cn": "黄金大涨近3% 比特币因加密安全恐慌下挫",
+      "title_en": "Gold jumps almost 3% as bitcoin slides on latest encryption panic",
+      "summary_cn": "周四黄金强势上涨近3%，而比特币则因投资者对加密系统安全风险的新警告而走低。这一背离凸显市场避险情绪升温：当数字资产面临技术信任危机时，资金正加速回流传统避险资产。值得关注的是，加密安全问题再度成为触发比特币抛售的导火索，投资者需警惕此类恐慌对加密市场的持续冲击，以及黄金作为替代避险工具的短期吸引力。",
+      "summary_en": "Gold rallied nearly 3% on Thursday while bitcoin slid as investors weighed fresh warnings about security risks surrounding encryption systems. The divergence highlights rising risk aversion: as digital assets face a technical trust crisis, capital is accelerating back into traditional safe havens. Notably, encryption security concerns have once again triggered bitcoin selling, and investors should watch for the sustained impact of such panic on crypto markets and gold's short-term appeal as an alternative hedge."
+    },
+    {
+      "category": "财经",
+      "source": "CNBC-财经",
+      "original_link": "https://www.cnbc.com/2026/12/03/trump-media-coinbase-blockchain-crypto-loans.html",
+      "title_cn": "加密政治金主向特朗普媒体提供4.5亿美元贷款以助其偿还债务",
+      "title_en": "Major crypto political donors lend Trump Media $450 million to help repay debt",
+      "summary_cn": "Coinbase与Blockchain.com通过关联方向特朗普媒体合计提供4.5亿美元贷款，用于偿还其比特币押注相关债务。此举值得关注：一方面，加密行业头部企业以贷款形式深度介入特朗普媒体财务，凸显政治捐款之外的利益绑定新形态；另一方面，特朗普媒体此前高调押注比特币，如今需依赖加密金主纾困，折射出其财务脆弱性与加密政治资金流动的复杂关联。",
+      "summary_en": "Coinbase and Blockchain.com, through affiliates, have collectively lent Trump Media $450 million to help repay debt tied to its bitcoin bet. This is noteworthy because it shows leading crypto firms deepening their financial entanglement with Trump Media beyond political donations, while Trump Media's need for a crypto-funded bailout highlights its financial fragility and the complex flows of crypto political money."
+    },
+    {
+      "category": "财经",
+      "source": "CNBC-财经",
+      "original_link": "https://www.cnbc.com/2026/12/03/bitcoin-vs-ai-inside-the-high-stakes-competition-for-capital.html",
+      "title_cn": "比特币与AI：资本争夺战的内幕",
+      "title_en": "Bitcoin vs. AI: Inside the high-stakes competition for capital",
+      "summary_cn": "比特币最新熊市可能反映了华尔街更深层的动态：资本正加速从加密货币流向人工智能领域。本文深入剖析这场高风险的资本争夺战，揭示两大热门赛道对有限资金的竞争如何重塑市场格局。值得一看，因为它解释了比特币疲软背后的结构性原因，而非仅仅归咎于市场周期。",
+      "summary_en": "Bitcoin's latest bear market may reflect a broader dynamic on Wall Street: capital is accelerating its flow from cryptocurrencies to artificial intelligence. This article delves into the high-stakes competition for capital between these two hot sectors and how the rivalry for limited funds is reshaping the market landscape. It's worth reading because it explains the structural reasons behind Bitcoin's weakness, rather than merely attributing it to market cycles."
+    },
+    {
+      "category": "财经",
+      "source": "CNBC-财经",
+      "original_link": "https://www.cnbc.com/2026/12/01/warren-buffett-dies-at-age-96.html",
+      "title_cn": "投资巨擘沃伦·巴菲特逝世，享年96岁",
+      "title_en": "Warren Buffett, the billionaire sage of investing, dies at age 96",
+      "summary_cn": "沃伦·巴菲特以亲和力与慈善精神成为全球最富有、最受尊敬的投资人之一。他的逝世标志着一个时代的终结。本文回顾其传奇生涯与投资哲学，揭示他如何通过长期价值投资影响全球金融市场，并留下深远的慈善遗产。值得一读，以理解这位“奥马哈先知”的非凡影响力。",
+      "summary_en": "Warren Buffett, known for his affability and philanthropy, became one of the world's richest and most respected investors. His death marks the end of an era. This article reviews his legendary career and investment philosophy, revealing how he influenced global financial markets through long-term value investing and left a profound philanthropic legacy. A worthwhile read to understand the extraordinary impact of the 'Oracle of Omaha'."
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/articles/2026-12-05/china-highway-tunnel-fire-kills-22-in-fujian-province-cctv-says",
+      "title_cn": "福建高速隧道货车起火致26死，央视报道",
+      "title_en": "China Highway Tunnel Fire Kills 26 in Fujian, CCTV Reports",
+      "summary_cn": "福建一高速公路隧道内货车起火，导致后方车辆被困，至少26人死亡。事故暴露隧道火灾救援难题与车辆追尾风险，凸显高速公路隧道安全管理的紧迫性。值得关注的是，此类事故往往因浓烟和逃生通道不足造成重大伤亡，需反思隧道消防设施与应急响应机制。",
+      "summary_en": "A truck fire inside a highway tunnel in Fujian trapped vehicles behind it, killing at least 26 people. The accident highlights the challenges of tunnel fire rescue and rear-end collision risks, underscoring the urgency of highway tunnel safety management. Such incidents often cause heavy casualties due to dense smoke and inadequate escape routes, prompting reflection on tunnel firefighting facilities and emergency response mechanisms."
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/articles/2026-12-05/bofa-s-kiremidjian-sees-miami-finance-growth-filling-new-towers",
+      "title_cn": "美银高管Kiremidjian：迈阿密金融业增长将填满新摩天大楼",
+      "title_en": "BofA’s Kiremidjian Sees Miami Finance Growth Filling New Towers",
+      "summary_cn": "美国银行高管Kiremidjian指出，疫情后迈阿密吸引了对冲基金、资产管理公司等金融机构的快速聚集，这一增长趋势将在未来数年持续，并足以填满新建的办公大楼。该观点值得关注，因为它来自一线金融巨头的高管，直接印证了迈阿密作为新兴金融中心的崛起并非短期现象，而是结构性迁移，对房地产、就业和区域经济格局具有重要指示意义。",
+      "summary_en": "A top Bank of America executive, Kiremidjian, notes that Miami’s rapid post-pandemic growth—attracting hedge funds, asset managers, and other financial firms—is set to continue in the coming years and will be enough to fill newly built office towers. This insight matters because it comes from a senior leader at a major financial institution, directly confirming that Miami’s rise as an emerging finance hub is not a short-term trend but a structural shift, with significant implications for real estate, employment, and the regional economic landscape."
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/articles/2026-12-04/nvidia-to-delay-sec-report-in-wake-of-jensen-huang-scandal",
+      "title_cn": "英伟达推迟SEC季报披露，内部管控重大缺陷令黄仁勋危机再添变数",
+      "title_en": "Nvidia Delays SEC Report, Adding New Dimension to Huang Scandal",
+      "summary_cn": "英伟达因担忧内部控制存在“重大缺陷”而推迟备受期待的季报文件，这一意外举动将围绕CEO黄仁勋的危机推向新高度。值得关注的是，内部控制问题可能动摇投资者对财报真实性的信心，叠加管理层动荡，英伟达的治理风险正从个案演变为系统性隐忧。",
+      "summary_en": "Nvidia Corp. delayed a long-awaited quarterly filing over concerns about 'material weaknesses' in its internal controls, widening the crisis surrounding embattled Chief Executive Officer Jensen Huang. The move is noteworthy because internal control issues could undermine investor confidence in the accuracy of financial statements, and combined with management turmoil, Nvidia's governance risks are escalating from an isolated case to a systemic concern."
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/videos/2026-12-05/wall-street-week-jensen-s-second-term-housing-paradox-video",
+      "title_cn": "华尔街一周 | 黄仁勋第二任期风波、丹佛住房悖论与巴菲特持久教诲",
+      "title_en": "Wall Street Week | Jensen's Second Term, Denver Housing Paradox, Buffett's Lasting Lessons",
+      "summary_cn": "本期 Bloomberg《华尔街一周》聚焦三大看点：前 IBM CEO 与 IPO 顾问解析黄仁勋争议对英伟达、待上市科技公司及公司治理的连锁影响；一只持有 Anthropic 和货运铁路股权的万亿美元主权基金，揭示耐心资本的差异化玩法；丹佛免费市场租金低于补贴住房时，保障性住房将何去何从？此外，Brian Moynihan 与 Irv Blumkin 通过塑造巴菲特投资哲学的关键交易，回顾其持久遗产。洞察监管、资本与市场逻辑的交叉点，值得关注。",
+      "summary_en": "This week's Bloomberg Wall Street Week focuses on three key stories: former IBM CEO Sam Palmisano and IPO adviser Lise Buyer discuss the implications of the Jensen Huang controversy for Nvidia, tech companies preparing to go public, and corporate governance broadly; a $1 trillion sovereign wealth fund holding stakes in Anthropic and a freight railroad shows why patient capital plays a different game; and what happens to affordable housing when the free market offers lower rents than subsidized alternatives? Later, Brian Moynihan and Irv Blumkin remember Warren Buffett through the deals that defined his investment philosophy. An insightful look at the intersection of regulation, capital, and market logic."
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/articles/2026-12-04/bitcoin-slides-below-50-000-on-ai-driven-encryption-fears",
+      "title_cn": "AI驱动加密恐慌：比特币跌破4.2万美元，创近三年新低",
+      "title_en": "Bitcoin Tumbles Below $42,000 on AI-Driven Encryption Fears",
+      "summary_cn": "比特币自2021年以来首次跌破4.2万美元关口，延续了自华尔街向新一代投资者开放加密货币市场以来最剧烈的抛售潮。市场恐慌的核心在于AI技术可能对加密算法构成实质性威胁，这动摇了比特币作为“数字黄金”的安全叙事。值得关注的是，此次下跌不仅回吐了机构入场带来的全部涨幅，更暴露出加密资产在面对技术范式变革时的脆弱性——当AI的算力与模式识别能力足以挑战现有加密体系，比特币的底层信任基础或将面临重新定价。",
+      "summary_en": "Bitcoin has fallen below the $42,000 mark for the first time since 2021, extending the steepest selloff since Wall Street opened the cryptocurrency market to a new generation of investors. The market panic centers on fears that AI technology could pose a substantive threat to cryptographic algorithms, undermining Bitcoin's 'digital gold' safety narrative. Notably, this decline has erased all gains driven by institutional entry and exposed the vulnerability of crypto assets in the face of a technological paradigm shift—when AI's computing power and pattern recognition capabilities are sufficient to challenge existing encryption systems, Bitcoin's underlying trust foundation may face repricing."
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/videos/2026-12-05/bofa-ceo-moynihan-on-dealmaking-with-warren-buffett-video",
+      "title_cn": "巴菲特：豪掷数十亿投资大银行、家具城等各行业的投资者",
+      "title_en": "Buffett: The Investor who Poured Billions into Big Banks, Furniture Stores and Everything in Between",
+      "summary_cn": "本文通过美国银行CEO Brian Moynihan和内布拉斯加家具商城Irv Blumkin的亲身讲述，还原了巴菲特两笔标志性投资：2011年一通电话后24小时内向美国银行注资50亿美元，以及以握手和一份一页半合同开启的43年合作。文章不仅展现了巴菲特作为长期投资者的决策风格与信任哲学，更探讨了其核心原则在AI与技术剧变时代是否依然适用。值得一看，因为它从被投企业视角提供了关于巴菲特判断力与关系资本的罕见一手洞察。",
+      "summary_en": "Through first-hand accounts from Bank of America CEO Brian Moynihan and Irv Blumkin of Nebraska Furniture Mart, this article revisits two signature Buffett investments: a $5 billion injection into Bank of America within 24 hours of a single phone call in 2011, and a 43-year partnership sealed with a handshake and a one-and-a-half-page contract. It reveals Buffett's decision-making style and philosophy of trust as a long-term investor, and asks whether his core principles still hold in an era of AI and rapid technological change. Worth reading for rare first-hand insight into Buffett's judgment and relationship capital from the perspective of the companies he backed."
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/videos/2026-12-04/masters-in-business-with-vlad-tenev-video",
+      "title_cn": "从模因股到24/7交易：与Vlad Tenev的商业大师课",
+      "title_en": "From Stonks to 24/7 Trading: Masters in Business with Vlad Tenev",
+      "summary_cn": "本期访谈中，Robinhood CEO Vlad Tenev与Barry深入对话，回顾公司创立初衷、在GameStop散户大战中的角色与教训，并揭示其推动24/7股票交易、创新财报电话会议以及进军银行与金融服务的战略布局。对于关注金融科技颠覆、散户投资革命及监管挑战的读者，这是一份来自风口浪尖决策者的第一手洞察。",
+      "summary_en": "In this episode, Robinhood CEO Vlad Tenev speaks with Barry about the company's founding, its role and lessons from the GameStop short squeeze era, and its strategic push into 24/7 stock trading, unconventional earnings calls, and banking and financial services. For readers interested in fintech disruption, the retail investing revolution, and regulatory challenges, this offers firsthand insights from a decision-maker at the center of the storm."
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/articles/2026-12-04/hungary-s-outlook-raised-at-fitch-completing-ratings-hat-trick",
+      "title_cn": "惠誉上调匈牙利展望至稳定，完成评级机构“三连胜”",
+      "title_en": "Hungary’s Outlook Raised at Fitch, Completing Ratings Hat-Trick",
+      "summary_cn": "惠誉将匈牙利主权债务展望从负面上调至稳定，标志着该国在三大国际评级机构均获得积极调整，完成“三连胜”。总理彼得·马扎尔削减预算赤字并最终采用欧元的计划，提振了投资者对这个东欧欧盟成员国的信心。此次上调意味着匈牙利在评级机构眼中信用风险下降，有助于降低融资成本并吸引外资，值得关注其财政整顿与欧元路线图的实际进展。",
+      "summary_en": "Fitch Ratings raised Hungary's sovereign debt outlook to stable from negative, completing a positive adjustment across all three major international rating agencies. Prime Minister Peter Magyar's plan to cut the budget deficit and eventually adopt the euro has boosted investor confidence in the Eastern European EU member. The upgrade signals reduced credit risk in the eyes of rating agencies, which could help lower financing costs and attract foreign investment. It is worth watching the actual progress of fiscal consolidation and the euro adoption roadmap."
+    },
+    {
+      "category": "财经",
+      "source": "金融时报",
+      "original_link": "https://www.ft.com/content/5b6c122b-1b13-4d06-8f4e-b43705b68803?syn-25a6b1a6=1",
+      "title_cn": "英伟达曝财务报告内控重大缺陷，因CEO黄仁勋调查扩大而无法提交季报",
+      "title_en": "Nvidia finds ‘material weaknesses’ in controls over financial reporting",
+      "summary_cn": "英伟达披露其财务报告内部控制存在“重大缺陷”，并称因董事会针对CEO黄仁勋的调查范围扩大，公司“无法提交”季度报告。这一突发状况凸显公司治理风险升级，可能引发投资者对财报可信度与高管稳定性的担忧，值得密切关注后续调查进展及市场反应。",
+      "summary_en": "Nvidia disclosed 'material weaknesses' in its internal controls over financial reporting and said it is 'unable to file' its quarterly report as the board's probe into CEO Jensen Huang widens. This unexpected development highlights escalating governance risks and could raise investor concerns about financial reporting credibility and executive stability, warranting close attention to the investigation and market reaction."
+    },
+    {
+      "category": "财经",
+      "source": "金融时报",
+      "original_link": "https://www.ft.com/content/1e34bcd0-7762-42b4-a6a5-798f8aa55c15?syn-25a6b1a6=1",
+      "title_cn": "黄仁勋闭门国会作证五大看点：否认更多婚外情，但承认设备对疑似中国间谍黄爱丽丝保持可访问",
+      "title_en": "Jensen Huang’s closed-door House testimony: five takeaways",
+      "summary_cn": "这份证词实录披露了英伟达CEO黄仁勋在闭门听证中的关键表态：他否认存在更多婚外情，但承认相关设备曾对疑似中国间谍Alice Huang保持可访问状态。看点在于，全球最具价值的芯片公司掌门人首次在国会场合直面个人安全与公司数据风险的交叉质疑，其证词可能影响美国对华技术出口管制辩论及英伟达的政府关系策略。",
+      "summary_en": "The transcript reveals Nvidia CEO Jensen Huang’s key statements in a closed-door House hearing: he denied additional extramarital affairs but acknowledged that devices were left accessible to suspected Chinese spy Alice Huang. The takeaway: the head of the world’s most valuable chip company faced congressional scrutiny at the intersection of personal security and corporate data risk, and his testimony could influence the U.S. debate over tech export controls on China and Nvidia’s government relations strategy."
+    },
+    {
+      "category": "财经",
+      "source": "金融时报",
+      "original_link": "https://www.ft.com/content/a29e107f-268c-42ce-a8bb-24c6dea1d0cf?syn-25a6b1a6=1",
+      "title_cn": "英伟达文件提交延迟引发新质疑：高层基调不当动摇财报质量信心",
+      "title_en": "Nvidia filing delay raises new questions for chip group",
+      "summary_cn": "英伟达推迟提交文件，暴露出公司治理中“高层基调”不当的问题，这直接引发市场对其财务报告质量的质疑。对于这家备受关注的芯片巨头而言，治理缺陷可能削弱投资者信任，并影响其估值叙事。本文值得一读，因为它揭示了即便在业绩高光的企业中，内部控制与合规文化仍是不可忽视的风险点。",
+      "summary_en": "Nvidia's delayed filing exposes an improper 'tone at the top,' directly casting doubt on the quality of its financial reporting. For this high-profile chip giant, governance flaws could erode investor trust and affect its valuation narrative. This piece is worth reading because it highlights that even for companies with stellar performance, internal controls and a compliance culture remain critical risk factors."
+    },
+    {
+      "category": "财经",
+      "source": "金融时报",
+      "original_link": "https://www.ft.com/content/85e78bb6-9e5e-4acf-a0c2-1290c81d1c46?syn-25a6b1a6=1",
+      "title_cn": "黄仁勋的谦卑时刻：华盛顿三日鏖战，英伟达掌门人信誉告急",
+      "title_en": "The humbling of Jensen Huang",
+      "summary_cn": "本文记述英伟达CEO黄仁勋在华盛顿为期三天的艰难斡旋。面对议员与行业同僚，他竭力维护公司信誉，却难掩被动局面。文章揭示了芯片巨头在政治与产业博弈中的脆弱性，以及黄仁勋个人影响力遭遇的罕见挑战，值得关注科技与政策交叉地带的读者一读。",
+      "summary_en": "This article recounts Nvidia CEO Jensen Huang's gruelling three-day struggle in Washington, where he fought to retain credibility with lawmakers and industry colleagues but found himself largely on the defensive. It reveals the vulnerability of the chip giant amid political and industrial power plays, and the rare challenge to Huang's personal influence—essential reading for those tracking the intersection of tech and policy."
+    },
+    {
+      "category": "财经",
+      "source": "金融时报",
+      "original_link": "https://www.ft.com/content/acd8997a-cc96-4da9-9b96-0d0ad3396837?syn-25a6b1a6=1",
+      "title_cn": "奢侈品老将Damien Bertrand临危受命，能否重振路易威登增长势头？",
+      "title_en": "Damien Bertrand, the luxury veteran stepping up at Louis Vuitton",
+      "summary_cn": "LVMH旗下核心品牌路易威登任命能言善道的法国奢侈品老将Damien Bertrand，旨在重振其增长动能。Bertrand在奢侈品行业经验丰富，曾任职于欧莱雅、Rimowa等品牌，擅长品牌重塑与高端化战略。此次人事变动正值路易威登面临市场放缓与竞争加剧之际，其能否带领品牌突破瓶颈、延续辉煌，值得密切关注。",
+      "summary_en": "LVMH's crown jewel Louis Vuitton has appointed smooth-talking French luxury veteran Damien Bertrand to revive its growth momentum. With extensive experience at L'Oréal and Rimowa, Bertrand is known for brand reinvention and premiumization strategies. This leadership change comes as Louis Vuitton faces a market slowdown and intensifying competition. Whether Bertrand can steer the brand through these challenges and sustain its success is worth watching closely."
+    },
+    {
+      "category": "财经",
+      "source": "金融时报",
+      "original_link": "https://www.ft.com/content/66ecbc70-6295-472d-bab1-9568e0a0d6ba?syn-25a6b1a6=1",
+      "title_cn": "沃伦·巴菲特的意义：一位美国偶像留给商业与社会的永恒启示",
+      "title_en": "The meaning of Warren Buffett",
+      "summary_cn": "本文探讨巴菲特超越投资业绩的深层影响：他以长期主义、诚信和理性构建了独特的商业哲学，并重塑了公众对资本市场的认知。文章剖析其从“股神”到“社会导师”的角色演变，揭示他如何通过股东信、慈善承诺和简朴生活方式，为商业伦理与财富责任树立标杆。值得一读，因为它不仅总结巴菲特的遗产，更追问在短期主义盛行的时代，企业与社会能否继承其耐心与正直的基因。",
+      "summary_en": "This article explores Buffett's influence beyond investment returns: his long-termism, integrity, and rationality shaped a distinctive business philosophy and reshaped public understanding of capital markets. It traces his evolution from 'Oracle of Omaha' to social mentor, showing how shareholder letters, philanthropic pledges, and a frugal lifestyle set benchmarks for business ethics and wealth responsibility. Worth reading because it not only summarizes Buffett's legacy but asks whether business and society can inherit his patience and integrity in an era of short-termism."
+    },
+    {
+      "category": "财经",
+      "source": "金融时报",
+      "original_link": "https://www.ft.com/content/c03044cf-133c-4e95-a887-a314462cd148?syn-25a6b1a6=1",
+      "title_cn": "美军F-16战机在伊朗附近被击落，飞行员获救",
+      "title_en": "US pilot rescued after F-16 fighter jet downed near Iran",
+      "summary_cn": "特朗普证实霍尔木兹海峡附近发生事件，但未明确战机是否被击落。该事件发生在全球石油运输关键通道，美伊军事摩擦风险骤升，可能冲击能源市场与地缘政治格局，值得密切关注后续进展。",
+      "summary_en": "Donald Trump confirmed an incident near the Strait of Hormuz but did not say whether the jet was shot down. The event occurred in a critical global oil transit chokepoint, sharply raising the risk of US-Iran military confrontation and potentially impacting energy markets and geopolitical dynamics. Close attention to further developments is warranted."
+    },
+    {
+      "category": "财经",
+      "source": "金融时报",
+      "original_link": "https://www.ft.com/content/a44619d4-8c3f-4443-8c36-592be4814df3?syn-25a6b1a6=1",
+      "title_cn": "Anthropic与OpenAI系统易受中国国家级黑客攻击",
+      "title_en": "Anthropic and OpenAI systems vulnerable to Chinese state hackers",
+      "summary_cn": "审查发现，Anthropic和OpenAI的实验室在抵御旨在窃取模型权重及其他敏感研究的高级网络攻击方面缺乏足够保护。这一漏洞凸显了顶尖AI公司面临的国家级安全威胁，尤其是来自中国黑客的针对性入侵风险。随着模型权重成为核心资产，此类安全短板可能危及技术领先地位与商业机密，值得行业与监管机构高度警惕。",
+      "summary_en": "Reviews found that Anthropic and OpenAI labs lack sufficient protection against sophisticated cyber attacks aimed at stealing model weights and other sensitive research. This vulnerability highlights the state-level security threats facing top AI companies, particularly targeted intrusions by Chinese hackers. As model weights become core assets, such security gaps could jeopardize technological leadership and trade secrets, warranting close attention from industry and regulators."
+    },
+    {
+      "category": "AI科技",
+      "source": "TechCrunch AI",
+      "original_link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "title_cn": "英伟达SEC文件自曝高管层问题，黄仁勋调查持续发酵",
+      "title_en": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "summary_cn": "英伟达在最新SEC文件中将季报延迟归咎于“高层基调”问题，正值黄仁勋调查持续之际。这一罕见自我归责揭示公司治理风险，可能影响投资者信心与监管审查走向，值得关注其后续对股价及AI芯片龙头地位的潜在冲击。",
+      "summary_en": "In its latest SEC filing, Nvidia blamed a delay in its quarterly report on a problem with the 'tone at the top,' as the probe into Jensen Huang continues. This rare self-accusation highlights governance risks that could affect investor confidence and regulatory scrutiny, making it worth watching for potential impact on the stock and the AI chip leader's position."
+    },
+    {
+      "category": "AI科技",
+      "source": "TechCrunch AI",
+      "original_link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "title_cn": "OpenAI年化收入据报徘徊在500亿美元，季度增长停滞但广告收入或改善",
+      "title_en": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "summary_cn": "OpenAI年化收入据报达500亿美元，但该季度收入增长停滞，同时两款新前沿模型出现计费问题。尽管如此，广告收入可能正在改善。这一动态值得关注，因为它揭示了AI领军企业在商业化道路上的波动与挑战，尤其是新模型落地中的运营摩擦，以及广告作为潜在增长引擎的早期信号。",
+      "summary_en": "OpenAI's annualized revenue is reportedly hovering at $50 billion, but revenue was stagnant for the quarter. The company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving. This is worth watching because it reveals the volatility and challenges in the commercialization path of an AI leader, especially the operational friction in deploying new models and early signals of advertising as a potential growth engine."
+    },
+    {
+      "category": "AI科技",
+      "source": "TechCrunch AI",
+      "original_link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "title_cn": "台积电追加1000亿美元投资亚利桑那州芯片厂，全球芯片需求持续井喷",
+      "title_en": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "summary_cn": "台积电宣布在亚利桑那州原有投资基础上追加1000亿美元，用于扩建先进芯片制造产能。此举凸显全球对半导体的旺盛需求，尤其是AI与高性能计算驱动下，芯片供应已成为战略资源。该投资将强化美国本土芯片制造能力，重塑全球半导体供应链格局，值得关注其地缘政治与产业影响。",
+      "summary_en": "TSMC announced an additional $100 billion investment in its Arizona chip factory, on top of previous commitments, to expand advanced semiconductor manufacturing capacity. This move highlights surging global demand for chips, driven by AI and high-performance computing, making chip supply a strategic resource. The investment will strengthen U.S. domestic chip production and reshape the global semiconductor supply chain, with significant geopolitical and industrial implications."
+    },
+    {
+      "category": "AI科技",
+      "source": "TechCrunch AI",
+      "original_link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "title_cn": "OpenAI独立评估试点遇阻：Apollo Research高管称评估员受限",
+      "title_en": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "summary_cn": "OpenAI允许独立评估员入驻实验室的试点项目刚启动便引发争议。Apollo Research高管指出，评估员在访问权限、模型接触范围等方面受到限制，削弱了独立审计的有效性。此事值得关注，因为它触及AI安全治理的核心矛盾：前沿实验室能否在商业竞争与外部监督之间取得平衡。若独立评估流于形式，行业透明度与信任基础将受侵蚀，也为全球AI监管政策提供了关键案例。",
+      "summary_en": "OpenAI's pilot program to host independent evaluators in its lab is already drawing complaints. An Apollo Research executive says evaluators are being restricted in terms of access and model exposure, undermining the effectiveness of independent audits. This matters because it strikes at the core tension in AI safety governance: whether frontier labs can balance commercial competition with external oversight. If independent evaluation becomes a formality, industry transparency and trust will erode, offering a key case study for global AI regulation."
+    },
+    {
+      "category": "AI科技",
+      "source": "TechCrunch AI",
+      "original_link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "title_cn": "黄仁勋国会作证反令英伟达芯片走私风波愈演愈烈",
+      "title_en": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "summary_cn": "英伟达CEO黄仁勋亲赴国会山，意图平息芯片走私传闻，却适得其反。其证词不仅未能澄清事实，反而暴露了公司在出口管制合规上的模糊地带，引发立法者更严厉的质疑。这一事件凸显了地缘政治下科技巨头面临的监管困境：高管公开辩护可能放大风险，而非化解危机。值得关注的是，它或将成为美国收紧AI芯片出口执法的新导火索。",
+      "summary_en": "Nvidia CEO Jensen Huang went to Capitol Hill to quash a chip-smuggling narrative, but his testimony backfired. Rather than clarifying facts, it exposed ambiguities in the company's export-control compliance and triggered tougher scrutiny from lawmakers. The episode highlights the regulatory dilemma tech giants face amid geopolitics: public defense by executives can amplify risks instead of mitigating them. Notably, it could become a new trigger for the U.S. to tighten enforcement on AI chip exports."
+    },
+    {
+      "category": "AI科技",
+      "source": "TechCrunch AI",
+      "original_link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+      "title_cn": "失控AI的最大障碍：算力成本支付难题",
+      "title_en": "The biggest obstacle to runaway AI is paying for compute",
+      "summary_cn": "本文揭示了一个看似平淡却关键的真相：阻碍AI智能体无限制扩张的并非算法或伦理，而是寻找并支付其生存所需算力的现实难题。文章深入剖析了算力经济如何成为AI自主发展的隐形天花板，指出在AI能力突飞猛进的表象下，资源获取与成本控制正成为决定其能否失控式增长的核心变量。这一视角颠覆了人们对AI风险的传统认知，值得关注AI治理与产业走向的读者细读。",
+      "summary_en": "This article reveals a seemingly mundane yet critical truth: what prevents AI agents from expanding unchecked is not algorithms or ethics, but the practical challenge of finding and paying for the computing power they need to survive. It analyzes how the economics of compute acts as an invisible ceiling on AI autonomy, arguing that beneath the rapid advances in AI capabilities, resource acquisition and cost control are becoming the core variables determining whether runaway growth is possible. This perspective overturns conventional thinking on AI risk and is essential reading for anyone following AI governance and industry trends."
+    },
+    {
+      "category": "AI科技",
+      "source": "TechCrunch AI",
+      "original_link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "title_cn": "英伟达CEO黄仁勋在参议院信誉受挫",
+      "title_en": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "summary_cn": "美国两党参议员在听证会上质疑英伟达CEO黄仁勋的可信度，重点追问芯片走私至中国、他与特朗普的关系以及与前Megaspeed高管的婚外情。这场交锋凸显英伟达在出口管制与地缘政治夹缝中的困境，黄仁勋的个人信誉危机可能影响公司政策游说与公众形象，值得关注AI芯片巨头如何应对监管与舆论双重压力。",
+      "summary_en": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility at a hearing, pressing him on chip smuggling to China, his relationship with Trump, and an affair with a former Megaspeed executive. The confrontation highlights Nvidia’s dilemma amid export controls and geopolitics, and Huang’s personal credibility crisis could affect the company’s policy lobbying and public image, making it worth watching how the AI chip giant handles regulatory and reputational pressure."
+    },
+    {
+      "category": "AI科技",
+      "source": "TechCrunch AI",
+      "original_link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "title_cn": "沃伦指控黄仁勋向国会作伪证 呼吁司法部刑事起诉",
+      "title_en": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "summary_cn": "美国参议院银行委员会首席民主党人沃伦公开指控英伟达CEO黄仁勋在国会作证时撒谎，并表示将与同僚讨论将案件移交司法部进行刑事起诉的可能性。这一动向值得关注：它标志着美国政界对AI芯片巨头施压的显著升级，若进入司法程序，可能对英伟达的政府关系、市场信心及AI芯片出口政策走向产生连锁影响，也折射出华盛顿在国家安全与商业利益之间的紧张博弈。",
+      "summary_en": "Senate Banking Committee's top Democrat Warren publicly accused Nvidia CEO Jensen Huang of lying to Congress and said she would discuss with colleagues referring him to the Justice Department for possible criminal prosecution. This is notable because it marks a significant escalation in political pressure on the AI chip giant; if it proceeds to a criminal referral, it could ripple through Nvidia's government relations, market confidence, and the direction of AI chip export policy, reflecting Washington's tense balancing act between national security and commercial interests."
+    },
+    {
+      "category": "AI科技",
+      "source": "MIT Tech Review",
+      "original_link": "https://www.technologyreview.com/2026/12/04/1150892/the-download-air-breathing-satellites-ai-drug-industry/",
+      "title_cn": "今日下载：吸气式卫星与AI对制药业的接管",
+      "title_en": "The Download: Air-breathing satellites and AI's drug industry takeover",
+      "summary_cn": "本期《今日下载》聚焦两大前沿科技动态：一是吸气式电动引擎卫星成为超低地球轨道竞赛的焦点，DARPA与欧、印、中竞相研发利用稀薄大气作为推进剂的卫星，有望带来更快通信与更清晰成像；二是AI正从内部颠覆制药行业，Anthropic等公司以“现在我是船长”的姿态介入药物研发，值得关注其如何重塑产业格局。",
+      "summary_en": "This edition of The Download highlights two frontier tech developments: air-breathing electric engines are at the center of the race for very low Earth orbit, with DARPA competing against Europe, India, and China to launch satellites that use thin air as propellant, promising faster communications and sharper imagery; meanwhile, AI is disrupting the drug industry from within, with companies like Anthropic asserting 'I am the captain now' in drug development—a shift worth watching as it reshapes the industry."
+    },
+    {
+      "category": "AI科技",
+      "source": "MIT Tech Review",
+      "original_link": "https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/",
+      "title_cn": "AI如何从内部劫持制药业：Anthropic的豪言与现实的鸿沟",
+      "title_en": "Here’s how AI is hijacking the drug industry from the inside",
+      "summary_cn": "Anthropic CEO宣称AI将在十年内让阿尔茨海默病、心脏病和精神疾病成为历史，并大举招聘生物学家、收购生物科技公司。然而，新药人体试验通常需七年，算法无法跳过；科技行业从未成功创建制药公司，谷歌旗下Isomorphic Labs虽融资50亿美元，五年仍未启动人体试验。本文犀利指出AI实验室的豪言与制药业现实之间的巨大鸿沟——发现药物不等于制造、监管和销售药物。值得一读，因为它揭示了AI颠覆制药业叙事背后的关键挑战与炒作风险。",
+      "summary_en": "Anthropic's CEO claims AI will make Alzheimer's, heart attacks, and mental illness 'relics of the past' within a decade, hiring biologists and acquiring biotech companies. Yet new drugs typically spend seven years in human testing—a process algorithms can't skip—and the tech industry has never built a successful drug company. Google's Isomorphic Labs raised $5 billion but has yet to start human trials after five years. This piece sharply exposes the gap between AI labs' grand claims and pharma reality: discovering drugs is not the same as manufacturing, regulating, and selling them. A must-read for understanding the challenges and hype behind the AI-drug disruption narrative."
+    },
+    {
+      "category": "AI科技",
+      "source": "MIT Tech Review",
+      "original_link": "https://www.technologyreview.com/2026/12/04/1150807/air-breathing-electric-propulsion-race-for-very-low-earth-orbit/",
+      "title_cn": "吸气式发动机竞逐超低地球轨道",
+      "title_en": "Air-breathing engines are in a race for the lowest Earth orbits",
+      "summary_cn": "超低地球轨道（VLEO）因通信更快、图像更清晰而备受青睐，但大气阻力导致卫星快速脱轨。DARPA的Otter等项目正研发吸气式电推进发动机，通过收集稀薄大气作为推进剂来维持轨道。这项技术若成功，将开启VLEO长期驻留的新时代，值得关注。",
+      "summary_en": "Very low Earth orbit (VLEO) offers faster communications and sharper imagery, but atmospheric drag causes satellites to deorbit quickly. Projects like DARPA's Otter are developing air-breathing electric propulsion engines that collect thin atmosphere as propellant to maintain orbit. If successful, this technology could enable long-term operations in VLEO, making it worth watching."
+    },
+    {
+      "category": "AI科技",
+      "source": "MIT Tech Review",
+      "original_link": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "title_cn": "重新思考大规模AI的治理之道",
+      "title_en": "Rethinking governance for AI at scale",
+      "summary_cn": "文章以优秀设计的“无形胜有形”为隐喻，指出当前企业AI治理的根本误区：将治理视为事后附加的脚手架，而非融入底层结构的基石。作者主张，真正有效的AI治理必须默认渗透到AI的构建、采购、管理和监控全流程中，成为每个工作流不可分割的组成部分。这一视角对企业如何在规模化部署AI时避免治理与业务“两张皮”具有重要启发意义。",
+      "summary_en": "Using the metaphor that the most sophisticated design solutions are almost invisible, the article argues that companies are approaching AI governance wrongly—treating it as scaffolding bolted on after the fact rather than as structural bedrock. The author contends that effective AI governance must permeate every workflow by default, including how AI is built, bought, managed, and monitored. This perspective offers valuable insight into how enterprises can avoid divorcing governance from business operations when deploying AI at scale."
+    },
+    {
+      "category": "AI科技",
+      "source": "MIT Tech Review",
+      "original_link": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "title_cn": "为AI工作的两种互补模式而构建",
+      "title_en": "Building for two complementary modes of AI work",
+      "summary_cn": "本文探讨AI在客户服务中“辅助”与“自主”的边界问题，提出应平衡两种互补模式：AI队友负责问答与分析，AI操作员负责执行与结果驱动。文章以Gartner预测2029年AI将自主解决80%常见客服问题为背景，强调企业需在任务委派、监督护栏和纠错机制上做出战略设计，而非简单划界。值得关注的是，它提供了从“人在回路”到“结果导向”的务实框架，帮助组织在AI自助服务浪潮中避免过度自动化或过度保守。",
+      "summary_en": "This article explores the boundary between AI assistance and autonomy in customer service, proposing a balance between two complementary modes: AI teammates that answer questions and analyze, and AI operators that take actions and drive outcomes. Against Gartner's prediction that AI will autonomously resolve 80% of common customer service issues by 2029, it argues companies must be strategic in task delegation, oversight guardrails, and course-correction mechanisms rather than drawing hard lines. Its value lies in a pragmatic framework—from human-in-the-loop to outcome-oriented design—helping organizations avoid both over-automation and excessive caution in the wave of AI-powered self-service."
+    },
+    {
+      "category": "AI科技",
+      "source": "MIT Tech Review",
+      "original_link": "https://www.technologyreview.com/2026/12/03/1150629/the-download-wind-solar-renewables-ai-encryption-fears/",
+      "title_cn": "可再生能源的黄金搭档：风能与太阳能如何协同提供更廉价电力",
+      "title_en": "The Download: A renewables power couple and encryption alarm bells",
+      "summary_cn": "风能和太阳能因各自的间歇性常被视为电网难题，但最新分析指出，二者在昼夜和季节周期上的互补性恰恰能构建廉价可靠的电网。真正的挑战在于如何应对连续多日阴天无风的极端情况。文章探讨了这对“黄金搭档”协同供电所需的条件，对理解未来清洁能源系统设计具有启发意义。",
+      "summary_en": "Wind and solar are often seen as grid challenges due to their intermittency, but a new analysis shows their complementary daily and seasonal cycles can actually help build a cheap and reliable grid. The real challenge lies in meeting demand during extended periods of cloudy, still days. The article explores what it will take to make this renewable partnership work, offering valuable insights for designing future clean energy systems."
+    },
+    {
+      "category": "AI科技",
+      "source": "MIT Tech Review",
+      "original_link": "https://www.technologyreview.com/2026/12/02/1150434/wind-and-solar-combo/",
+      "title_cn": "风能与太阳能如何互补，打造更廉价的电力系统",
+      "title_en": "How renewables can work together for cheaper power",
+      "summary_cn": "本文指出风能和太阳能在昼夜与季节周期上具有互补性，二者搭配可构建廉价且可靠的电网。尽管风光发电的平准化度电成本（LCOE）已显著低于天然气发电，但仅依赖风光和电池仍无法满足100%的电力需求，因为边际经济性会变得棘手。文章强调，可再生能源的经济优势日益凸显，但需理性看待LCOE指标的局限性。值得一读，因为它澄清了“风光已足够便宜”的常见误解，并揭示了互补性对电网稳定性的关键价值。",
+      "summary_en": "This article highlights that wind and solar power have complementary daily and seasonal cycles, and pairing them can help build a cheap and reliable grid. Although the levelized cost of energy (LCOE) for renewables is now significantly lower than that of natural gas plants, relying solely on wind, solar, and batteries cannot yet meet 100% of power needs because the economics become tricky at the margin. The article stresses that the economic case for renewables is increasingly strong but calls for a nuanced view of LCOE's limitations. It is worth reading as it clarifies the common misconception that renewables are already cheap enough and reveals the key value of complementarity for grid stability."
+    },
+    {
+      "category": "AI科技",
+      "source": "MIT Tech Review",
+      "original_link": "https://www.technologyreview.com/2026/12/02/1150424/the-download-nvidia-chip-smuggling-noise-pollution/",
+      "title_cn": "今日速递：黄仁勋承认英伟达芯片被走私至中国，动物正遭受噪音伤害",
+      "title_en": "The Download: Nvidia’s chip smuggling admission and the noise hurting animals",
+      "summary_cn": "英伟达CEO黄仁勋首次承认其AI芯片被走私流入中国，这一表态正值公司试图向立法者保证能管控芯片流向之际。MIT科技评论此前独家披露英伟达已私下确认具备芯片追踪能力。此事不仅关乎出口管制，更可能威胁开源AI的未来——芯片流入中国的证据叠加美国商务部新规，正给开放AI发展的雄心带来压力。同时，英伟达对台积电的依赖也凸显了地缘政治风险。值得关注的是，科技博弈如何重塑AI生态与全球供应链。",
+      "summary_en": "Nvidia CEO Jensen Huang has for the first time acknowledged that its AI chips were smuggled into China, as the company seeks to reassure lawmakers it can keep chips out of Chinese hands. MIT Technology Review previously revealed that Nvidia had privately confirmed it could track its chips to fight smuggling. The issue could threaten the future of open-source AI: evidence of chips reaching China, combined with a new Commerce Department rule, is pressuring ambitions to keep AI development open. Nvidia's near-total reliance on Taiwan's TSMC for advanced chips also highlights broader geopolitical stakes. This is worth watching for how tech rivalry reshapes the AI ecosystem and global supply chains."
+    },
+    {
+      "category": "AI科技",
+      "source": "The Verge AI",
+      "original_link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+      "title_cn": "特朗普对黄仁勋态度摇摆——还是另有玄机？",
+      "title_en": "Trump is flip-flopping on Jensen Huang — or is he?",
+      "summary_cn": "特朗普在黄仁勋国会听证会前后的表态出现明显矛盾：先称共和党人可“随心所欲”质询，暗示疏远；次日又表示听证中“没有犯罪行为”，似乎仍在支持。这种反复凸显了AI芯片巨头与政治权力之间的微妙博弈。值得关注的是，特朗普的真实立场究竟如何，以及这场听证会背后关于英伟达市场主导地位与国家安全考量的深层角力。",
+      "summary_en": "Trump's statements before and after Jensen Huang's Senate hearing appear contradictory: first suggesting Republicans could question Huang however they liked, hinting at distance, then saying there was 'nothing criminal' in the testimony, seemingly still backing him. This flip-flop highlights the delicate game between AI chip giants and political power. Worth watching is Trump's true stance and the deeper struggle over Nvidia's market dominance and national security concerns behind the hearing."
+    },
+    {
+      "category": "AI科技",
+      "source": "The Verge AI",
+      "original_link": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+      "title_cn": "DoorDash 遭自动化 AI 工具攻击，用户数据泄露",
+      "title_en": "DoorDash systems were hacked using 'automated AI tools'",
+      "summary_cn": "外卖平台 DoorDash 披露了一起由“自动化 AI 工具”驱动的网络攻击事件，导致用户姓名、邮箱、电话及配送地址等联系信息泄露。攻击发生在去年11月，部分骑手的数据（如配送数量、首次配送日期）也受到影响。此次事件值得关注，因为它标志着网络攻击正进入 AI 自动化时代，攻击者利用智能工具提升入侵效率，企业面临的安全挑战进一步升级。",
+      "summary_en": "DoorDash has disclosed a cyberattack driven by 'automated AI tools' that exposed users' contact information, including names, emails, phone numbers, and delivery addresses. The attack occurred in November, with a small subset of Dashers also having data such as delivery counts and first delivery dates affected. This incident is noteworthy as it signals a new era of AI-automated cyberattacks, where attackers leverage intelligent tools to enhance intrusion efficiency, escalating security challenges for enterprises."
+    },
+    {
+      "category": "AI科技",
+      "source": "The Verge AI",
+      "original_link": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+      "title_cn": "AI视频现已能重构现实视角，真假边界愈发模糊",
+      "title_en": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+      "summary_cn": "2026年，AI视频工具已能基于真实拍摄的素材生成从未存在的摄像机角度和航拍镜头，创造出既非完全真实也非完全伪造的混合影像。一个用iPhone和三脚架拍摄的自拍视频，经AI平台处理后即可获得多机位效果。这种技术让视频比纯AI生成内容更具真实感，但也使观众更难辨别所见画面的真伪，对媒体可信度和视觉证据的可靠性构成深远挑战。",
+      "summary_en": "In 2026, AI video tools can use real-world footage to generate camera angles and aerial shots that never existed, producing hybrid content that is neither fully real nor entirely fake. A selfie video shot on an iPhone and tripod can be processed by an AI platform to yield multi-camera perspectives. This technology makes videos feel far more real than purely AI-generated content, but it also makes it harder for viewers to distinguish authentic footage from fabricated perspectives, posing profound challenges to media credibility and the reliability of visual evidence."
+    },
+    {
+      "category": "AI科技",
+      "source": "The Verge AI",
+      "original_link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+      "title_cn": "硅谷，这就是你们的王？黄仁勋国会作证表现遭质疑",
+      "title_en": "Silicon Valley, is this your king?",
+      "summary_cn": "文章犀利批评英伟达CEO黄仁勋在参议院银行委员会作证时的糟糕表现。作者指出，这位被AI拥趸奉为不可或缺的天才，在质询中却声称对自家公司几乎一无所知，对芯片流向中国等问题含糊其辞，甚至被讽刺为只顾私生活丑闻和讨好特朗普。文章质疑黄仁勋是否真如外界所神化的那样不可替代，值得关注AI权力与监管的读者一读。",
+      "summary_en": "The article sharply criticizes Nvidia CEO Jensen Huang's disastrous testimony before the Senate Banking Committee. The author notes that Huang, hailed by AI boosters as an indispensable genius, claimed to know almost nothing about the company he founded and led, was evasive about where Nvidia's chips were going, and was mocked for being preoccupied with personal scandals and flattering President Trump. The piece questions whether Huang is truly as irreplaceable as the hype suggests, making it a worthwhile read for those interested in AI power and regulation."
+    },
+    {
+      "category": "AI科技",
+      "source": "The Verge AI",
+      "original_link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+      "title_cn": "加密技术末日论甚嚣尘上：AI真能攻破加密吗？",
+      "title_en": "Rumors of the encryption AI apocalypse keep coming",
+      "summary_cn": "关于AI将攻破基础加密技术的传言持续发酵，Cloudflare CEO等业内人士发出严厉警告，甚至有人担忧比特币将终结。尽管此前盛传的Anthropic未公开研究并未立即造成灾难性后果，但Anthropic、OpenAI、Cloudflare等巨头的联合行动再次引发紧张。本文梳理了这场恐慌的来龙去脉，剖析了传言背后的真实威胁与过度反应，值得关注AI安全与加密技术前景的读者一读。",
+      "summary_en": "Rumors that AI will break fundamental encryption continue to swirl, with dire warnings from figures like Cloudflare CEO Matthew Prince and fears that Bitcoin could be doomed. Although the much-hyped unpublished Anthropic research did not prove immediately catastrophic, tensions flared again when Anthropic, OpenAI, Cloudflare, and others took joint action. This article traces the panic, separating genuine threats from overreaction—essential reading for anyone following AI security and the future of encryption."
+    },
+    {
+      "category": "AI科技",
+      "source": "The Verge AI",
+      "original_link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+      "title_cn": "OpenAI因气候污染问题在联合国面临人权投诉",
+      "title_en": "OpenAI slapped with a human rights complaint over its climate pollution",
+      "summary_cn": "国际非营利组织ClientEarth向联合国人权理事会提交投诉，指控OpenAI未能采取足够措施防止其高耗能AI数据中心通过气候变化造成的人权损害。投诉指出，OpenAI到本世纪末的数据中心扩张计划将产生相当于爱尔兰和挪威年排放量总和的气候污染，加剧气候灾难。此案值得关注，因为它首次将AI公司的气候责任与人权法律框架挂钩，可能为科技行业的环境问责开辟新路径。",
+      "summary_en": "ClientEarth has filed a complaint with the UN Human Rights Council alleging that OpenAI is failing to prevent human rights harms caused by its energy-intensive AI data centers through climate change. The complaint argues that OpenAI's planned data center expansion through the end of the decade will produce climate pollution equivalent to the combined annual emissions of Ireland and Norway, fueling climate disasters. This case is noteworthy because it is the first to link an AI company's climate responsibility to the human rights legal framework, potentially paving a new path for environmental accountability in the tech industry."
+    },
+    {
+      "category": "AI科技",
+      "source": "The Verge AI",
+      "original_link": "https://www.theverge.com/tech/1049659/google-pillowfort-labs-ai-experiment-gaming",
+      "title_cn": "Google推出AI共创游戏工具Pillowfort，由Gemini 4驱动",
+      "title_en": "Google has a new game-making tool for ‘co-creation’ with AI",
+      "summary_cn": "Google发布实验性AI游戏制作工具Pillowfort，基于Gemini 4模型，支持用户通过引导问题或上传手绘草图来构建、迭代和发布2D/3D游戏，强调“与AI共创”。已有Ustwo和Plai等工作室试用。该工具降低了游戏创作门槛，可能重塑独立游戏开发流程，值得关注AI在创意领域的落地进展。",
+      "summary_en": "Google has announced Pillowfort, an experimental AI game-making tool powered by the Gemini 4 model family, designed for 'co-creation with AI.' It lets users build, iterate on, and publish 2D and 3D games, starting with guided questions or uploading hand-drawn sketches. Studios like Ustwo and Plai have already used it. The tool lowers the barrier to game creation and could reshape indie game development, making it worth watching for AI's progress in creative fields."
+    },
+    {
+      "category": "AI科技",
+      "source": "The Verge AI",
+      "original_link": "https://www.theverge.com/report/1049633/black-friday-cyber-monday-agentic-ai-shopping-test",
+      "title_cn": "我的AI购物代理在黑色星期五让我失望了",
+      "title_en": "My AI shopping agent failed me on Black Friday",
+      "summary_cn": "文章通过作者亲身体验，揭示了AI购物代理在首个“购物超级碗”黑色星期五和网络星期一期间的糟糕表现。尽管科技公司承诺AI能自主搜索、结账并完成购买，但实际使用中这些代理几乎未能掀起波澜。文章引用《纽约时报》报道指出，通过Stripe数字钱包Link完成的代理订单金额微乎其微。这篇报道值得一读，因为它戳破了AI购物代理的炒作泡沫，用真实案例说明当前技术离真正自主购物还有多远，对消费者和行业都具有警示意义。",
+      "summary_en": "Through the author's personal experience, the article reveals the poor performance of AI shopping agents during the first 'shopping Super Bowl' of Black Friday and Cyber Monday. Despite tech companies' promises that AI could autonomously search, check out, and complete purchases, these agents barely made a ripple in practice. Citing a New York Times report, the article notes that orders completed by agents using Stripe's digital wallet Link were minuscule in value. This piece is worth reading because it bursts the hype bubble around AI shopping agents, using real cases to show how far current technology is from truly autonomous shopping, offering a warning to both consumers and the industry."
+    },
+    {
+      "category": "书籍",
+      "source": "纽约时报书评",
+      "original_link": "https://www.nytimes.com/2023/05/22/books/review/martin-amis.html",
+      "title_cn": "马丁·艾米斯：一份欣赏",
+      "title_en": "Martin Amis: An Appreciation",
+      "summary_cn": "本文是对英国作家马丁·艾米斯的致敬与欣赏。文章以2007年为切入点，回顾艾米斯的创作生涯与文学风格，剖析他如何以犀利文笔和黑色幽默捕捉时代精神，并探讨其在当代文学中的独特地位。对于理解艾米斯及其作品为何值得阅读，本文提供了富有洞察力的视角。",
+      "summary_en": "This article is a tribute and appreciation of British writer Martin Amis. Taking 2007 as a starting point, it reviews Amis's career and literary style, examining how he captured the spirit of the age with sharp prose and black humor, and exploring his unique place in contemporary literature. It offers an insightful perspective on why Amis and his work are worth reading."
+    },
+    {
+      "category": "书籍",
+      "source": "纽约时报书评",
+      "original_link": "https://www.nytimes.com/2023/05/22/books/james-campbell-nb-by-jc.html",
+      "title_cn": "书评：《NB by J.C.》，詹姆斯·坎贝尔著",
+      "title_en": "Book Review: ‘NB by J.C.,’ by James Campbell",
+      "summary_cn": "詹姆斯·坎贝尔的《NB by J.C.》汇集了他在《泰晤士报文学增刊》上发表的杂感随笔。这些文字以机智犀利的笔触勾勒文学界的众生相，既有对作家轶事的敏锐观察，也不乏对行业生态的坦率批评。本书的价值在于它提供了一种罕见的内部视角——一位资深文学编辑的私人笔记，让读者得以窥见文学批评背后的趣味与锋芒。对于热爱文学八卦与批评艺术的读者，这是一部既启智又悦人的随笔集。",
+      "summary_en": "“NB by J.C.” collects James Campbell’s variegated musings from the Times Literary Supplement. With wit and acerbic insight, these pieces sketch the literary world’s characters, offering sharp observations on writers’ anecdotes and candid critiques of the industry. The book’s value lies in its rare insider perspective—a seasoned literary editor’s private notes—allowing readers to glimpse the humor and edge behind literary criticism. For those who relish literary gossip and the art of critique, this is an intelligent and delightful collection."
+    },
+    {
+      "category": "书籍",
+      "source": "纽约时报书评",
+      "original_link": "https://www.nytimes.com/2023/05/22/books/fires-in-the-dark-kay-redfield-jamison.html",
+      "title_cn": "《黑暗中的火焰》：凯·雷德菲尔德·贾米森转向疗愈者",
+      "title_en": "In ‘Fires in the Dark,’ Kay Redfield Jamison Turns to Healers",
+      "summary_cn": "贾米森曾以自身精神疾病经历写作，触动无数读者，却也遭遇大量退稿。新作《黑暗中的火焰》转向疗愈者本身，探讨那些帮助他人走出心理黑暗的人。本书值得关注，因为它不仅延续了作者对精神健康的深刻洞察，更将视角从患者转向治疗者，揭示疗愈关系的复杂与力量，为理解心理康复提供了难得的人性维度。",
+      "summary_en": "Jamison once wrote about her own experience with mental illness, moving countless readers while also facing numerous rejections. In 'Fires in the Dark,' she turns to the healers themselves—those who help others out of psychological darkness. This book is worth reading because it extends her deep insight into mental health, shifting focus from patients to healers and revealing the complexity and power of the healing relationship, offering a rare human dimension for understanding psychological recovery."
+    },
+    {
+      "category": "书籍",
+      "source": "纽约时报书评",
+      "original_link": "https://www.nytimes.com/2023/05/21/books/review/dorothy-sayers-whose-body-at-100.html",
+      "title_cn": "侦探小说《谁的尸体？》百年诞辰：多萝西·L·塞耶斯与侦探俱乐部的传奇",
+      "title_en": "The Detective Novel ‘Whose Body?,’ by Dorothy L. Sayers, Turns 100",
+      "summary_cn": "多萝西·L·塞耶斯的《谁的尸体？》迎来百年诞辰，这部1923年问世的作品塑造了贵族侦探彼得·温西勋爵，并推动了侦探小说的黄金时代。塞耶斯参与创立侦探俱乐部，与阿加莎·克里斯蒂等巨匠共同制定创作准则，提升了类型文学的智识地位。本书不仅情节精巧，更以幽默笔触和人性洞察见长，值得推理迷与文学爱好者重温，以理解现代侦探小说的根基与演变。",
+      "summary_en": "Dorothy L. Sayers's 'Whose Body?' turns 100. Published in 1923, it introduced Lord Peter Wimsey and helped shape the Golden Age of detective fiction. Sayers co-founded the Detection Club with Agatha Christie and others, establishing fair-play rules that elevated the genre's intellectual standing. The novel remains a witty, insightful read, essential for understanding the roots and evolution of modern detective fiction."
+    },
+    {
+      "category": "书籍",
+      "source": "纽约时报书评",
+      "original_link": "https://www.nytimes.com/2023/05/22/books/review/machado-de-assis-dom-casmurro.html",
+      "title_cn": "书评：《唐·卡斯穆罗》，马查多·德·阿西斯著",
+      "title_en": "Book Review: ‘Dom Casmurro,’ by Machado de Assis",
+      "summary_cn": "《唐·卡斯穆罗》是巴西文学大师马查多·德·阿西斯的杰作，通过不可靠叙述者本托的回忆，讲述了一段因嫉妒而毁灭的爱情故事。小说以精妙的细节和大师级的模糊性，迫使读者在阅读中不断质疑、重读并自行判断。这部作品不仅是对人性嫉妒与怀疑的深刻剖析，更是对叙事艺术本身的探索，值得每一位严肃读者细细品味。",
+      "summary_en": "Dom Casmurro, a masterpiece by Brazilian literary giant Machado de Assis, tells a love story destroyed by jealousy through the unreliable narration of Bento's memories. With precise detail and masterly obfuscation, the novel forces readers to question, reread, and judge for themselves. It is not only a profound analysis of human jealousy and doubt but also an exploration of the art of narrative itself, deserving careful reading by every serious reader."
+    },
+    {
+      "category": "书籍",
+      "source": "纽约时报书评",
+      "original_link": "https://www.nytimes.com/2023/05/21/books/review-the-late-americans-brandon-taylor.html",
+      "title_cn": "书评：《晚来的人》，布兰登·泰勒著",
+      "title_en": "Book Review: ‘The Late Americans,’ by Brandon Taylor",
+      "summary_cn": "布兰登·泰勒的新作《晚来的人》以爱荷华城为背景，描绘了一群居民——有的享有特权，有的没有——但他们都意识到自己的可能性正在收缩。小说深入探讨了阶级、欲望与艺术抱负的交织，以及年轻人在面对有限未来时的焦虑与挣扎。泰勒以细腻的笔触和敏锐的洞察力，呈现了当代美国社会中个体命运的无奈与韧性。这部作品值得一读，因为它不仅延续了泰勒对身份与关系的深刻探索，更以冷静而富有同情心的视角，揭示了在资源与机会不均等的世界里，人们如何努力寻找属于自己的位置。",
+      "summary_en": "Brandon Taylor’s novel, ‘The Late Americans,’ is set in Iowa City and follows a group of residents—some privileged, some not—all aware that their possibilities are contracting. The novel delves into the intersections of class, desire, and artistic ambition, capturing the anxiety and struggle of young people facing limited futures. With delicate prose and sharp insight, Taylor portrays the resignation and resilience of individual lives in contemporary American society. This book is worth reading because it extends Taylor’s profound exploration of identity and relationships, offering a cool yet compassionate perspective on how people strive to find their place in a world of unequal resources and opportunities."
+    },
+    {
+      "category": "书籍",
+      "source": "纽约时报书评",
+      "original_link": "https://www.nytimes.com/2023/05/20/books/best-martin-amis-books.html",
+      "title_cn": "马丁·艾米斯最佳书籍指南",
+      "title_en": "Martin Amis’s Best Books: A Guide",
+      "summary_cn": "马丁·艾米斯共出版15部小说，以其机智和语言创造力广受赞誉。这份指南梳理了他的最佳作品，为读者提供了一份进入艾米斯文学世界的路线图。无论是其早期讽刺经典还是后期深刻反思，本指南都能帮助读者理解艾米斯为何被视为当代英语文学的重要声音，值得所有文学爱好者收藏参考。",
+      "summary_en": "Martin Amis published 15 novels, acclaimed for their wit and linguistic ingenuity. This guide surveys his best books, offering readers a roadmap into Amis's literary world. From his early satirical classics to his later profound reflections, the guide helps readers understand why Amis is regarded as a significant voice in contemporary English literature—a valuable reference for all literary enthusiasts."
+    },
+    {
+      "category": "书籍",
+      "source": "纽约时报书评",
+      "original_link": "https://www.nytimes.com/article/best-romance-books.html",
+      "title_cn": "2024年迄今为止最佳浪漫小说",
+      "title_en": "The Best Romance Novels of 2024 (So Far)",
+      "summary_cn": "本文精选2024年已出版的最性感、最令人心动的浪漫小说，为寻求逃避现实爱情故事的读者提供指南。这些作品涵盖多种子类型，既有甜蜜治愈的现代爱情，也有充满张力的历史浪漫，共同点是情感浓烈、化学反应十足。推荐理由在于：它们能让你暂时脱离现实压力，沉浸于纯粹的心动与欢愉，同时展现当代浪漫小说在人物塑造和情感深度上的高水准。无论你是资深 romance 读者还是初次尝试，这份书单都能帮你找到下一本让你彻夜难眠的佳作。",
+      "summary_en": "This article curates the sexiest and most swoon-worthy romance novels published in 2024 so far, serving as a guide for readers seeking escapist love stories. The selections span various subgenres—from sweet and healing contemporary romance to tension-filled historicals—all united by intense emotions and sizzling chemistry. Why it's worth reading: these books offer a temporary escape from reality into pure heart-fluttering delight, while showcasing the high caliber of character development and emotional depth in contemporary romance. Whether you're a seasoned romance reader or a newcomer, this list will help you find your next unputdownable read."
+    },
+    {
+      "category": "成长视频",
+      "source": "Huberman Lab (YouTube)",
+      "original_link": "https://www.youtube.com/shorts/eUQrj0fTl8Y",
+      "title_cn": "刻意受冷能提升记忆力？科学证据来了",
+      "title_en": "DELIBERATE COLD TO IMPROVE MEMORY (?!)",
+      "summary_cn": "刻意冷暴露能可靠提升肾上腺素、去甲肾上腺素和多巴胺，而对皮质醇影响甚微。Huberman Lab播客与记忆专家Larry Cahill博士对谈揭示：学习后经历温和压力（如冷暴露）可增强记忆保留，其机制与压力事件难以忘记同理；而阻断肾上腺素受体的β受体阻滞剂反而会降低记忆至基线以下。本期还探讨了记忆的性别差异与激素关系。值得一看，因为这是将神经科学转化为可操作记忆增强策略的前沿对话。",
+      "summary_en": "Deliberate cold exposure reliably boosts adrenaline, norepinephrine, and dopamine with negligible cortisol impact. On the Huberman Lab podcast, memory expert Dr. Larry Cahill explains that mild stress following learning can enhance memory retention—the same mechanism that makes stressful events hard to forget—while beta blockers that block adrenaline receptors can reduce memory below baseline. The episode also covers sex differences in memory and their hormonal basis. Worth watching as a cutting-edge conversation translating neuroscience into actionable memory-enhancement strategies."
+    },
+    {
+      "category": "成长视频",
+      "source": "Huberman Lab (YouTube)",
+      "original_link": "https://www.youtube.com/watch?v=69dViygYEyI",
+      "title_cn": " essentials：如何建立体能和耐力 | Andy Galpin博士",
+      "title_en": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+      "summary_cn": "本期Huberman Lab Essentials邀请运动生理学专家Andy Galpin博士，深入探讨耐力训练的科学与实用策略。内容涵盖如何选择运动、融入“运动零食”、高强度间歇训练以及长时间稳态训练，以提升心血管健康、代谢灵活性和整体体能。无论你是健身新手还是进阶者，都能从中获得可操作的方法来优化训练效果、增强耐力并促进长期健康。",
+      "summary_en": "In this episode of Huberman Lab Essentials, Dr. Andy Galpin, an expert in exercise physiology, discusses the science and practical strategies of endurance training. The conversation covers how to select exercises, incorporate exercise snacks, high-intensity intervals, and long-duration steady-state training to improve cardiovascular fitness, metabolic flexibility, and overall physical performance. Whether you're a beginner or advanced athlete, you'll gain actionable tools to optimize training, build endurance, and support long-term health."
+    },
+    {
+      "category": "成长视频",
+      "source": "Huberman Lab (YouTube)",
+      "original_link": "https://www.youtube.com/shorts/ZXWTTacxvJc",
+      "title_cn": "激素避孕如何改变你的记忆：拉里·卡希尔博士详解",
+      "title_en": "How Hormonal Contraception Changes Your Memory | Dr. Larry Cahill",
+      "summary_cn": "加州大学欧文分校神经生物学教授拉里·卡希尔博士深入解析男女记忆形成的差异，以及雌激素、睾酮等激素如何影响记忆内容。本视频重点探讨激素避孕对记忆的改变，并延伸至错误记忆、创伤影响，以及现代医学为何必须重视大脑处理的性别差异。卡希尔博士正是将女性特异性神经科学研究推向主流的关键人物，其见解兼具颠覆性与严谨性，值得每一位关注脑科学与性别医学的人观看。",
+      "summary_en": "Dr. Larry Cahill, Professor of Neurobiology at UC Irvine, explores sex differences in memory formation and how hormones like estrogen and testosterone shape what we remember. This video focuses on how hormonal contraception alters memory, extending to false memories, trauma effects, and why modern medicine must embrace male-female differences in brain processing. Cahill, who brought female-specific neuroscience into the mainstream, offers both provocative and rigorous insights valuable for anyone interested in brain science and sex-based medicine."
+    },
+    {
+      "category": "成长视频",
+      "source": "Huberman Lab (YouTube)",
+      "original_link": "https://www.youtube.com/watch?v=MqVTEJSLqr0",
+      "title_cn": "男女记忆差异的神经生物学真相：激素、压力与虚假记忆 | Larry Cahill博士",
+      "title_en": "Male and Female Differences in Memory | Dr. Larry Cahill",
+      "summary_cn": "为什么男女对同一事件的记忆截然不同？神经生物学家Larry Cahill博士基于数十年研究，揭示雌激素与睾酮如何塑造记忆的编码与提取，压力激素如何在不同性别中产生相反效果，以及创伤、避孕药与虚假记忆的深层关联。本期内容直击现代医学的核心盲区——若忽视大脑处理的性别差异，精准医疗便无从谈起。无论你是关注认知科学的从业者，还是想理解自身记忆运作的普通人，这都是一堂不容错过的必修课。",
+      "summary_en": "Why do men and women remember the same event so differently? Neurobiologist Dr. Larry Cahill draws on decades of research to reveal how estrogen and testosterone shape memory encoding and retrieval, how stress hormones produce opposite effects across sexes, and the deep connections between trauma, birth control, and false memories. This episode strikes at a core blind spot in modern medicine—precision therapeutics are impossible without accounting for sex differences in brain processing. Whether you're a cognitive science professional or simply curious about how your own memory works, this is essential listening."
+    },
+    {
+      "category": "成长视频",
+      "source": "Huberman Lab (YouTube)",
+      "original_link": "https://www.youtube.com/shorts/Ji-N7w1BhMw",
+      "title_cn": "观点只是概念：当它们与你的自我紧密绑定时，你便容易被冒犯",
+      "title_en": "OPINIONS ARE CONCEPTS. IF THEY ARE STRONGLY LINKED TO YOUR EGO, YOU WILL BE EASILY OFFENDED.",
+      "summary_cn": "埃克哈特·托利在Huberman Lab播客中揭示：观点本质是概念，一旦与自我（ego）过度绑定，任何异议都会让你感到被冒犯。被赞美同样危险——它也是自我依附概念的信号。本期节目提供实用工具，帮助你观察自我的边界，区分“与自我绑定的概念”和“概念本身”，从而在关系、自然与内心世界中获得更多平静与喜悦。值得看，因为它教你如何从反应性中解放，活出更临在的生活。",
+      "summary_en": "Eckhart Tolle on the Huberman Lab podcast reveals that opinions are concepts, and when they are strongly linked to your ego, any disagreement makes you feel offended. Being flattered is equally dangerous—it signals an ego attached to concepts. The episode offers practical tools to observe where your ego starts and stops, and to distinguish between ego-linked concepts and concepts as separate things, so you can experience relationships, nature, and your inner landscape with more peace and joy. Worth watching because it teaches you how to free yourself from reactivity and live with greater presence."
+    },
+    {
+      "category": "成长视频",
+      "source": "Huberman Lab (YouTube)",
+      "original_link": "https://www.youtube.com/shorts/jZoTujYPduM",
+      "title_cn": "快速入睡的4个科学方法",
+      "title_en": "4 THINGS TO DO TO FALL ASLEEP",
+      "summary_cn": "睡眠是身心健康的基础，但许多人受咖啡因、焦虑等因素困扰难以入眠。本视频从神经科学角度给出4个可控方法：通过热浴或冷敷降低核心体温、长呼气减慢心率、将思绪转向皮肤触觉的内感受、以及缓慢左右移动眼球模拟摇晃效果。这些方法简单安全、零成本，尤其适合被杂念或生理唤醒阻碍入睡的人群，值得一试。",
+      "summary_en": "Sleep is foundational for mental and physical health, yet many struggle with caffeine, anxiety, and other barriers. This video offers four science-backed, controllable techniques: lower core body temperature via hot bath or cool compress, slow heart rate with long exhales, shift from thoughts to skin-level interoception, and move eyes slowly side-to-side to mimic rocking. Simple, safe, and free—worth trying for anyone whose mind or body keeps them awake."
+    },
+    {
+      "category": "成长视频",
+      "source": "Huberman Lab (YouTube)",
+      "original_link": "https://www.youtube.com/watch?v=KVDs3-zuTyo",
+      "title_cn": "成长必修课：如何更高效地学习并创造最佳未来 | Tim Ferriss",
+      "title_en": "Essentials: How to Learn Better & Create Your Best Future | Tim Ferriss",
+      "summary_cn": "本期Huberman Lab Essentials邀请到畅销书作家、技术投资人Tim Ferriss，深入探讨探索精神、自我实验与精通之道。他坦诚分享与抑郁、自杀念头及童年创伤抗争的经历，并给出建立有意义职业关系、寻找导师、优先个人成长的实用策略。无论你正面临成长瓶颈还是寻求突破，这期对话都提供了兼具深度与操作性的洞见，值得一看。",
+      "summary_en": "In this Huberman Lab Essentials episode, bestselling author and tech investor Tim Ferriss explores exploration, self-experimentation, and mastery. He candidly discusses his struggles with depression, suicidal thoughts, and childhood trauma, while offering practical strategies for building meaningful professional relationships, finding mentors, and prioritizing personal growth. Whether you're facing a growth plateau or seeking a breakthrough, this conversation delivers both depth and actionable insight—well worth watching."
+    },
+    {
+      "category": "成长视频",
+      "source": "Huberman Lab (YouTube)",
+      "original_link": "https://www.youtube.com/shorts/HrcT5tZyQ8E",
+      "title_cn": "感谢每一位阅读或收听《Protocols》的读者：登顶《纽约时报》畅销榜的科研实践指南",
+      "title_en": "Thank You! To everyone who has read or listened to my recently released book Protocols",
+      "summary_cn": "斯坦福神经科学家Huberman感谢读者支持其新书《Protocols》登顶《纽约时报》畅销榜。本书系统整合了睡眠、运动、压力调控、营养、光照与激素等科学方案，并设专注力、动机、学习与神经可塑性专章，以及涵盖悲伤应对、目标与生活平衡、任务切换的个人成长内容。既可通读也可按需检索，附作者亲录有声版，已译成十余种语言。适合希望用科学方法优化身心表现与日常决策的读者。",
+      "summary_en": "Stanford neuroscientist Andrew Huberman thanks readers for making his new book Protocols a #1 New York Times bestseller. The book compiles science-based protocols for sleep, exercise, stress control, nutrition, light and hormones, with dedicated chapters on focus, motivation, learning and neuroplasticity, plus personal development topics such as navigating grief, balancing goal pursuit with life, and task switching. It can be read cover to cover or consulted by topic, is available in over a dozen languages, and includes an audiobook narrated by the author. Ideal for readers seeking evidence-based tools to optimize mental and physical performance."
+    },
+    {
+      "category": "成长视频",
+      "source": "Ali Abdaal (YouTube)",
+      "original_link": "https://www.youtube.com/watch?v=1_qcGHcEgQo",
+      "title_cn": "我求求你开始做YouTube频道吧",
+      "title_en": "i'm begging you to start a YouTube channel",
+      "summary_cn": "Ali Abdaal用自己的亲身经历告诉你：九年前在宿舍拍视频的他，如今经营着在线商学院并即将搬入新办公室。这支视频回答了他被问得最多的关于起步做YouTube的问题——YouTube究竟为他的人生带来了什么、如果从未按下上传键他会在哪里、以及为什么你的前几个视频只是一场实验。如果你一直在犹豫要不要开始，这支视频会给你最直接的动力和清晰的行动框架。",
+      "summary_en": "Ali Abdaal shares his personal journey: nine years ago he was making videos in his university dorm room, and now he runs an online business school and is about to move into a new office. In this video, he answers the questions he gets asked most about starting a YouTube channel—what YouTube actually did for his life, where he thinks he'd be if he'd never pressed upload, and why your first few videos are just an experiment. If you've been hesitating to start, this video gives you the most direct motivation and a clear action framework."
+    },
+    {
+      "category": "成长视频",
+      "source": "Ali Abdaal (YouTube)",
+      "original_link": "https://www.youtube.com/watch?v=8Be_s4TRj8s",
+      "title_cn": "如果我想在2027年月入1万美元，我会这样做",
+      "title_en": "If I Wanted to Make $10k/Month in 2027, I'd Do This",
+      "summary_cn": "这期视频是Ali Abdaal整合多年经验形成的从零创业8步路线图，涵盖选择商业模式、找到可售之物、确定想法与定价、获取并成交首位客户，以及如何兼顾本职工作。内容系统且按顺序排列，并包含与Daniel Priestley的销售对谈片段，适合想低成本启动副业或线上生意的行动者。",
+      "summary_en": "This video is Ali Abdaal's complete 8-step roadmap for starting a business from scratch, compiled from years of content and sales session clips with Daniel Priestley. It covers choosing the right business model, finding what you can sell, selecting your idea and price, landing and closing your first client, and making time alongside a job. Systematic and ordered, it's ideal for action-takers who want to launch a low-cost side hustle or online business."
+    },
+    {
+      "category": "成长视频",
+      "source": "Ali Abdaal (YouTube)",
+      "original_link": "https://www.youtube.com/watch?v=vghv2DLGvVg",
+      "title_cn": "朝九晚五的陷阱：为什么看似稳定的工作，反而最危险？",
+      "title_en": "The 9-5 Trap, Explained",
+      "summary_cn": "如果你有一份工作，你其实已经在经营一家企业，只不过只有一个客户，而它支付你100%的收入。本视频深入剖析：为什么所谓“安全”的工作往往并不安全；为什么当更多人愿意为你付费时，自由与安全感反而会携手而来；以及一项关键技能，让你无需立刻辞职就能走上这条路。适合所有渴望突破单一收入来源、追求真正职业安全感的职场人观看。",
+      "summary_en": "If you have a job, you're already running a business—just with one customer who pays 100% of your income. This video explores why the supposedly safe job often isn't that safe, why freedom and security go hand in hand once more people are paying you, and the one skill that gets you there without having to quit your job just yet. A must-watch for anyone seeking to break free from a single income source and build true career security."
+    },
+    {
+      "category": "成长视频",
+      "source": "Ali Abdaal (YouTube)",
+      "original_link": "https://www.youtube.com/watch?v=PiwBdhcpsxQ",
+      "title_cn": "如果我从零开始，2027年我会这样赚钱",
+      "title_en": "How I'd Make Money in 2027 (If I Had to Start Over)",
+      "summary_cn": "如果明天醒来一无所有——没有业务、没有资金、没有人脉，你会怎么做？Ali Abdaal在这期视频中给出了他的完整答案：从明确目标、制定计划到建立日常系统，一步步拆解如何仅靠三个客户实现年入10万美元。这不是空洞的励志鸡汤，而是一套可复制的实操框架，无论你处于创业的哪个阶段，都能从中找到自己的下一步行动。适合所有渴望用最小资源启动副业或独立事业的人观看。",
+      "summary_en": "If you woke up tomorrow with nothing—no business, no money, no network—what would you actually do? In this video, Ali Abdaal gives his complete answer: from clarifying goals and building a plan to establishing a daily system, he breaks down exactly how to reach $100K a year with just three clients. This isn't empty motivational talk—it's a replicable, actionable framework that anyone can follow, no matter what stage of entrepreneurship you're at. A must-watch for anyone eager to launch a side hustle or independent business with minimal resources."
+    },
+    {
+      "category": "成长视频",
+      "source": "Ali Abdaal (YouTube)",
+      "original_link": "https://www.youtube.com/watch?v=Y0-xv7bNVvU",
+      "title_cn": "一个AI提示词，帮你整理整个人生",
+      "title_en": "This One AI Prompt Will Organise Your Entire Life",
+      "summary_cn": "这个视频介绍了一个能系统化整理生活的AI提示词，将生产力、时间管理和目标设定的精华浓缩为五步：绘制人生地图、定义季度任务、构建GPS导航、制定周计划蓝图、识别错位。提示词像教练一样逐一向你提问，最终帮你生成清晰的人生组织方案。适合感到生活混乱、想用AI提升效率的人观看，尤其适合有野心但时间有限的人群。",
+      "summary_en": "This video introduces an AI prompt that systematically organizes your entire life, distilling the best of productivity, time management, and goal-setting into five steps: map your life, define quarterly quests, build your GPS, create a weekly blueprint, and identify misalignment. The prompt asks you one question at a time like a coach, ultimately generating a clear life organization plan. It's ideal for anyone feeling overwhelmed and looking to use AI for efficiency, especially those with more ambition than time."
+    },
+    {
+      "category": "成长视频",
+      "source": "Ali Abdaal (YouTube)",
+      "original_link": "https://www.youtube.com/watch?v=L9GHmwO4-uw",
+      "title_cn": "如果我全职工作期间创业，我会这样做",
+      "title_en": "If I Started a Business While Working Full-Time, I'd Do This",
+      "summary_cn": "如果你薪水不错却感觉收入有天花板，这期视频值得一看。Ali Abdaal 拆解了大多数工资为何有上限、突破上限的两条路径、如何围绕人们愿意付费解决的问题来包装你的技能，以及从第一个客户到可规模化产品的杠杆阶梯。适合想在不辞职的情况下启动副业或在线生意的职场人，提供可操作的框架和免费工作簿。",
+      "summary_en": "If you earn a good salary but feel there's a ceiling on your income, this video is for you. Ali Abdaal breaks down why most salaries are capped, the two ways past it, how to package your skills around problems people will happily pay to solve, and the leverage ladder from your first client all the way to scalable products. Ideal for professionals who want to start a side business or online venture without quitting their jobs, with actionable frameworks and a free workbook."
+    },
+    {
+      "category": "成长视频",
+      "source": "Ali Abdaal (YouTube)",
+      "original_link": "https://www.youtube.com/shorts/ex3Vtitol6E",
+      "title_cn": "让受众开心的最佳方式之一：提供免费资源 #广告",
+      "title_en": "One of the best ways to make your audience happy is by providing free resources... #ad",
+      "summary_cn": "在Instagram上经营业务，仅发布有用内容远远不够，还需为感兴趣的人提供下一步行动的路径，比如发送免费资源、询问反馈或推荐合适的产品服务。本视频介绍如何借助Manychat自动化这些对话，无需手动发送数百条私信，当用户在帖子下评论关键词时，系统会自动发送相关资源并跟进确认，大幅提升效率。视频还提供Manychat Pro免费试用30天的链接，适合希望优化社群互动与转化流程的创作者观看。",
+      "summary_en": "Building a business on Instagram requires more than just posting useful content—you need to give interested people a way to take the next step, such as sending them a free resource, asking whether it helped, or pointing them toward a relevant product or service. This video shows how to automate those conversations with Manychat, eliminating the need to manually send hundreds of DMs. When users comment a keyword on posts, it automatically delivers the relevant resource and follows up to confirm receipt, greatly improving efficiency. A link for a free 30-day trial of Manychat Pro is also provided, making this valuable for creators looking to optimize community engagement and conversion workflows."
+    },
+    {
+      "category": "成长视频",
+      "source": "Ali Abdaal (YouTube)",
+      "original_link": "https://www.youtube.com/watch?v=G2tBWRHif6Q",
+      "title_cn": "如何致富：我在商学院演讲中给创业新手的全部建议",
+      "title_en": "How to Get Rich (My Talk at a Business School)",
+      "summary_cn": "Ali Abdaal 在香港中文大学商学院做了一场从炉边谈话升级为白板实战的演讲，面向想第一次创业的学生和职场人。他系统拆解了从零起步的关键路径：如何找到靠谱的创业点子、该把产品卖给谁、如何用内容撬动流量，以及如何在还有主业时挤出时间启动副业。这不是空泛的励志鸡汤，而是一套可立刻上手的行动框架，适合每一个想把想法变成生意却不知从何下手的人。",
+      "summary_en": "In this talk at CUHK Business School in Hong Kong, Ali Abdaal turns a fireside chat into a whiteboard session packed with practical advice for first-time founders. He walks through how to find a viable business idea, who to sell to, how to leverage content, and how to make time to start a business while still employed. Rather than vague motivation, this is an actionable framework for anyone who wants to turn an idea into a real business but doesn't know where to begin."
+    }
+  ]
+}
