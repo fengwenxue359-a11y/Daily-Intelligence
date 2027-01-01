@@ -1,5 +1,5 @@
 {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "items": [
     {
       "category": "财经",
@@ -7,17 +7,17 @@
       "original_link": "https://www.wsj.com/articles/nikkei-may-rise-as-weak-yen-raises-earnings-hopes-776a8056?mod=rss_markets_main",
       "title_cn": "DeepSeek引发AI板块全面抛售，美股大幅下挫",
       "title_en": "Stocks Sink in Broad AI Rout Sparked by China's DeepSeek",
-      "summary_cn": "中国AI公司DeepSeek以低成本模型冲击市场，引发美股AI板块全面抛售，投资者开始质疑此前对AI算力投入的估值逻辑。该事件标志着全球AI竞争格局的重大转变，值得关注的是：低成本高性能模型是否会重塑整个AI产业链的估值体系，以及中美AI竞赛进入新阶段后资本市场的重新定价。",
-      "summary_en": "Chinese AI company DeepSeek's low-cost model triggered a broad selloff in US AI stocks, prompting investors to question the valuation logic behind prior AI compute spending. This event marks a major shift in the global AI competitive landscape. Key takeaways: whether low-cost, high-performance models will reshape the valuation framework across the entire AI supply chain, and how capital markets will reprice as the US-China AI race enters a new phase."
+      "summary_cn": "中国AI公司DeepSeek以极低成本实现高性能模型，引发市场对AI算力投资逻辑的重新审视。美股AI相关板块遭遇广泛抛售，投资者担忧此前对英伟达等算力巨头的估值溢价过于激进。这一事件标志着AI竞争格局可能从算力军备竞赛转向效率驱动，值得关注的是，低成本模型是否会颠覆现有AI产业链的利润分配格局。",
+      "summary_en": "Chinese AI firm DeepSeek's high-performance model achieved at extremely low cost has prompted a market rethink of AI compute investment logic. A broad sell-off hit US AI-related stocks as investors worry that valuation premiums for compute giants like Nvidia were overly aggressive. This event signals a potential shift in AI competition from a compute arms race to efficiency-driven models. The key question worth watching is whether low-cost models will disrupt the profit distribution across the existing AI supply chain."
     },
     {
       "category": "财经",
       "source": "华尔街日报-市场",
       "original_link": "https://www.wsj.com/articles/gold-edges-lower-feds-rate-decision-in-focus-09dbfceb?mod=rss_markets_main",
-      "title_cn": "COMEX黄金与白银期货收跌",
+      "title_cn": "Comex黄金与白银期货收跌",
       "title_en": "Comex Gold, Silver Settle Lower",
-      "summary_cn": "COMEX黄金与白银期货双双收低，反映市场对美联储利率路径与美元走势的重新定价。贵金属回调值得关注，因其往往预示避险情绪降温或实际利率预期上行，对资产配置与通胀对冲策略具有参考意义。",
-      "summary_en": "Comex gold and silver futures both settled lower, reflecting the market's repricing of the Federal Reserve's rate path and the direction of the U.S. dollar. The pullback in precious metals is worth watching, as it often signals easing safe-haven demand or rising real-rate expectations, offering useful context for asset allocation and inflation-hedging strategies."
+      "summary_cn": "Comex黄金与白银期货双双收低，反映市场对美联储利率路径与美元走势的重新定价。贵金属短线承压的核心在于实际利率上行与避险需求降温的叠加，投资者需关注后续通胀数据与央行表态对金价中枢的影响，以及白银在工业需求支撑下的相对韧性。",
+      "summary_en": "Comex gold and silver futures both settled lower, reflecting the market's repricing of the Federal Reserve's rate path and U.S. dollar dynamics. The near-term pressure on precious metals stems from a combination of rising real yields and cooling safe-haven demand. Investors should watch upcoming inflation data and central bank commentary for signals on the medium-term price level, as well as silver's relative resilience supported by industrial demand."
     },
     {
       "category": "财经",
@@ -25,8 +25,8 @@
       "original_link": "https://www.wsj.com/articles/deepseek-us-ai-stocks-nvidia-broadcom-6cdfae81?mod=rss_markets_main",
       "title_cn": "DeepSeek撼动不了美国AI巨头",
       "title_en": "DeepSeek Won't Sink U.S. AI Titans",
-      "summary_cn": "DeepSeek以低成本高性能引发市场对美国AI巨头的恐慌，但本文指出这种担忧被过度放大。美国科技巨头在算力基础设施、生态壁垒和商业化能力上的深厚护城河并未被撼动，DeepSeek的突破更多是效率创新的信号而非颠覆性威胁。值得看的是，文章冷静拆解了“低成本模型冲击论”的逻辑漏洞，帮助投资者分辨短期情绪波动与长期竞争格局的真实变化。",
-      "summary_en": "DeepSeek's low-cost, high-performance model has triggered market panic over U.S. AI giants, but this article argues the fear is overblown. American tech titans' moats in compute infrastructure, ecosystem lock-in, and commercialization remain intact; DeepSeek's breakthrough signals efficiency innovation rather than disruption. Worth reading for its冷静 dissection of the 'low-cost model shock' narrative, helping investors separate short-term sentiment from real shifts in the long-term competitive landscape."
+      "summary_cn": "DeepSeek以低成本高性能引发市场对美国AI巨头估值泡沫的担忧，但本文指出这种恐慌被夸大。美国科技巨头拥有算力生态、企业客户黏性和多元化营收，DeepSeek的冲击更多是催化效率竞争而非颠覆格局。值得看的是，文章拆解了“低成本模型=巨头末日”的逻辑谬误，并提示投资者关注真正的风险点：AI资本开支回报周期与监管变数，而非单一模型的价格战。",
+      "summary_en": "DeepSeek's low-cost, high-performance model has sparked fears of a valuation bubble for U.S. AI giants, but this article argues the panic is overblown. American tech titans possess computing ecosystems, enterprise customer stickiness, and diversified revenue streams; DeepSeek's impact is more a catalyst for efficiency competition than a disruptive overhaul. Worth reading: the piece debunks the fallacy that 'low-cost model = doom for giants' and flags the real risks for investors—AI capex payback cycles and regulatory uncertainty—rather than a single-model price war."
     },
     {
       "category": "财经",
@@ -34,8 +34,8 @@
       "original_link": "https://www.wsj.com/articles/financial-services-roundup-market-talk-94f52cba?mod=rss_markets_main",
       "title_cn": "金融服务市场综述：市场对话",
       "title_en": "Financial Services Roundup: Market Talk",
-      "summary_cn": "本栏目汇总金融服务领域的最新市场动态与行业对话，涵盖银行、保险、资产管理等细分板块的关键信息。通过梳理市场参与者的观点与交易动向，帮助读者快速把握金融板块的整体脉搏与潜在投资机会。内容聚焦市场热点话题与机构观点，适合关注金融行业短期波动与中长期趋势的投资者参考。",
-      "summary_en": "This roundup aggregates the latest market developments and industry dialogue across financial services, covering key updates in banking, insurance, and asset management. By synthesizing market participants' views and trading activity, it helps readers quickly grasp the overall pulse of the financial sector and potential investment opportunities. Focusing on hot topics and institutional perspectives, it is suitable for investors tracking both short-term volatility and medium-to-long-term trends in financials."
+      "summary_cn": "本文汇总了金融服务领域的最新市场动态与行业对话，涵盖银行、保险、资产管理等细分板块的关键趋势与观点。内容聚焦于市场参与者对利率环境、监管变化及业务转型的实时解读，为读者提供一线从业者的视角与判断。值得关注的是，这些市场对话往往揭示了机构策略调整的早期信号，有助于把握金融服务业短期走向与潜在风险。",
+      "summary_en": "This roundup compiles the latest market developments and industry dialogue in financial services, covering key trends and perspectives across banking, insurance, and asset management. It focuses on market participants' real-time interpretations of interest rate environments, regulatory changes, and business transformation, offering readers frontline insights and judgments. Notably, these market talks often reveal early signals of institutional strategy shifts, helping to gauge short-term directions and potential risks in the financial services sector."
     },
     {
       "category": "财经",
@@ -43,8 +43,8 @@
       "original_link": "https://www.wsj.com/articles/arabica-coffee-prices-hit-new-high-on-u-s-colombia-tariff-spat-582446fe?mod=rss_markets_main",
       "title_cn": "美哥关税争端推高阿拉比卡咖啡价格至历史新高",
       "title_en": "Arabica Coffee Prices Hit Record on U.S., Colombia Tariff Spat",
-      "summary_cn": "美国与哥伦比亚之间的关税摩擦正将阿拉比卡咖啡价格推至历史高位。作为全球主要咖啡出口国，哥伦比亚面临美国加征关税的威胁，市场担忧供应链受阻将加剧全球咖啡供应紧张。与此同时，巴西等主要产区产量前景不确定，进一步放大了价格上行风险。对于投资者和消费者而言，这场贸易争端不仅关乎一杯咖啡的成本，更折射出地缘政治对大宗商品市场的深远影响，值得密切关注后续谈判进展与价格传导效应。",
-      "summary_en": "A tariff spat between the United States and Colombia is pushing Arabica coffee prices to record highs. As a major global coffee exporter, Colombia faces the threat of U.S. tariffs, raising market concerns that supply chain disruptions will worsen global coffee tightness. Meanwhile, uncertain production prospects in key origins such as Brazil are further amplifying upside price risks. For investors and consumers alike, this trade dispute is not just about the cost of a cup of coffee—it reflects the far-reaching impact of geopolitics on commodity markets, making it worth closely watching the subsequent negotiations and price transmission effects."
+      "summary_cn": "美国与哥伦比亚之间的关税摩擦正在重塑全球咖啡贸易格局。作为全球最大的阿拉比卡咖啡生产国之一，哥伦比亚面临美国加征关税的直接冲击，供应链不确定性骤增，推动阿拉比卡期货价格突破历史高位。这一事件折射出贸易保护主义对大宗商品市场的连锁效应：关税不仅抬高消费端成本，更可能迫使进口商转向替代产地，重塑全球咖啡供应链版图。对于投资者而言，咖啡期货的波动性加剧意味着新的套利窗口与风险敞口并存；对于依赖咖啡进口的烘焙商和零售品牌，成本压力传导或引发新一轮涨价潮，值得密切关注后续谈判进展与价格传导路径。",
+      "summary_en": "The tariff spat between the United States and Colombia is reshaping the global coffee trade landscape. As one of the world's largest producers of Arabica coffee, Colombia faces direct pressure from U.S. tariffs, causing supply chain uncertainty to surge and pushing Arabica futures to record highs. This event reflects the cascading effects of trade protectionism on commodity markets: tariffs not only raise consumer costs but may also force importers to shift to alternative origins, redrawing the global coffee supply chain map. For investors, heightened volatility in coffee futures means new arbitrage windows and risk exposures coexist; for roasters and retail brands reliant on coffee imports, cost pass-through pressures may trigger a new wave of price hikes, making it worth closely monitoring the progress of negotiations and price transmission channels."
     },
     {
       "category": "财经",
@@ -52,17 +52,17 @@
       "original_link": "https://www.wsj.com/articles/safe-haven-currencies-strengthen-amid-fears-over-global-tariffs-9964e17a?mod=rss_markets_main",
       "title_cn": "DeepSeek冲击引发避险潮：瑞郎与日元双双走强",
       "title_en": "Swiss franc, Japanese yen Rise as DeepSeek News Boosts Safe Havens",
-      "summary_cn": "DeepSeek最新消息引发市场避险情绪升温，瑞士法郎与日元作为传统避险货币同步走强。这一动向值得关注，因为它折射出投资者对科技股估值与AI竞争格局的重新定价，资金正从风险资产向安全资产转移。若避险需求持续，可能预示市场对增长前景与政策不确定性的担忧加深，外汇与权益市场的联动值得密切跟踪。",
-      "summary_en": "News around DeepSeek has triggered a flight to safety, lifting the Swiss franc and Japanese yen as traditional haven currencies. This is worth watching because it reflects investors repricing tech valuations and the AI competitive landscape, with capital rotating from risk assets into safe havens. If demand for safety persists, it may signal deepening concerns over growth prospects and policy uncertainty, making the interplay between FX and equity markets a key dynamic to track."
+      "summary_cn": "DeepSeek最新消息撼动全球市场情绪，避险资产需求迅速升温，瑞郎与日元同步走强。该事件值得关注，因为它折射出AI竞争格局变化正从科技板块外溢至外汇与全球风险偏好：投资者在重新评估美股AI叙事的同时，正将资金转向传统避险货币。若避险情绪持续，瑞郎、日元强势可能加大套息交易平仓压力，并影响美元与新兴市场资金流向。",
+      "summary_en": "News around DeepSeek has shaken global market sentiment, triggering a rapid surge in demand for safe-haven assets and pushing both the Swiss franc and the Japanese yen higher. This is worth watching because it shows how shifts in the AI competitive landscape are spilling over from tech stocks into foreign exchange and broader risk appetite: while investors reassess the U.S. AI narrative, capital is rotating toward traditional safe-haven currencies. If risk aversion persists, franc and yen strength could intensify carry-trade unwinding and affect the dollar and emerging-market capital flows."
     },
     {
       "category": "财经",
       "source": "华尔街日报-市场",
       "original_link": "https://www.wsj.com/articles/u-s-natural-gas-futures-fall-on-shifting-weather-forecasts-1ef3e457?mod=rss_markets_main",
-      "title_cn": "天气预测转向，天然气价格应声下跌",
+      "title_cn": "天气预报转向，天然气价格承压回落",
       "title_en": "Natural Gas Falls on Shifting Weather Forecasts",
-      "summary_cn": "天然气期货因最新气象模型调整而承压下行，市场对取暖需求的预期随之走弱。值得关注的是，天气预报的边际变化正成为短期气价波动的核心驱动因素，反映出当前市场对供需平衡的敏感度极高——在库存与产量相对稳定的背景下，任何需求端的预期修正都可能被迅速定价。这为交易者提供了观察市场情绪与仓位调整的窗口。",
-      "summary_en": "Natural gas futures came under pressure as updated weather models shifted, weakening expectations for heating demand. What makes this worth watching is that marginal changes in weather forecasts have become the core driver of short-term gas price swings, reflecting the market's high sensitivity to supply-demand balance—with inventories and production relatively stable, any revision to demand expectations is quickly priced in. This offers traders a window into market sentiment and positioning adjustments."
+      "summary_cn": "天然气期货因最新天气预报变化而走低，市场对取暖需求的预期随之调整。天气是短期气价最敏感的变量，本次回落反映出交易员正快速重估供需平衡。值得关注的是，在库存与产量仍处高位背景下，任何需求端的边际转弱都可能放大价格波动，投资者需密切跟踪气象模型更新与资金流向。",
+      "summary_en": "Natural gas futures fell as updated weather forecasts shifted, prompting the market to revise its expectations for heating demand. Weather is the most sensitive short-term driver of gas prices, and this decline reflects traders rapidly reassessing the supply-demand balance. Notably, with inventories and production still elevated, any marginal softening in demand could amplify price volatility, making it essential for investors to closely track weather model updates and capital flows."
     },
     {
       "category": "财经",
@@ -70,44 +70,44 @@
       "original_link": "https://www.wsj.com/articles/building-products-distributor-qxo-launching-hostile-bid-for-beacon-de024410?mod=rss_markets_main",
       "title_cn": "建材分销商QXO对Beacon发起敌意收购",
       "title_en": "Building-Products Distributor QXO Launches Hostile Bid for Beacon",
-      "summary_cn": "建材分销商QXO对竞争对手Beacon发起敌意收购，此举可能重塑行业竞争格局。值得关注的是，敌意收购在建材分销领域较为罕见，反映出QXO扩张野心及行业整合加速趋势。交易结果将影响供应链议价能力与市场份额分配，投资者需关注后续报价变化及Beacon董事会的防御策略。",
-      "summary_en": "Building-products distributor QXO has launched a hostile bid for rival Beacon, a move that could reshape industry competition. Notably, hostile takeovers are rare in the building-products distribution sector, signaling QXO's expansion ambitions and accelerating industry consolidation. The outcome will affect supply-chain bargaining power and market share allocation; investors should watch for subsequent bid revisions and Beacon's board defense strategy."
+      "summary_cn": "建材分销商QXO对竞争对手Beacon发起敌意收购，此举可能重塑北美建材分销行业格局。值得关注的是，这是该领域罕见的敌意收购，反映了行业整合压力加剧，以及QXO通过并购扩张的激进战略。交易结果将影响供应链议价能力与市场竞争态势。",
+      "summary_en": "Building-products distributor QXO has launched a hostile bid for rival Beacon, a move that could reshape the North American building-materials distribution landscape. The deal is notable as a rare hostile takeover in the sector, reflecting intensifying consolidation pressure and QXO's aggressive M&A-driven expansion strategy. The outcome will affect supply-chain bargaining power and competitive dynamics."
     },
     {
       "category": "财经",
       "source": "CNBC-财经",
       "original_link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-      "title_cn": "亚洲小国斯里兰卡将率先推出空中出租车旅游服务",
+      "title_cn": "亚洲小国斯里兰卡将率先运营空中出租车，亿航获首张海外运营证",
       "title_en": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-      "summary_cn": "中国空中出租车公司亿航周三获得斯里兰卡颁发的航空运营许可证，这是中国以外的首张此类证书。斯里兰卡由此成为全球首个允许游客乘坐空中出租车观光旅游的国家，标志着城市空中交通商业化迈出关键一步。亿航的自动驾驶飞行器有望在旅游观光领域率先落地，为全球空中出租车运营提供监管范本，也凸显中国eVTOL技术出海的竞争力。值得关注的是，这一突破能否推动更多国家开放低空旅游市场，以及安全监管框架能否跟上商业化步伐。",
-      "summary_en": "Chinese air taxi company Ehang received an air operator certificate from Sri Lanka on Wednesday, the first such certificate issued outside China. Sri Lanka is set to become the first country to fly tourists in air taxis, marking a key step toward commercializing urban air mobility. Ehang's autonomous aerial vehicles are expected to pioneer sightseeing applications, offering a regulatory template for global air taxi operations and highlighting the competitiveness of Chinese eVTOL technology abroad. The key question is whether this breakthrough will encourage more countries to open low-altitude tourism markets and whether safety oversight can keep pace with commercialization."
+      "summary_cn": "中国亿航智能获斯里兰卡颁发的首张海外空中出租车运营证，标志着载人无人机商业化迈出关键一步。斯里兰卡有望成为全球首个用空中出租车接待游客的国家，这不仅为亿航打开国际市场，也为全球城市空中交通监管提供了可复制的范本。值得关注的是，适航认证与运营许可的突破，将加速低空经济从概念走向落地。",
+      "summary_en": "Chinese air taxi company EHang has received an air operator certificate from Sri Lanka, its first outside China, marking a key step toward commercializing passenger-carrying drones. Sri Lanka is set to become the first country to fly tourists in air taxis, opening international markets for EHang and offering a replicable regulatory model for urban air mobility worldwide. The breakthrough in airworthiness and operating certification is worth watching as it accelerates the low-altitude economy from concept to reality."
     },
     {
       "category": "财经",
       "source": "CNBC-财经",
       "original_link": "https://www.cnbc.com/2026/12/30/prediction-market-traders-are-split-on-rate-outlook-for-2027.html",
-      "title_cn": "预测市场交易员对2027年利率路径看法分歧",
+      "title_cn": "预测市场交易员对2027年利率路径分歧严重",
       "title_en": "Prediction market traders are split on rate outlook for 2027",
-      "summary_cn": "预测市场交易员对央行2027年利率路径存在明显分歧：市场认为加息25、50或75个基点的概率相近，缺乏一致方向。这种罕见的分化格局值得关注，它反映出市场对通胀黏性、政策拐点及经济软着陆前景的定价高度不确定，也意味着利率波动风险可能被低估，对债券、外汇及利率敏感型资产配置具有重要参考价值。",
-      "summary_en": "Prediction market traders are notably split on the central bank's rate path for 2027, assigning similar odds to hikes of exactly 25, 50, or 75 basis points with no clear consensus. This unusual divergence is worth watching: it signals deep uncertainty over sticky inflation, policy turning points, and the soft-landing outlook, suggesting rate volatility risk may be underpriced and offering important implications for bonds, FX, and rate-sensitive asset allocation."
+      "summary_cn": "预测市场显示，交易员对央行明年加息幅度的预期高度分散：加息25、50或75个基点的概率几乎相当。这种罕见的分歧意味着市场缺乏共识，也暗示利率路径存在极大不确定性，值得关注其背后对通胀、经济数据及政策信号的解读。",
+      "summary_en": "Prediction markets show traders are highly divided on the pace of rate hikes next year, with roughly equal odds assigned to increases of exactly 25, 50, or 75 basis points. This rare dispersion signals a lack of consensus and points to significant uncertainty over the rate path, making it worth watching how markets interpret inflation, economic data, and policy signals."
     },
     {
       "category": "财经",
       "source": "CNBC-财经",
       "original_link": "https://www.cnbc.com/2026/12/30/fed-officials-see-more-rate-hikes-ahead-with-some-open-to-bigger-moves-minutes-show.html",
-      "title_cn": "美联储会议纪要：官员认为需进一步加息，部分对更大步伐持开放态度",
+      "title_cn": "美联储会议纪要：官员预计将继续加息，部分支持更大步伐",
       "title_en": "Fed officials see more rate hikes ahead, with some open to bigger moves, minutes show",
-      "summary_cn": "美联储12月会议纪要显示，官员们普遍认为未来仍需进一步加息以遏制通胀，且部分官员对更大幅度加息持开放态度。纪要揭示了决策层对通胀顽固性的担忧，以及政策路径上存在的分歧，为市场判断加息终点和节奏提供了关键线索，值得投资者密切关注。",
-      "summary_en": "The minutes of the Fed's December meeting show that officials generally agreed further rate hikes are needed to curb inflation, with some open to larger moves. The minutes reveal policymakers' concerns about persistent inflation and divisions over the policy path, offering key clues for markets to gauge the terminal rate and pace of tightening, making it essential reading for investors."
+      "summary_cn": "美联储12月会议纪要显示，官员们普遍预计将继续加息以对抗通胀，且部分官员对更大幅度加息持开放态度。这份纪要揭示了美联储内部对政策路径的分歧与鹰派倾向，值得关注的是，它暗示了未来利率可能高于市场预期，对全球资产定价和汇率走势构成关键指引。",
+      "summary_en": "The minutes of the Fed's December meeting show that officials generally expect further rate hikes to combat inflation, with some open to larger moves. The minutes reveal internal divisions and a hawkish tilt, and are worth watching because they signal that future rates may be higher than markets expect, offering key guidance for global asset pricing and currency trends."
     },
     {
       "category": "财经",
       "source": "CNBC-财经",
       "original_link": "https://www.cnbc.com/2026/12/29/what-2027-has-in-store-for-prediction-markets.html",
-      "title_cn": "2026年预测市场迎来关键转折，2027年将走向何方？",
+      "title_cn": "2026年成预测市场关键之年，2027年将走向何方？",
       "title_en": "2026 was a pivotal year for prediction markets. What awaits them in 2027",
-      "summary_cn": "2026年，体育赛事成为预测市场增长的核心引擎，但真正的变量在法庭与国会。本文梳理监管机构与立法者可能采取的下一步行动，揭示这一新兴资产类别面临的法律边界与合规风险。对于关注金融创新与监管博弈的读者，这是一份不可错过的前瞻性分析——预测市场的下一站，取决于政策而非技术。",
-      "summary_en": "Sports drove prediction market growth in 2026, but the real variable lies in courts and Congress. This piece maps out potential next moves by regulators and lawmakers, revealing the legal boundaries and compliance risks facing this emerging asset class. For readers tracking financial innovation and regulatory博弈, this forward-looking analysis is essential—the next chapter for prediction markets hinges on policy, not technology."
+      "summary_cn": "2026年，体育赛事成为预测市场增长的核心引擎，但真正的变局在2027年：法院与国会可能重塑行业规则。本文梳理监管动向与法律挑战，揭示预测市场从边缘走向主流的关键转折，值得关注政策风险与合规路径的读者细读。",
+      "summary_en": "Sports drove prediction market growth in 2026, but the real inflection point arrives in 2027 as courts and Congress may reshape the industry's rules. This piece maps the regulatory and legal developments that could move prediction markets from fringe to mainstream—essential reading for anyone tracking policy risk and compliance pathways."
     },
     {
       "category": "财经",
@@ -115,179 +115,197 @@
       "original_link": "https://www.cnbc.com/2026/12/28/2026-markets-in-six-charts-sp-500-nvidia-oil-and-the-fed.html",
       "title_cn": "从AI豪赌到石油冲击：六张图回顾动荡的2026年",
       "title_en": "From AI bets to oil shocks: Turbulent 2026 in six charts",
-      "summary_cn": "2026年，创纪录的股市反弹、剧烈波动的AI交易、石油供应中断以及货币政策转向，共同构成了一场对投资者风险偏好的全面压力测试。本文以六张关键图表为线索，串联起全年最具决定性的市场事件，揭示繁荣与冲击如何交替重塑资产定价逻辑。值得一读，因为它不仅复盘了动荡本身，更帮助读者看清AI叙事、能源风险与政策拐点之间的联动机制，为判断下一阶段市场走向提供结构化视角。",
-      "summary_en": "In 2026, a record-breaking stock rally, a tumultuous AI trade, oil supply disruptions and a reversal in monetary policy combined to stress-test investor risk appetite. Through six key charts, this piece traces the year's most decisive market events and shows how booms and shocks alternately reshaped asset-pricing logic. It is worth reading because it not only revisits the turbulence itself but also clarifies the linkages among the AI narrative, energy risks and policy turning points, offering a structured lens for judging where markets may head next."
+      "summary_cn": "2026年，创纪录的股市涨势、剧烈波动的AI交易、石油供应中断与货币政策转向交织，全面考验了投资者的风险偏好。本文以六张关键图表复盘全年走势，揭示AI热潮背后的估值隐忧、地缘冲突对能源价格的冲击，以及央行政策转向如何重塑市场逻辑。对于希望理解本轮周期拐点与未来配置方向的读者，这是一份不可错过的年度复盘。",
+      "summary_en": "In 2026, a record-breaking stock rally, a tumultuous AI trade, oil supply disruptions and a reversal in monetary policy combined to test investor risk appetite. This piece uses six key charts to review the year, revealing valuation concerns behind the AI boom, the impact of geopolitical conflict on energy prices, and how central bank policy shifts reshaped market logic. For readers seeking to understand this cycle's turning point and future allocation directions, it is an essential annual review."
     },
     {
       "category": "财经",
       "source": "CNBC-财经",
       "original_link": "https://www.cnbc.com/2026/12/28/trump-fed-rates-inflation-warsh.html",
-      "title_cn": "特朗普炮轰美联储为美国“最危险敌人”，施压要求降息",
+      "title_cn": "特朗普称美联储是美国“最危险的敌人”，呼吁降息",
       "title_en": "The Federal Reserve is the 'most dangerous enemy' of the U.S., Trump says, calling for lower rates",
-      "summary_cn": "特朗普公开将美联储定性为美国“最大且最危险的敌人”，其威胁程度甚至超过中俄等外部对手，并借此呼吁降息。此番言论将白宫与央行的政策分歧推向罕见的高度，凸显政治压力对货币政策独立性的冲击。值得关注的是，在通胀与选举交织的背景下，总统对美联储的公开攻击可能扰乱市场预期，并引发对央行独立性的深层担忧。",
-      "summary_en": "Trump publicly labeled the Federal Reserve as the U.S.'s 'biggest and most dangerous enemy,' ranking it as a greater threat than external rivals like China or Russia, and used the claim to call for lower interest rates. The remarks escalate the White House's clash with the central bank to a rare intensity, highlighting political pressure on monetary policy independence. Worth watching: with inflation and elections intertwined, the president's public attacks on the Fed could unsettle market expectations and raise deeper concerns about central bank independence."
+      "summary_cn": "特朗普再度将矛头指向美联储，称其而非中俄才是美国“最大且最危险的敌人”，并公开呼吁降息。此番言论凸显白宫与央行在货币政策上的紧张关系，也折射出大选年对利率走向的政治博弈。值得关注的是，若政治压力持续侵蚀美联储独立性，可能影响市场对通胀治理与美元信用的预期，投资者需警惕政策不确定性带来的资产波动。",
+      "summary_en": "Trump once again aimed at the Federal Reserve, calling it — not China or Russia — the country's 'biggest and most dangerous enemy' and publicly urging rate cuts. The remarks highlight tensions between the White House and the central bank over monetary policy and reflect the political battle over interest rates in an election year. Worth watching: if political pressure continues to erode Fed independence, it could affect market expectations for inflation control and dollar credibility, and investors should watch for asset volatility driven by policy uncertainty."
     },
     {
       "category": "财经",
       "source": "CNBC-财经",
       "original_link": "https://www.cnbc.com/2026/12/24/ai-thats-weaponized-makes-cybersecurity-2027s-top-play-heitzmann-.html",
-      "title_cn": "早期Airbnb投资人Rick Heitzmann：AI武器化令网络安全成为2027年首选投资方向",
+      "title_cn": "Airbnb早期投资人Rick Heitzmann：AI武器化让网络安全成为我2027年的头号投资主题",
       "title_en": "Weaponized AI makes cybersecurity my top play in 2027, says early Airbnb investor Rick Heitzmann",
-      "summary_cn": "FirstMark Capital创始人兼合伙人Rick Heitzmann表示，由于AI驱动的网络攻击急剧上升，他正积极加码网络安全领域的投资。作为Airbnb早期投资人，Heitzmann的判断具有风向标意义：AI正在将网络攻击从偶发事件变为规模化、自动化的常态威胁，企业防御需求随之刚性化。这意味着网络安全不仅是2027年最具确定性的投资主题之一，更可能成为AI时代企业支出的核心优先级。投资者值得关注的是，这一逻辑并非短期炒作，而是由攻击面扩大与防御成本上升共同驱动的结构性趋势。",
-      "summary_en": "FirstMark Capital founder and partner Rick Heitzmann says he is aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks. As an early Airbnb investor, Heitzmann's call carries signal value: AI is turning cyberattacks from sporadic incidents into scaled, automated, persistent threats, making enterprise defense spending increasingly non-discretionary. That makes cybersecurity one of the most certain investment themes for 2027 and likely a core budget priority in the AI era. For investors, the key takeaway is that this is not a short-term fad but a structural trend driven by an expanding attack surface and rising defense costs."
+      "summary_cn": "FirstMark Capital创始人兼合伙人Rick Heitzmann表示，由于AI驱动的网络攻击急剧上升，他正大举投资网络安全领域。作为Airbnb的早期投资人，他的判断具有风向标意义：当攻击者用AI武装自己，防御端的安全需求将从“合规成本”变为“刚性支出”，网络安全或成为2027年最具确定性的科技投资主线。",
+      "summary_en": "FirstMark Capital founder and partner Rick Heitzmann says he is aggressively investing in cybersecurity names due to the meteoric rise in AI-driven attacks. As an early Airbnb investor, his call carries weight: as attackers weaponize AI, security spending shifts from a compliance cost to a must-have, making cybersecurity one of the most certain tech investment themes for 2027."
     },
     {
       "category": "财经",
       "source": "CNBC-财经",
       "original_link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-      "title_cn": "风险的价格：飓风、战争与厄尔尼诺阴影下，保险公司2027年展望",
+      "title_cn": "风险的价格：飓风、战争与厄尔尼诺阴影下的2027年保险业展望",
       "title_en": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-      "summary_cn": "专家向CNBC表示，尽管灾害与地缘政治风险持续存在，2027年亚洲大部分地区的商业保险费率可能仍将承压。本文值得关注之处在于：它揭示了保险业在气候灾害频发、战争风险上升与厄尔尼诺扰动叠加下的定价困境——风险并未消失，但费率却难以上行，这背后是承保能力过剩与竞争加剧的结构性矛盾，对理解亚洲保险市场未来两年的盈利逻辑与风险敞口具有前瞻意义。",
-      "summary_en": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC. This piece is worth reading because it reveals the pricing dilemma facing insurers as frequent climate disasters, rising war risks and El Niño disruptions stack up: risks have not disappeared, yet rates struggle to rise, reflecting a structural tension between excess underwriting capacity and intensifying competition. It offers a forward-looking view on the profitability logic and risk exposure of Asia's insurance market over the next two years."
+      "summary_cn": "专家向CNBC表示，尽管灾害与地缘政治风险持续存在，2027年亚洲大部分地区的商业保险费率可能仍将承压。本文值得关注之处在于：它揭示了保险业在气候灾害频发、战争风险上升与厄尔尼诺现象叠加下的定价困境——费率承压意味着保险公司利润空间受挤压，也反映出亚洲商业保险市场供需格局的变化，对理解区域风险管理成本与保险业盈利前景具有参考价值。",
+      "summary_en": "Commercial insurance rates could stay under pressure across much of Asia in 2027, even as disaster and geopolitical risks persist, experts told CNBC. This piece is worth reading because it reveals the pricing dilemma facing insurers as climate disasters, war risks and El Niño converge: pressured rates squeeze profit margins and signal shifting supply-demand dynamics in Asia's commercial insurance market, offering insight into regional risk-management costs and the sector's earnings outlook."
     },
     {
       "category": "财经",
       "source": "彭博社-市场",
-      "original_link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
-      "title_cn": "油价创五年最大年涨幅后，市场为2027年供应过剩与动荡做准备",
-      "title_en": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
-      "summary_cn": "油价以五年最大年度涨幅收官，美国可能重启对伊朗打击的报道成为推手。但交易员正为2027年做准备：供应过剩与动荡风险并存。值得看的是，当前地缘政治溢价与中长期基本面走弱之间的张力，将如何重塑能源市场格局与投资逻辑。",
-      "summary_en": "Oil is closing out its biggest annual gain in five years, lifted by reports that the US may resume attacks on Iran. Yet traders are bracing for 2027, when oversupply and turmoil threaten in equal measure. The key question worth watching: how the tension between current geopolitical premiums and weakening medium-term fundamentals will reshape energy markets and investment logic."
+      "original_link": "https://www.bloomberg.com/news/articles/2027-01-01/rbi-chief-sees-limited-hit-to-india-s-growth-from-rate-hike",
+      "title_cn": "印度央行行长：加息对经济增长冲击有限",
+      "title_en": "RBI Chief Sees Limited Hit to India’s Growth From Rate Hike",
+      "summary_cn": "印度央行行长桑杰·马尔霍特拉淡化了12月大幅加息可能引发经济放缓的担忧，强调印度经济足够强劲，能够承受紧缩冲击。在通胀压力与增长前景的博弈中，这一表态释放出政策层对经济韧性的信心，值得关注的是其能否在抑制通胀的同时避免硬着陆。",
+      "summary_en": "Reserve Bank of India Governor Sanjay Malhotra downplayed concerns that December's jumbo rate hike could trigger a slowdown, asserting that India's economy is strong enough to withstand the tightening. Amid the tension between inflation control and growth prospects, his remarks signal policy confidence in economic resilience—worth watching whether the central bank can tame inflation without causing a hard landing."
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
+      "title_cn": "巴拿马前总统马蒂内利因奥德布雷希特腐败案被判洗钱罪",
+      "title_en": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
+      "summary_cn": "巴拿马刑事法院裁定前总统里卡多·马蒂内利在涉及巴西建筑巨头奥德布雷希特的陈年贿赂丑闻中犯有洗钱罪。此案追溯至十多年前的腐败网络，奥德布雷希特作为拉美多国政要贿赂案的核心角色，其引发的连锁司法追责持续发酵。马蒂内利成为该地区又一位因跨国腐败案被定罪的前领导人，凸显拉美反腐风暴的深度与持续性，也再次警示跨国商业贿赂对民主治理的侵蚀。",
+      "summary_en": "A Panamanian criminal court convicted former President Ricardo Martinelli of money laundering in a corruption case tied to a decade-old bribery scandal involving Brazilian construction giant Odebrecht. The case traces back to a corruption network over a decade old, with Odebrecht at the heart of bribery schemes involving political elites across Latin America, triggering a sustained wave of judicial accountability. Martinelli becomes yet another former leader in the region convicted in a transnational graft case, underscoring the depth and persistence of Latin America's anti-corruption reckoning and renewing warnings about how cross-border commercial bribery erodes democratic governance."
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
+      "title_cn": "1987年股灾如何意外促成一段姻缘：首席经济学家的求婚故事",
+      "title_en": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
+      "summary_cn": "彭博首席经济学家Lou Crandall在Odd Lots播客中回忆1987年股灾当天的亲身经历，讲述这场金融风暴如何意外成为他人生转折点，促使他向妻子求婚。这期节目以独特视角将宏观市场动荡与个人命运交织，展现了危机时刻的人性温度与决策心理，值得一听。",
+      "summary_en": "Bloomberg chief economist Lou Crandall recalls the day of the 1987 stock market crash and how the financial turmoil unexpectedly became a turning point in his personal life, leading him to propose to his wife. In this episode of Odd Lots with Tracy Alloway and Joe Wiesenthal, Crandall offers a rare glimpse into how macro market upheaval intersects with personal decisions, revealing the human side of crisis moments."
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
+      "title_cn": "分散投资策略在动荡年份再度跑输股票",
+      "title_en": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
+      "summary_cn": "在波动剧烈的市场年份中，广泛分散投资的策略再次落后于单纯持有股票的表现，所谓的“分散化熊市”持续印证其名。本文揭示了多元化配置在当前环境下的结构性困境：当股债相关性上升、资产轮动加速时，传统分散化不仅未能有效降低风险，反而拖累了收益。对于依赖资产配置框架的投资者而言，这一现象值得深思——分散化究竟是风险管理工具，还是收益的隐形税负？",
+      "summary_en": "In a volatile market year, broad diversification strategies once again underperformed simply holding stocks, as the so-called 'bear market in diversification' continues to live up to its name. This piece highlights the structural dilemma facing diversified allocation in the current environment: when stock-bond correlations rise and asset rotation accelerates, traditional diversification not only fails to effectively reduce risk but also drags on returns. For investors relying on asset allocation frameworks, this phenomenon warrants reflection—is diversification a risk management tool or a hidden tax on returns?"
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/emerging-stocks-set-for-fourth-year-of-gains-as-oil-heralds-risk",
+      "title_cn": "新兴市场股市连续四年上涨，油价飙升预示新风险",
+      "title_en": "Emerging Stocks Clutch Fourth Year of Gains as Oil Heralds Risk",
+      "summary_cn": "新兴市场股市指数在2026年收官之际录得连续第四年年度上涨，显示资金对新兴经济体的持续青睐。然而，油价飙升正释放新的风险信号，可能推高通胀并迫使央行收紧政策，从而威胁这一涨势的延续。投资者需关注能源价格与货币政策路径的博弈，判断新兴市场资产能否在2027年抵御外部冲击。",
+      "summary_en": "An index of emerging-market stocks posted a fourth straight annual gain as 2026 drew to a close, underscoring sustained investor appetite for developing economies. However, surging oil prices are signaling fresh risks ahead, potentially stoking inflation and forcing central banks to tighten policy, which could threaten the rally's durability. Investors should watch the interplay between energy prices and monetary policy paths to gauge whether emerging-market assets can withstand external shocks in 2027."
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
+      "title_cn": "油价飙升与战争忧虑施压，美股美债年末双双下挫",
+      "title_en": "Stocks Slide as Oil Surges on Fresh War Worries",
+      "summary_cn": "2027年最后一个交易日，中东紧张局势、科技板块疑虑与美联储加息预期三重压力叠加，推动原油上涨、美股与美债同步走低。标普500跌0.9%录得四个月连跌，纳指100跌1.1%；10年期美债收益率升至5.2%，为1999年以来年末收盘最高。尽管标普全年仍涨6.1%，但年末抛售与收益率突破关键位，预示2027年开局面临地缘风险与利率路径的双重考验，值得投资者警惕。",
+      "summary_en": "On the final trading day of 2027, a confluence of Middle East tensions, doubts over the technology sector and expectations of Federal Reserve rate hikes pushed crude oil higher while dragging US stocks and Treasuries lower. The S&P 500 fell 0.9% to cap a four-month losing streak, while the Nasdaq 100 dropped 1.1%; the 10-year Treasury yield climbed to 5.2%, the highest year-end close since 1999. Although the S&P still gained 6.1% for the year, the year-end selloff and the yield's break above a key level signal that 2027 opens under the dual weight of geopolitical risk and the rate path—a combination investors should watch closely."
+    },
+    {
+      "category": "财经",
+      "source": "彭博社-市场",
+      "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/us-futures-slump-as-surging-copper-oil-reignite-inflation-fears",
+      "title_cn": "美股年末收官创2015年以来最差交易日，通胀担忧与地缘风险双重施压",
+      "title_en": "Stocks Close Out Year With Worst Final Trading Day Since 2015",
+      "summary_cn": "美股以十余年来最差年末交易日收官，投资者同时消化多重通胀触发因素：美国新关税推升铜价，伊朗军事打击报道刺激油价飙升，叠加美债收益率急升，市场情绪全面承压。值得关注的是，这并非单一事件冲击，而是关税政策、地缘冲突与利率预期三重压力在年末流动性薄弱时点的集中释放，预示新一年市场开局可能面临更复杂的宏观环境。",
+      "summary_en": "US stocks closed out the year with their worst final trading day in over a decade as investors digested a fresh wave of inflation triggers: soaring copper prices on new US tariffs, surging oil on reports of military strikes on Iran, and a spike in Treasury yields adding to the pressure. What makes this noteworthy is that it was not a single shock but a convergence of tariff policy, geopolitical conflict, and rate expectations hitting thin year-end liquidity, signaling a more complex macro backdrop for the new year."
     },
     {
       "category": "财经",
       "source": "彭博社-市场",
       "original_link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-      "title_cn": "伊朗局势推升油价，关税消息提振铜价：市场综述",
-      "title_en": "Oil Gains on Iran Report, Copper Jumps on Tariff: Markets Wrap",
-      "summary_cn": "地缘政治与贸易政策同时扰动大宗商品市场。原油因特朗普考虑重启对伊朗军事打击的报道而跳涨，铜等金属则受美国新进口关税消息提振。两条主线分别指向中东风险溢价与供应链重构，投资者需关注油价波动对通胀预期的传导，以及关税对工业金属需求的短期刺激与长期扭曲。",
-      "summary_en": "Geopolitical and trade policy developments are simultaneously unsettling commodity markets. Crude oil jumped after reports that President Donald Trump is weighing renewed military strikes on Iran, while copper and other metals climbed on news of new US import tariffs. The two threads point to Middle East risk premiums and supply-chain restructuring, respectively; investors should watch how oil volatility feeds into inflation expectations and how tariffs may boost industrial metal demand in the short term while distorting it over the longer run."
-    },
-    {
-      "category": "财经",
-      "source": "彭博社-市场",
-      "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/copper-spikes-after-us-announces-tariffs-on-imports-of-the-metal",
-      "title_cn": "美国宣布对精炼铜进口征收15%关税，铜价应声飙升",
-      "title_en": "Copper Spikes After US Announces Tariffs on Imports of the Metal",
-      "summary_cn": "美国宣布自1月1日起对进口精炼铜征收15%关税，铜价随即大幅上涨。此举标志着贸易保护主义延伸至关键工业金属领域，可能重塑全球铜贸易流向，推高美国制造业成本，并引发市场对供应链紧张和通胀压力的担忧。投资者需关注后续是否引发贸易伙伴反制及对铜相关产业链的连锁影响。",
-      "summary_en": "Copper prices surged after the US announced a 15% tariff on imports of refined copper starting January 1. The move extends trade protectionism to a key industrial metal, potentially reshaping global copper trade flows, raising US manufacturing costs, and fueling concerns over supply chain tightness and inflationary pressure. Investors should watch for retaliatory measures from trading partners and cascading effects across the copper value chain."
-    },
-    {
-      "category": "财经",
-      "source": "彭博社-市场",
-      "original_link": "https://www.bloomberg.com/news/newsletters/2026-12-31/india-rupee-posts-longest-losing-streak-in-25-years-on-dollar-demand",
-      "title_cn": "美元需求旺盛，印度卢比创25年来最长连跌纪录",
-      "title_en": "India Rupee Posts Longest Losing Streak in 25 Years on Dollar Demand",
-      "summary_cn": "印度卢比正经历25年来最长的连续下跌周期，主要受美元需求攀升拖累。然而，尽管近期持续走弱，卢比仍是本季度亚洲表现最佳的货币，这一反差凸显出其在区域货币中的相对韧性。值得关注的是，卢比连续贬值与亚洲最优表现并存的矛盾格局，折射出美元走强背景下新兴市场货币的分化态势，也暗示印度央行可能面临汇率管理与资本流动之间的政策权衡。",
-      "summary_en": "The Indian rupee is experiencing its longest losing streak in 25 years, driven by rising dollar demand. Yet despite the recent slide, the rupee remains Asia's best-performing currency this quarter—a striking contrast that highlights its relative resilience among regional peers. The coexistence of a prolonged decline and top regional performance reflects the divergence among emerging market currencies amid broad dollar strength, and suggests the Reserve Bank of India may face a policy trade-off between exchange rate management and capital flows."
-    },
-    {
-      "category": "财经",
-      "source": "彭博社-市场",
-      "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/gold-set-for-worst-year-since-2013-as-war-and-rate-hikes-bite",
-      "title_cn": "黄金料创2013年以来最差年度表现：战争与加息双重夹击",
-      "title_en": "Gold Set for Worst Year Since 2013 as War and Rate Hikes Bite",
-      "summary_cn": "黄金正走向2013年以来最大年度跌幅，为动荡的一年画上句号。美伊战争、人工智能押注的瓦解以及全球货币政策转向紧缩，共同推动贵金属上演了惊人逆转。值得关注的是，传统避险资产在地缘冲突与利率上行并存的罕见组合下失效，这揭示了市场定价逻辑的深层变化：当战争推高通胀预期、进而强化加息路径时，黄金的避险光环反而被利率成本所吞噬。这一反常走势对资产配置与避险策略具有重要警示意义。",
-      "summary_en": "Gold is heading for its biggest annual loss since 2013, capping a tumultuous year. The US-Iran war, the unraveling of artificial intelligence bets and a global shift toward tighter monetary policy fueled an extraordinary reversal for precious metals. What makes this worth watching is that the traditional safe-haven asset failed under the rare combination of geopolitical conflict and rising rates, revealing a deeper shift in market pricing logic: when war lifts inflation expectations and thereby reinforces the rate-hike path, gold's safe-haven appeal is instead consumed by the cost of higher rates. This anomalous trend carries important warnings for asset allocation and hedging strategies."
-    },
-    {
-      "category": "财经",
-      "source": "彭博社-市场",
-      "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/china-s-lng-imports-set-for-eight-year-low-as-war-curbs-demand",
-      "title_cn": "美伊战争推高价格抑制需求，中国LNG进口量恐创八年新低",
-      "title_en": "China’s LNG Imports Set For Eight-Year Low as War Curbs Demand",
-      "summary_cn": "美伊战争引发的价格飙升正显著抑制中国这一全球最大LNG买家的需求，使其进口量面临八年来的最低水平。这一趋势不仅反映了地缘政治冲突对能源市场的直接冲击，更揭示出高价格环境下需求弹性的变化。值得关注的是，作为全球能源转型关键过渡燃料的LNG，其贸易流向和定价逻辑可能因此发生结构性调整，对全球天然气市场供需格局及中国能源安全策略产生深远影响。",
-      "summary_en": "The price surge triggered by the US-Iran war is significantly curbing demand from China, one of the world's largest LNG buyers, pushing its imports toward an eight-year low. This trend not only reflects the direct impact of geopolitical conflict on energy markets but also reveals shifts in demand elasticity under high-price conditions. Notably, the trade flows and pricing logic of LNG—a key transition fuel in the global energy shift—may undergo structural adjustments, with profound implications for the global natural gas supply-demand landscape and China's energy security strategy."
-    },
-    {
-      "category": "财经",
-      "source": "彭博社-市场",
-      "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/copper-to-cap-turbulent-year-with-first-annual-drop-since-2022",
-      "title_cn": "铜价将录得2022年以来首次年度下跌，尽管买家争抢供应",
-      "title_en": "Copper to Cap Turbulent Year With First Annual Drop Since 2022",
-      "summary_cn": "铜价正走向2022年以来首次年度下跌，尽管买家仍在争抢供应。这一年贸易壁垒与人工智能热潮的剧烈摇摆颠覆了全球市场，铜价在供需紧张与宏观扰动之间反复拉锯。值得关注的是，供应焦虑并未转化为价格支撑，反映市场对需求前景与政策风险的定价已压过现货紧张逻辑，为2026年铜市走向提供了关键观察窗口。",
-      "summary_en": "Copper is heading for its first annual decline since 2022, even as buyers scramble for supplies. Trade barriers and wild swings in AI enthusiasm have upended the global market, leaving prices caught between tight supply and macro disruptions. Notably, supply anxiety has failed to translate into price support, suggesting demand outlook and policy risk now outweigh spot tightness—a key signal for copper's trajectory in 2026."
-    },
-    {
-      "category": "财经",
-      "source": "彭博社-市场",
-      "original_link": "https://www.bloomberg.com/news/articles/2026-12-31/the-us-benchmark-yield-is-set-to-end-the-year-at-25-year-peak",
-      "title_cn": "美国基准国债收益率势将创25年新高，年内突破5%",
-      "title_en": "The US Benchmark Yield Is Set to End the Year at 25-Year Peak",
-      "summary_cn": "美国10年期国债收益率势将自2001年以来首次在年末站上5%，全年涨幅由通胀焦虑与利率上行共同驱动。这一里程碑不仅折射市场对美联储“更高更久”利率路径的重新定价，也意味着全球资产定价之锚的抬升将波及房贷、企业融资与新兴市场资本流动，值得投资者高度关注。",
-      "summary_en": "The US 10-year Treasury yield is set to end the year above 5% for the first time since 2001, capping a yearly rise driven by inflation anxiety and higher interest rates. This milestone reflects markets repricing a 'higher-for-longer' Fed path and signals a higher global risk-free anchor that will ripple through mortgages, corporate borrowing and emerging-market capital flows—making it essential reading for investors."
+      "title_cn": "中东战云推高油价 美股美债年末齐跌：市场综述",
+      "title_en": "Stocks Slide as Oil Surges on Fresh War Worries: Markets Wrap",
+      "summary_cn": "年末最后一个交易日，中东紧张局势重燃推动原油飙升，美股与美债同步下挫。科技板块前景存疑叠加美联储潜在加息预期，令2027年市场展望蒙上阴影。本文梳理当日跨资产表现与驱动因素，为投资者研判新年开局风险提供关键参考。",
+      "summary_en": "On the final trading day of the year, renewed Middle East tensions sent crude oil surging while US stocks and Treasuries tumbled in tandem. Doubts over the technology sector and potential Federal Reserve rate hikes cast a shadow over the 2027 outlook. This wrap breaks down the day's cross-asset moves and drivers, offering key context for investors assessing risks into the new year."
     },
     {
       "category": "财经",
       "source": "金融时报",
-      "original_link": "https://www.ft.com/content/6310144b-27b6-4157-816e-99761d277ee7?syn-25a6b1a6=1",
-      "title_cn": "美国敦促企业加速升级加密技术",
-      "title_en": "US urges companies to accelerate efforts to upgrade encryption",
-      "summary_cn": "美国国家安全局最新警告凸显了日益加剧的担忧：人工智能可能破解支撑互联网安全的基础加密技术。该警告值得关注，因为它标志着AI对网络安全的威胁已从理论走向现实，企业若不及早升级加密标准，将面临数据泄露和系统被攻破的风险。",
-      "summary_en": "The latest National Security Agency warning highlights growing concerns that AI could crack the encryption technology underpinning internet security. This warning is worth watching because it signals that the threat of AI to cybersecurity has moved from theory to reality; companies that fail to upgrade encryption standards early will face risks of data breaches and system compromise."
+      "original_link": "https://www.ft.com/content/84a0eb67-c37c-427c-9ffa-6889de124063?syn-25a6b1a6=1",
+      "title_cn": "特朗普对加拿大汽车加征35%关税，贸易战升级引发 affordability 危机担忧",
+      "title_en": "Trump to hit Canadian cars with 35% tariff in escalation of trade war",
+      "summary_cn": "特朗普宣布对加拿大汽车征收35%关税，贸易战进一步升级。此举遭到加拿大总理马克·卡尼的强烈谴责，并可能加剧美国国内的生活成本危机。值得关注的是，这一决策不仅冲击北美汽车供应链，还可能推高车价、激化通胀，使普通消费者成为贸易博弈的买单者。",
+      "summary_en": "Trump announced a 35% tariff on Canadian cars, escalating the trade war. The move drew sharp rebuke from Canadian Prime Minister Mark Carney and threatens to worsen the U.S. affordability crisis. Worth watching: the decision could disrupt North American auto supply chains, drive up vehicle prices, and fuel inflation, making ordinary consumers pay the price of trade brinkmanship."
     },
     {
       "category": "财经",
       "source": "金融时报",
-      "original_link": "https://www.ft.com/content/8110d108-6e20-4e38-9283-b09c7b2e0463?syn-25a6b1a6=1",
-      "title_cn": "开云集团CEO失言风波：称古驰顶级客户为“待挤奶的奶牛”后道歉",
-      "title_en": "Kering CEO apologises after describing top Gucci customers as ‘cows to be milked’",
-      "summary_cn": "开云集团CEO卢卡·德·梅奥因将古驰顶级客户比作“待挤奶的奶牛”、称客户为“疯子”、员工“抑郁”而公开道歉。这番言论暴露了奢侈品巨头对核心客群的傲慢认知，也折射出古驰业绩承压下的内部焦虑。值得关注的是，在奢侈品行业增速放缓、客户忠诚度愈发脆弱的当下，高管失言如何反噬品牌信任，以及开云集团将如何修复与高净值客户的关系。",
-      "summary_en": "Kering CEO Luca de Meo has apologised after describing Gucci's top customers as 'cows to be milked', calling clients 'crazies' and staff 'depressed'. The remarks expose an arrogant view of the luxury giant's core clientele and reflect internal anxiety amid Gucci's performance pressures. Worth watching: as the luxury sector slows and customer loyalty grows more fragile, how executive gaffes erode brand trust—and how Kering plans to repair relations with its high-net-worth clients."
+      "original_link": "https://www.ft.com/content/62a58427-9b1d-4b9e-b87a-68a6b61a485e?syn-25a6b1a6=1",
+      "title_cn": "中国为何对AI的加密威胁感到担忧",
+      "title_en": "Why China is worried about AI’s encryption threat",
+      "summary_cn": "MiniMax最新模型在密码学研究上展现出意外实力，令北京警觉。这揭示了一个被忽视的风险：先进AI可能加速破解现有加密体系，威胁金融、政务与国家安全。本文值得关注，因为它将AI能力竞赛与密码安全博弈直接挂钩，提示监管者与业界需重新评估AI模型的潜在双刃剑效应。",
+      "summary_en": "Alarm bells in Beijing follow unexpected strength in cryptographic research shown by MiniMax’s latest model. This highlights a neglected risk: advanced AI could accelerate the breaking of existing encryption, threatening finance, government, and national security. The piece is worth reading because it directly links the AI capability race to the cryptographic security game, signaling that regulators and industry must reassess the potential double-edged effects of AI models."
     },
     {
       "category": "财经",
       "source": "金融时报",
-      "original_link": "https://www.ft.com/content/7b119ea3-322b-4245-82ff-5978c5077f46?syn-25a6b1a6=1",
-      "title_cn": "特朗普如何重创古巴经济",
-      "title_en": "How Trump is ravaging the Cuban economy",
-      "summary_cn": "本文剖析特朗普政府对古巴的经济绞杀策略：华盛顿一方面收紧对哈瓦那的掌控，将其更紧地拉入自身轨道，另一方面竭力切断古巴与其他国家的联系。文章揭示了这种双重施压如何系统性瓦解古巴经济，值得关注的是，它展示了美国如何通过经济杠杆重塑地缘政治格局，以及小国在大国博弈中的脆弱处境。",
-      "summary_en": "This article examines the Trump administration's economic strangulation strategy toward Cuba: Washington tightens its grip on Havana by pulling it more tightly into its own orbit while seeking to sever the island's connections to other nations. It reveals how this dual pressure systematically ravages the Cuban economy, offering insight into how the U.S. reshapes geopolitics through economic leverage and the vulnerability of small states in great-power competition."
+      "original_link": "https://www.ft.com/content/a7465965-48c5-4b97-9a77-049198f990a1?syn-25a6b1a6=1",
+      "title_cn": "美国民粹主义的新面孔：蓝领民主党人向华盛顿宣战",
+      "title_en": "The new faces of American populism",
+      "summary_cn": "蓝领民主党人正从基层崛起，以反建制姿态挑战华盛顿权力结构。这一现象揭示了美国政治版图的深层裂变：传统工人阶级选民不再满足于精英政治，转而寻求能代表其经济诉求的新声音。值得关注的是，这股民粹浪潮并非右翼专属，左翼蓝领力量的崛起可能重塑民主党议程与2024年选战格局，为理解美国政治极化提供了关键切口。",
+      "summary_en": "Blue-collar Democrats are rising from the grassroots, challenging Washington's power structure with an anti-establishment stance. This phenomenon reveals a deep fracture in the American political landscape: traditional working-class voters are no longer satisfied with elite politics and are seeking new voices that represent their economic demands. Notably, this populist wave is not exclusive to the right—the rise of left-wing blue-collar forces could reshape the Democratic agenda and the 2024 election landscape, offering a key lens for understanding American political polarization."
     },
     {
       "category": "财经",
       "source": "金融时报",
-      "original_link": "https://www.ft.com/content/ebb38f9d-05be-4d36-a44c-45fff3ea6fde",
-      "title_cn": "美国空袭无法给古巴带来更光明的未来",
-      "title_en": "US strikes won’t deliver a brighter future for Cuba",
-      "summary_cn": "特朗普政府似乎执意推动古巴政权更迭，却对后续安排毫无规划。本文指出，军事施压或空袭不仅难以带来民主转型，反而可能加剧人道危机与地区动荡。值得关注的是，文章揭示了美国外交政策中“先破坏、后思考”的典型困境，对理解当前美古关系及干预主义风险具有警示意义。",
-      "summary_en": "The Trump administration appears bent on regime change in Cuba but has no plan for what comes afterwards. This article argues that military strikes or pressure are unlikely to bring democratic transition, and may instead deepen humanitarian crisis and regional instability. It is worth reading for its insight into the typical 'destroy first, think later' dilemma in US foreign policy, offering a warning about current US-Cuba relations and the risks of interventionism."
+      "original_link": "https://www.ft.com/content/10bbd699-4882-493e-ab41-cad1e4869f1c",
+      "title_cn": "2026年投资中那些显而易见的教训",
+      "title_en": "My top 10 investing ‘duhs’ of 2026",
+      "summary_cn": "作者以幽默自嘲的口吻，盘点了2026年十条“事后看来显而易见”的投资常识。这些看似人人都懂的“duh”时刻——如分散风险、不追涨杀跌、控制情绪——恰恰是投资者最常遗忘的。文章的价值在于用亲身经历提醒读者：投资成功往往不靠复杂模型，而靠反复践行那些朴素却反人性的基本原则，值得每一位投资者对照自省。",
+      "summary_en": "In a humorous, self-deprecating tone, the author lists ten \"duh\" investing lessons from 2026—truths that seem obvious only in hindsight. These universal reminders, such as diversifying, avoiding chasing rallies and panic selling, and managing emotions, are precisely what investors forget most often. The piece is worth reading because it shows that investing success rarely depends on complex models but on repeatedly practicing simple yet counterintuitive principles—a checklist every investor can use for self-reflection."
     },
     {
       "category": "财经",
       "source": "金融时报",
-      "original_link": "https://www.ft.com/content/f68a9c97-3391-4b6b-9108-01383187b6bf?syn-25a6b1a6=1",
-      "title_cn": "美联储纪要暗示进一步加息，美股年末清淡交投中走低",
-      "title_en": "US stocks slip after Fed minutes hint at further rate rises",
-      "summary_cn": "美联储会议纪要释放继续加息信号，高借贷成本担忧主导年末清淡市况，科技股承压下行。这份纪要揭示了政策制定者对通胀顽固性的警惕，意味着利率峰值可能高于市场预期，对成长股估值构成持续压力。投资者需关注加息路径对科技板块盈利与估值的双重挤压，以及年末流动性稀薄放大波动风险。",
-      "summary_en": "Fed minutes signal further rate hikes, with worries over high borrowing costs dominating thin year-end trading and pressuring tech shares. The minutes reveal policymakers' vigilance over sticky inflation, implying a terminal rate potentially higher than market expectations and sustained pressure on growth stock valuations. Investors should watch the dual squeeze on tech earnings and valuations from the rate path, plus amplified volatility from thin year-end liquidity."
+      "original_link": "https://www.ft.com/content/5f3fc329-58a8-4fd6-bba2-ca1a603dd800",
+      "title_cn": "特朗普称对伊朗“无迫近计划”，油价因猜测先行上涨",
+      "title_en": "Trump says ‘nothing imminent’ on Iran",
+      "summary_cn": "特朗普表态对伊朗“没有迫近行动”，但市场已因美国可能发动新一轮打击的猜测推高油价。这条快讯的价值在于揭示地缘政治传言与官方口径之间的时间差：交易员往往先定价风险，白宫随后才降温。对关注能源与中东局势的读者，关键不是表态本身，而是油价对“未证实消息”的敏感度，以及后续官方澄清能否逆转涨势。",
+      "summary_en": "Trump said 'nothing imminent' on Iran, yet oil prices had already risen on speculation that the US is planning fresh strikes. The value of this brief lies in the gap between market rumor and official messaging: traders price in risk first, and the White House cools it afterward. For readers tracking energy and the Middle East, the key is not the statement itself but how sensitive oil is to unconfirmed reports—and whether later official clarifications can reverse the rally."
     },
     {
       "category": "财经",
       "source": "金融时报",
-      "original_link": "https://www.ft.com/content/55277b24-a341-446d-aaf7-90c57b4c020e?syn-25a6b1a6=1",
-      "title_cn": "石油冲击、AI焦虑与加密崩盘：2026年市场图表全记录",
-      "title_en": "Oil shocks, AI jitters and a crypto crash — 2026 in charts",
-      "summary_cn": "2026年全球市场经历三重冲击：伊朗战争颠覆债市、黄金与汇率格局，投资者对AI热潮的疑虑升温，加密货币遭遇崩盘。本文以图表形式全景复盘这轮剧烈波动，揭示地缘政治风险如何重塑资产定价逻辑，以及AI叙事从狂热转向审慎的关键转折。值得关注的是，能源与避险资产的联动变化，或预示着新一轮宏观交易主线的形成。",
-      "summary_en": "2026 delivered a triple shock to global markets: war in Iran upended bonds, gold and currencies; investors grew nervous about the AI boom; and crypto crashed. This chart-driven review captures the turbulence, showing how geopolitical risk reshaped asset pricing and how the AI narrative shifted from euphoria to caution. The shifting interplay between energy and safe-haven assets may signal a new macro trading regime."
+      "original_link": "https://www.ft.com/content/8926a9f4-670c-436a-afd2-c8eab8d94893?syn-25a6b1a6=1",
+      "title_cn": "特朗普权衡对伊朗新打击，油价与美债收益率齐涨",
+      "title_en": "Oil and Treasury yields jump as Trump weighs new strikes on Iran",
+      "summary_cn": "中东地缘风险再度升温：特朗普正权衡对伊朗发动新一轮打击，交易员担忧敌对行动重燃。油价与美债收益率同步跳涨，反映市场对供应中断与避险情绪的双重定价。值得关注的是，这一组合走势暗示通胀预期与避险需求正在角力，若冲突升级，能源价格冲击可能重新搅动全球利率路径与风险资产定价。",
+      "summary_en": "Middle East geopolitical risk is heating up again: Trump is weighing fresh strikes on Iran, and traders are fretting over a renewed flare-up of hostilities. Oil prices and Treasury yields jumped in tandem, reflecting markets pricing both supply disruption and safe-haven demand. The notable signal is that this pairing suggests inflation expectations and避险 demand are competing; if the conflict escalates, an energy price shock could once again unsettle global rate paths and risk-asset pricing."
     },
     {
       "category": "财经",
       "source": "金融时报",
-      "original_link": "https://www.ft.com/content/d48689bc-896b-49d0-af7d-1a6423838a2e?syn-25a6b1a6=1",
-      "title_cn": "索罗斯将家族办公室控制权移交开放社会基金会",
-      "title_en": "George Soros gives Open Society Foundations control of family office",
-      "summary_cn": "金融大鳄乔治·索罗斯宣布将旗下家族办公室索罗斯基金管理公司的控制权移交给开放社会基金会，并计划为公司更名。这是其商业帝国十余年来最重大的架构调整，标志着这位亿万富翁投资家正加速将财富与影响力注入其慈善事业。此举不仅重塑了索罗斯家族的财富传承路径，也可能对全球慈善资本与金融投资的互动格局产生深远影响，值得关注。",
-      "summary_en": "Billionaire investor George Soros has announced that control of his family office, Soros Fund Management, will be transferred to the Open Society Foundations, with plans to rename the firm. This marks the most significant structural change in his business empire in over a decade, signaling the financier's accelerating effort to channel his wealth and influence into his philanthropic endeavors. The move reshapes the Soros family's wealth succession path and could have a profound impact on the interaction between global philanthropic capital and financial investment, making it a development worth watching."
+      "original_link": "https://www.ft.com/content/7c30454e-41ca-47d1-a855-e5093e6a6459?syn-25a6b1a6=1",
+      "title_cn": "美股微幅收涨，却创2022年以来最差年度表现",
+      "title_en": "US stocks post slim gains in worst year since 2022",
+      "summary_cn": "美股以微幅上涨收官，却录得2022年以来最差年度表现，利率上行与AI支出担忧令此前的强劲涨势戛然而止。值得关注的是，市场正从AI叙事驱动的乐观情绪转向对估值与资本开支回报的审视，这一转向将决定新一轮周期中科技股与整体风险资产的定价逻辑。",
+      "summary_en": "US stocks ended the year with slim gains but their worst annual performance since 2022, as rising interest rates and worries over AI spending brought a storming rally to a screeching halt. The key takeaway is that the market is shifting from AI-narrative-driven optimism toward scrutiny of valuations and returns on capital expenditure—a pivot that will shape how tech stocks and risk assets are priced in the next cycle."
     },
     {
       "category": "财经",
       "source": "金融时报",
-      "original_link": "https://www.ft.com/content/9501090c-d801-4741-a4af-e69341dad080?syn-25a6b1a6=1",
-      "title_cn": "OpenAI基金会提前完成10亿美元捐赠承诺",
-      "title_en": "OpenAI Foundation beats time target for $1bn grant commitments",
-      "summary_cn": "美国最富有的慈善机构OpenAI基金会已提前达成10亿美元捐赠承诺的时间目标，目前 disbursed 了承诺资金的三分之一，用于医疗健康、AI安全和数字教育等领域。这一进展值得关注，因为它展示了AI巨头如何通过慈善承诺快速分配资金，但同时也引发对其实际影响力与透明度问题的审视。",
-      "summary_en": "The richest charity in the US, the OpenAI Foundation, has beaten its time target for $1bn in grant commitments, having disbursed a third of the pledged funds to causes including healthcare, AI safety and digital education. This is worth watching because it shows how an AI giant is rapidly allocating philanthropic commitments, while raising questions about actual impact and transparency."
+      "original_link": "https://www.ft.com/content/bfea4dfb-cde1-4f41-bc6d-0b11f8a3391d?syn-25a6b1a6=1",
+      "title_cn": "Groq请求驳回200亿美元英伟达授权交易诉讼，称“人才收购”不适用传统并购法",
+      "title_en": "Groq seeks to dismiss lawsuit over $20bn Nvidia licensing deal",
+      "summary_cn": "半导体初创公司Groq正请求法院驳回一项涉及200亿美元英伟达授权交易的诉讼，其核心抗辩是这笔“人才收购”（acqui-hire）属于意外收益，传统并购法律并不适用。此案的关键看点在于，它可能为科技行业日益普遍的人才收购交易确立法律边界，影响未来此类交易的诉讼风险与合规框架。",
+      "summary_en": "Semiconductor start-up Groq is asking a court to dismiss a lawsuit over a $20 billion Nvidia licensing deal, arguing that the 'acqui-hire' transaction was a windfall to which traditional M&A law does not apply. The case is worth watching because it could set legal boundaries for the increasingly common acqui-hire deals in tech, shaping litigation risk and compliance frameworks for such transactions going forward."
+    },
+    {
+      "category": "AI科技",
+      "source": "TechCrunch AI",
+      "original_link": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "title_cn": "AI正在创造连专家都感到陌生的数学",
+      "title_en": "AI is coming up with math that even experts find strange",
+      "summary_cn": "AI不再只是解题工具，而是开始提出人类数学家未曾设想的新数学概念与结构。本文探讨这种“陌生数学”的涌现意味着什么：它可能绕过人类直觉的局限，开辟全新的证明路径与理论框架，但也带来可解释性与验证难题。值得关注的是，这标志着AI从计算助手向知识创造者的角色转变，或将重塑数学研究的协作方式与认知边界。",
+      "summary_en": "AI is no longer just a problem-solving tool—it is beginning to propose mathematical concepts and structures that human mathematicians have never conceived. This article explores what the emergence of such 'strange math' means: it could bypass the limits of human intuition and open entirely new proof pathways and theoretical frameworks, while also raising challenges of interpretability and verification. What makes it worth reading is that it signals AI's shift from computational assistant to knowledge creator, potentially reshaping how mathematical research is conducted and where its cognitive boundaries lie."
+    },
+    {
+      "category": "AI科技",
+      "source": "TechCrunch AI",
+      "original_link": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "title_cn": "AI坟场：那些折戟沉沙的项目与初创公司持续更新名单",
+      "title_en": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "summary_cn": "这份持续更新的名单盘点了从苹果屡次跳票的Siri AI到OpenAI混乱的“超级应用”发布等未能兑现承诺或已关停的AI项目。它揭示了AI热潮背后的残酷现实：即便是巨头也难逃产品落地困境，值得关注的是，这些失败案例恰恰勾勒出行业从狂热走向理性的轨迹，为后来者提供宝贵的避坑参考。",
+      "summary_en": "This running list catalogs AI projects that failed to deliver or shut down, from Apple's repeatedly delayed Siri AI to OpenAI's messy 'super app' launch. It reveals the harsh reality behind the AI boom: even tech giants struggle with product execution. These failures chart the industry's shift from hype to rationality and offer valuable lessons for future builders."
     },
     {
       "category": "AI科技",
@@ -295,17 +313,17 @@
       "original_link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
       "title_cn": "如何关闭Google Docs中烦人的AI弹窗",
       "title_en": "How to get the AI pop-ups in your Google Docs to go away",
-      "summary_cn": "Google Docs中频繁出现的“与Gemini一起写作”弹窗正在干扰用户的写作体验。本文提供了一步到位的关闭方法，帮助用户恢复清爽的编辑界面。对于每天使用Google Docs的职场人士和写作者来说，这是一份及时且实用的操作指南，值得一看。",
-      "summary_en": "The frequent 'write with Gemini' pop-ups in Google Docs are disrupting the writing experience. This article provides a step-by-step guide to turn them off, helping users restore a clean editing interface. For professionals and writers who use Google Docs daily, this is a timely and practical how-to worth reading."
+      "summary_cn": "Google Docs中频繁出现的“与Gemini一起写作”弹窗干扰了正常编辑体验。本文提供简明操作指南，教你如何彻底关闭这些AI提示，恢复清爽的文档写作环境。对于追求效率、不希望被AI功能打断思路的用户来说，这是一份实用的去干扰手册，值得一看。",
+      "summary_en": "The frequent 'write with Gemini' pop-ups in Google Docs disrupt the editing experience. This article provides a concise guide on how to completely disable these AI prompts and restore a clean document writing environment. For users who value efficiency and don't want AI features to interrupt their workflow, this is a practical de-interruption manual worth reading."
     },
     {
       "category": "AI科技",
       "source": "TechCrunch AI",
       "original_link": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
-      "title_cn": "Meta公开描绘AI乐观图景，首席AI官私下却另有说法",
+      "title_cn": "Meta公开宣扬AI乐观叙事，首席AI官私下却描绘了另一幅图景",
       "title_en": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "summary_cn": "Meta对外持续释放AI的乐观叙事，但其首席AI官Alexandr Wang在私下场合的表态却呈现出截然不同的图景。这一反差值得关注：它揭示了科技巨头公开宣传与内部真实判断之间的落差，也提醒我们审视AI热潮背后的风险与不确定性。当企业高管在公开与私下场合给出不同版本时，投资者、员工和公众都需要更谨慎地辨别信息。",
-      "summary_en": "Meta continues to promote an optimistic narrative about AI publicly, but its chief AI officer, Alexandr Wang, painted a markedly different picture in private settings. This contrast is worth examining: it reveals the gap between corporate messaging and internal assessments, and serves as a reminder to scrutinize the risks and uncertainties behind the AI boom. When executives offer different versions of the story in public and private, investors, employees, and the public alike should be more cautious about the information they receive."
+      "summary_cn": "Meta对外一直兜售AI的乐观故事，但首席AI官Alexandr Wang在私下场合的表态却截然不同。这条信息之所以值得关注，在于它揭示了科技巨头公开叙事与内部真实判断之间的落差——当企业高管在台上讲增长与愿景，台下却在讨论风险与不确定性，外界对AI进展的认知可能被系统性美化。对投资者、监管者和公众而言，识别这种“公关版本”与“内部版本”的差距，是评估AI真实落地节奏与治理风险的关键切口。",
+      "summary_en": "Meta has been publicly selling an upbeat story about AI, but Chief AI Officer Alexandr Wang painted a very different picture in private. This is worth watching because it exposes the gap between a tech giant's public narrative and its internal assessment: while executives tout growth and vision on stage, behind closed doors they may be discussing risk and uncertainty, meaning outside perceptions of AI progress could be systematically polished. For investors, regulators, and the public, recognizing the difference between the PR version and the internal version is a key way to gauge the real pace of AI deployment and its governance risks."
     },
     {
       "category": "AI科技",
@@ -313,71 +331,62 @@
       "original_link": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
       "title_cn": "我们深挖、追问、发布：2026年最值得回顾的独家报道",
       "title_en": "We dug, we pestered, we published: our favorite scoops of 2026",
-      "summary_cn": "这篇盘点回顾了2026年最具价值的独家报道，覆盖网络安全与国防、人工智能、电动车与自动驾驶、风险投资及气候科技等关键领域。值得看的原因在于：它不是泛泛的年度总结，而是编辑团队亲历挖掘、持续追问后产出的深度调查合集，揭示了行业表面新闻之下的真实动向与权力博弈，为理解技术变革背后的资本逻辑与安全隐忧提供了第一手视角。",
-      "summary_en": "This roundup revisits the most valuable exclusive stories of 2026, spanning cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. It is worth reading because it is not a generic year-in-review but a collection of in-depth investigations produced through persistent digging and follow-up by the editorial team, revealing the real dynamics and power struggles beneath surface headlines and offering a first-hand lens on the capital logic and security concerns behind technological change."
+      "summary_cn": "这是一份年度独家报道精选，覆盖网络安全与国防、人工智能、电动车与自动驾驶、风险投资及气候科技等关键领域。值得看的原因在于：它不是泛泛的行业综述，而是记者通过持续追问与深挖获得的独家信息，往往揭示了技术趋势背后的资本动向、政策博弈与产业真相，为理解2026年科技格局提供了第一手线索。",
+      "summary_en": "This is a curated list of the year's favorite scoops, spanning cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech. It is worth reading because it is not a generic industry roundup but exclusive reporting obtained through persistent digging and pestering—revealing the capital flows, policy battles, and industrial realities behind tech trends, offering first-hand clues for understanding the 2026 technology landscape."
     },
     {
       "category": "AI科技",
       "source": "TechCrunch AI",
       "original_link": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
-      "title_cn": "小鹏CEO：人形机器人业务三四年内利润或超汽车",
+      "title_cn": "小鹏CEO：人形机器人业务或比汽车更赚钱",
       "title_en": "XPeng CEO says humanoid robots could become more profitable than its cars",
-      "summary_cn": "小鹏汽车创始人何小鹏向TechCrunch透露，预计公司人形机器人业务将在三到四年内实现利润超越汽车业务。这一表态折射出车企竞逐具身智能赛道的战略转向：汽车制造积累的感知、控制与供应链能力正被复用于机器人，而机器人更高的单位价值与场景延展性可能重塑盈利结构。值得关注的是，小鹏能否将自动驾驶技术栈有效迁移至通用机器人，并在商业化落地速度上领先特斯拉等对手。",
-      "summary_en": "XPeng founder and CEO He Xiaopeng told TechCrunch he expects the company's humanoid robotics business to generate more profit than its automotive business within three to four years. The statement reflects a strategic pivot as automakers race into embodied AI: perception, control, and supply chain capabilities built for cars are being repurposed for robots, whose higher unit value and broader application scenarios could reshape profit structures. The key question is whether XPeng can effectively migrate its autonomous driving stack to general-purpose robotics and outpace rivals like Tesla in commercialization."
+      "summary_cn": "小鹏汽车创始人何小鹏向TechCrunch透露，预计公司人形机器人业务将在三到四年内创造比汽车业务更高的利润。这一表态折射出车企正将机器人视为第二增长曲线：汽车业务毛利承压、竞争白热化，而人形机器人尚处早期、溢价空间大。值得关注的是，小鹏能否将自动驾驶与AI能力复用到机器人上，以及这一预测是战略叙事还是可验证的商业路径。",
+      "summary_en": "XPeng founder and CEO He Xiaopeng told TechCrunch he expects the company's humanoid robotics business to generate more profit than its automotive business within three to four years. The statement reflects a broader shift: automakers are betting on robots as a second growth curve as car margins compress amid fierce competition, while humanoid robots remain early-stage with greater pricing headroom. The key question is whether XPeng can leverage its autonomous driving and AI capabilities for robotics, and whether this forecast is strategic narrative or a verifiable business path."
     },
     {
       "category": "AI科技",
       "source": "TechCrunch AI",
       "original_link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
-      "title_cn": "英伟达2023年以来最大创业投资：从AI实验室到机器人",
+      "title_cn": "英伟达2023年以来最大初创押注：从AI实验室到机器人",
       "title_en": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
-      "summary_cn": "英伟达利用其暴涨的财力，已投资超过100家AI初创公司。本文梳理了这家半导体巨头自2023年以来的最大手笔投资，覆盖AI实验室、机器人等关键赛道。值得看的原因在于：这些投资布局揭示了英伟达如何通过资本纽带巩固其AI算力生态，并提前卡位下一代智能应用，是理解AI产业权力格局与未来趋势的重要窗口。",
-      "summary_en": "Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. This article outlines the semiconductor giant's largest investments since 2023, spanning AI labs, robotics, and other key sectors. It is worth reading because these bets reveal how Nvidia is using capital to entrench its AI computing ecosystem and position itself for the next wave of intelligent applications, offering a key window into the shifting power dynamics and future direction of the AI industry."
+      "summary_cn": "英伟达利用其暴涨的财力，已投资超过100家AI初创公司。本文梳理其自2023年以来规模最大的几笔投资，覆盖AI实验室、机器人等关键赛道。值得看的原因在于：这份投资清单不仅是英伟达资本流向的缩影，更揭示了其构建AI生态护城河的底层逻辑——通过押注算力需求的下游应用，反向锁定GPU的长期需求，为理解AI产业格局与英伟达战略野心提供了独特视角。",
+      "summary_en": "Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. This article breaks down the semiconductor giant's largest investments since 2023, spanning AI labs, robotics, and other key sectors. It is worth reading because the list is not just a snapshot of where Nvidia's capital is flowing, but a window into its strategy for building an AI ecosystem moat—by betting on downstream applications that drive compute demand, Nvidia is effectively locking in long-term GPU demand, offering a unique lens on the AI industry landscape and the company's strategic ambitions."
     },
     {
       "category": "AI科技",
       "source": "TechCrunch AI",
       "original_link": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
-      "title_cn": "2027年AI使用成本将下降，建设成本却将攀升",
+      "title_cn": "2027年AI趋势：使用成本更低，建设成本更高",
       "title_en": "AI will get cheaper to use, and pricier to build, in 2027",
-      "summary_cn": "AI投资者与创始人对2027年的预测揭示了一个关键悖论：智能调用将更便宜，但基础设施与算力建设却更昂贵。这一剪刀差将加速行业整合，削弱前沿实验室的定价权，并重塑竞争格局与资本流向。值得关注的是，成本结构的分化正在重新定义谁能在下一轮AI竞赛中胜出。",
-      "summary_en": "AI investors and founders predict a key paradox for 2027: intelligence will be cheaper to use, but infrastructure and compute will be pricier to build. This widening gap will accelerate consolidation, erode frontier labs' pricing power, and reshape competition and capital allocation. The divergence in cost structures is redefining who wins the next round of the AI race."
+      "summary_cn": "AI投资者与创始人预测，2027年AI智能将更便宜，基础设施趋于整合，前沿实验室的定价权将承压。这一趋势将重塑AI公司的竞争格局与投资方向，值得关注的是，成本结构的分化可能催生新的商业模式与投资机会。",
+      "summary_en": "AI investors and founders predict that in 2027, AI intelligence will become cheaper, infrastructure will consolidate, and frontier labs' pricing power will come under pressure. This trend will reshape competition among AI companies and where investors place their bets. The divergence in cost structures could spawn new business models and investment opportunities."
     },
     {
       "category": "AI科技",
-      "source": "TechCrunch AI",
-      "original_link": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
-      "title_cn": "AI留给2027年打工人的礼物：更多需要修补的安全漏洞",
-      "title_en": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "summary_cn": "AI尚未引发就业末日，但正在挤压初级程序员的空间，同时创造大量“施工式”工作，并可能推高网络安全防御人才的需求。文章指出，到2027年，AI带来的未必是岗位消失，而是更多需要修补的安全漏洞——这既是风险，也是新的职业机会。值得关注的是，AI对劳动力市场的影响正从“替代”转向“重构”，安全运维或成最大受益领域之一。",
-      "summary_en": "AI has not yet triggered a job apocalypse, but it is squeezing junior programmers while creating construction-style work and potentially increasing demand for cybersecurity defenders. The article argues that by 2027, AI may bring not job elimination but more security holes to patch—both a risk and a new career opportunity. What is worth watching is that AI's labor-market impact is shifting from substitution to restructuring, with security operations likely to be one of the biggest beneficiaries."
-    },
-    {
-      "category": "AI科技",
-      "source": "TechCrunch AI",
-      "original_link": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
-      "title_cn": "猜词游戏能管住AI吗？",
-      "title_en": "Can a word-guessing game keep AI under control?",
-      "summary_cn": "Perplexity提出用猜词游戏来精确测量前沿AI模型的能力边界，但这一方法远非听起来那么简单。文章揭示了AI能力评估的深层困境：传统基准测试易被污染，而游戏化评测虽更贴近真实推理，却面临提示敏感性、评分标准模糊等挑战。值得关注的是，它触及了AI治理的核心难题——我们如何可靠地知道模型到底能做什么，这直接关系到监管与安全防线能否真正落地。",
-      "summary_en": "Perplexity proposes using a word-guessing game to precisely measure the capabilities of frontier AI models, but the approach is far from simple. The article exposes a deeper dilemma in AI evaluation: traditional benchmarks are easily contaminated, while game-based assessment, though closer to real reasoning, faces challenges such as prompt sensitivity and ambiguous scoring criteria. What makes it worth reading is that it touches the core problem of AI governance—how we can reliably know what models can actually do, which directly determines whether regulation and safety guardrails can truly hold."
+      "source": "MIT Tech Review",
+      "original_link": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+      "title_cn": "哥本哈根如何为清洁航运开辟道路",
+      "title_en": "How Copenhagen charts a path forward for clean shipping",
+      "summary_cn": "丹麦虽位列气候绩效指数前五，但国际航运占其排放量的57%。本文以哥本哈根港为切口，呈现零碳航运中心专家对港口转型的构想：储存氨、甲醇等低排放燃料，以及欧盟2030年起强制靠港船舶接入电网的新规。文章揭示了航运脱碳从目标到落地的现实路径与基础设施挑战，对理解绿色航运转型具有参考价值。",
+      "summary_en": "Denmark ranks among the top five in the Climate Change Performance Index, yet international shipping accounts for 57% of its emissions. Using Copenhagen's harbor as a lens, this piece presents an expert's vision for port transformation: storing low-emission fuels like ammonia and methanol, and the EU mandate requiring docked ships to plug into the grid starting in 2030. It reveals the practical path and infrastructure challenges of shipping decarbonization, offering valuable insight into the green shipping transition."
     },
     {
       "category": "AI科技",
       "source": "MIT Tech Review",
       "original_link": "https://www.technologyreview.com/2026/12/30/1151811/job-titles-nicholas-card-neural-implant-trainer/",
-      "title_cn": "未来职业：神经植入训练师",
+      "title_cn": "未来职业图鉴：神经植入训练师",
       "title_en": "Job titles of the future: Neural implant trainer",
-      "summary_cn": "本文介绍了一个新兴职业——神经植入训练师。加州大学戴维斯分校的博士后Nicholas Card与ALS患者Casey Harrell合作，通过84次训练 sessions，帮助其利用脑机接口将语音意图转化为电脑文字。文章揭示了该职位所需的核心素质：耐受每周循环的耐心、对遗留问题的包容，以及通过数据迭代优化算法的能力。这不仅是技术突破，更是人类沟通能力的延伸，值得关注脑机接口从实验室走向临床应用的职业化进程。",
-      "summary_en": "This article introduces a new profession: neural implant trainer. Nicholas Card, a postdoctoral scholar at UC Davis, works with ALS patient Casey Harrell across 84 training sessions to help him convert speech intentions into computer text via a brain-computer interface. The piece highlights the core qualities the job demands: patience for weekly loops, tolerance for lingering questions, and the ability to iterate algorithms through data. It's not just a technical breakthrough but an extension of human communication, worth watching as brain-computer interfaces move from lab to clinical application."
+      "summary_cn": "当脑机接口从实验室走向临床，一个新职业正在诞生：神经植入训练师。本文走进加州大学戴维斯分校BrainGate团队，看博士后Nicholas Card如何用84次训练会话，帮助渐冻症患者Casey Harrell将大脑信号转化为屏幕上的文字。这份工作要求耐心、编码能力与对每周循环的耐受——它揭示了AI医疗落地最真实的一环：算法之外，还需要人。",
+      "summary_en": "As brain-computer interfaces move from lab to clinic, a new profession is emerging: the neural implant trainer. This piece visits UC Davis's BrainGate team, where postdoc Nicholas Card uses 84 training sessions to help ALS patient Casey Harrell turn brain signals into words on a screen. The job demands patience, coding skills, and tolerance for a weekly loop—revealing the most human layer of AI healthcare: beyond algorithms, people are still needed."
     },
     {
       "category": "AI科技",
       "source": "MIT Tech Review",
       "original_link": "https://www.technologyreview.com/2026/12/30/1153957/climate-good-news-bad-news-2026/",
-      "title_cn": "2026年气候盘点：可再生能源破纪录，但升温突破2°C",
+      "title_cn": "2026年气候盘点：创纪录的可再生能源与不断攀升的高温",
       "title_en": "Here are the climate highs and lows of 2026",
-      "summary_cn": "2026年是气候领域剧烈震荡的一年：全球可再生能源装机创纪录、温室气体排放预计下降0.4%，但欧洲热浪、喜马拉雅冰川崩塌致尼泊尔数千人遇难、伊朗战争冲击能源市场，11月全球气温首次突破工业化前2°C。本文由《麻省理工科技评论》资深气候记者与编辑对谈，梳理这一年的得与失，并追问排放下降究竟是转折点还是战争带来的短期假象——值得关注，因为它揭示了气候行动的真实进展与脆弱性。",
-      "summary_en": "2026 was a whiplash year for climate: renewable power smashed records and global greenhouse-gas emissions are projected to fall about 0.4%, yet Europe was devastated by a heat wave, a collapsing Himalayan glacier likely triggered flash floods that killed thousands in Nepal, the war in Iran sent energy markets reeling, and November temperatures surpassed 2 °C above preindustrial levels. In this year-end conversation, MIT Technology Review's senior climate reporter Casey Crownhart and senior climate editor James Temple weigh the highs and lows and ask whether the emissions dip marks a genuine turning point or merely a short-term artifact of war-driven energy shocks—worth reading for a clear-eyed view of both real progress and real fragility."
+      "summary_cn": "2026年气候领域喜忧参半：全球可再生能源装机创下纪录，温室气体排放预计下降约0.4%，气候行动支持度在多个国家上升；但欧洲热浪肆虐、喜马拉雅冰川崩塌引发尼泊尔洪灾致数千人死亡、伊朗战争冲击能源市场，11月全球气温首次突破工业化前2°C。文章通过资深气候记者的对谈，梳理这一年的进展与挫折，揭示世界应对气候危机能力的真实图景。",
+      "summary_en": "2026 was a whiplash year for climate: renewable power smashed records worldwide and global greenhouse-gas emissions are projected to fall about 0.4%, while support for climate action grew in many countries. Yet a heat wave devastated Europe, a collapsing Himalayan glacier likely triggered flash floods that killed thousands in Nepal, the war in Iran sent energy markets reeling, and global temperatures surpassed 2 °C above preindustrial levels in November. Senior climate reporters compare notes on what this year's advances and setbacks reveal about the world's ability to tackle its greatest challenge."
     },
     {
       "category": "AI科技",
@@ -385,8 +394,8 @@
       "original_link": "https://www.technologyreview.com/2026/12/30/1154540/roundtables-unveiling-the-10-breakthrough-technologies-of-2027/",
       "title_cn": "圆桌论坛：揭晓2027年十大突破性技术",
       "title_en": "Roundtables: Unveiling the 10 Breakthrough Technologies of 2027",
-      "summary_cn": "MIT科技评论年度旗舰活动，主编Mat Honan与核心编辑团队首次揭晓2027年十大突破性技术榜单。这份榜单历来被视为全球科技风向标，提前锁定未来数年最具变革力的技术方向。对于关注AI与前沿科技走向的读者，这是一次不可多得的预判窗口——哪些技术将重塑生活与工作，哪些争议将伴随而来，都将在直播中一一呈现。",
-      "summary_en": "MIT Technology Review's flagship annual event, where editor in chief Mat Honan and senior editors unveil the 10 Breakthrough Technologies of 2027 for the first time. The list has long been regarded as a global bellwether for technology trends, offering an early lock on the most transformative directions of the coming years. For readers tracking AI and frontier tech, this is a rare window to anticipate which advances will reshape how we live and work—and which controversies will accompany them."
+      "summary_cn": "《麻省理工科技评论》年度旗舰活动，主编Mat Honan、执行主编Amy Nordrum与高级编辑总监Corinne Iozzio将首次揭晓2027年十大突破性技术榜单。该榜单历来被视为全球科技趋势的风向标，提前锁定未来数年最具颠覆性的技术方向。对于关注AI与前沿科技走向的读者而言，这场直播是理解技术如何重塑生活与工作的关键窗口，值得提前注册锁定。",
+      "summary_en": "MIT Technology Review's flagship annual event, where editor in chief Mat Honan, executive editor Amy Nordrum, and senior editorial director Corinne Iozzio unveil the 2027 list of 10 Breakthrough Technologies for the first time. The list has long served as a global bellwether for tech trends, identifying the most disruptive technologies years ahead of mainstream adoption. For readers tracking AI and frontier tech, this livestream is a key window into how emerging advances will reshape how we live and work—worth registering early."
     },
     {
       "category": "AI科技",
@@ -394,116 +403,107 @@
       "original_link": "https://www.technologyreview.com/2026/12/29/1152476/biosignatures-how-will-we-know-life-beyond-earth/",
       "title_cn": "我们何时才能确认发现了外星生命？",
       "title_en": "How will we know when we’ve found life beyond Earth?",
-      "summary_cn": "本文以1970年代海盗号火星探测器的“标记释放”实验为引，回顾了50年来关于火星生命探测结果的争议：一项实验检测到放射性二氧化碳，另一项却未发现有机化合物。文章深入探讨了科学界如何定义和确认地外生命，以及未来探测任务需要何种证据才能终结这场争论。值得关注的是，它揭示了生命探测中“模糊信号”背后的科学方法论困境。",
-      "summary_en": "This article revisits the 1970s Viking Mars landers' 'labeled release' experiments, which detected radioactive carbon dioxide but found no organic compounds, sparking 50 years of debate over whether life was found. It explores how scientists define and confirm extraterrestrial life and what evidence future missions need to settle the question, offering insight into the methodological challenges behind ambiguous biosignatures."
+      "summary_cn": "从50年前海盗号火星实验的争议切入，本文追问一个根本问题：科学界究竟需要什么证据，才能宣布“发现了地外生命”？文章梳理了“标注释放”实验的阳性信号与质谱仪阴性结果之间的矛盾，揭示了生命探测中信号解读的模糊性与确认标准的缺失，值得关注的是它如何界定“发现”这一科学判断的门槛。",
+      "summary_en": "Starting from the controversy over the Viking Mars experiments 50 years ago, this piece asks a fundamental question: what evidence would the scientific community actually require before declaring that life has been found beyond Earth? It examines the tension between the positive 'labeled release' signals and the negative mass spectrometer results, revealing the ambiguity of biosignature interpretation and the lack of agreed confirmation standards—valuable for understanding how the threshold of 'discovery' is defined in science."
     },
     {
       "category": "AI科技",
       "source": "MIT Tech Review",
       "original_link": "https://www.technologyreview.com/2026/12/29/1154954/four-predictions-for-cybersecurity-in-2027/",
-      "title_cn": "2027年网络安全四大预测：AI攻防战将如何重塑数字世界",
+      "title_cn": "2027年网络安全四大预测：AI攻防战进入白热化",
       "title_en": "Four predictions for cybersecurity in 2027",
-      "summary_cn": "2026年末密集爆发的软件故障、AI发现漏洞引发的连锁宕机、加密技术恐慌以及针对政府系统的AI攻击，预示着一个攻防失衡的新时代正在到来。本文基于这些信号，对2027年网络安全格局做出四大预测，揭示AI如何同时成为攻击者的武器与防御者的工具，以及企业、政府和个人将面临怎样的风险与应对策略。值得一读，因为它将帮助你提前理解未来一年最关键的科技安全议题。",
-      "summary_en": "The密集 wave of software outages, AI-discovered vulnerabilities triggering cascading failures, encryption scares, and AI-driven attacks on government systems in late 2026 signals a new era of asymmetric cyber warfare. Drawing on these signals, this article offers four predictions for the 2027 cybersecurity landscape, examining how AI will simultaneously serve as a weapon for attackers and a tool for defenders, and what risks and strategies enterprises, governments, and individuals will face. It is worth reading because it helps you anticipate the most critical tech security issues of the coming year."
+      "summary_cn": "2026年末，微软、AWS、NSA等巨头接连遭遇软件更新引发的宕机，AI攻击更波及17州失业系统与美军网络司令部。本文基于这些信号，对2027年网络安全格局做出四大预测：AI辅助攻击将规模化、加密技术面临信任危机、关键基础设施成靶心、安全响应从人工转向自动化对抗。值得一看，因为它揭示了AI正如何重塑攻防双方的力量平衡。",
+      "summary_en": "In late 2026, giants like Microsoft, AWS, and the NSA suffered consecutive outages tied to software updates, while AI attacks hit 17 states' unemployment systems and US Cyber Command. Drawing on these signals, this piece offers four predictions for cybersecurity in 2027: AI-assisted attacks will scale up, encryption faces a trust crisis, critical infrastructure becomes a prime target, and security response shifts from manual to automated confrontation. Worth reading because it reveals how AI is reshaping the balance of power between attackers and defenders."
     },
     {
       "category": "AI科技",
       "source": "MIT Tech Review",
       "original_link": "https://www.technologyreview.com/2026/12/28/1151713/far-uvc-invisible-light-makes-indoor-air-safer/",
-      "title_cn": "隐形远紫外线能否让室内空气更安全？",
+      "title_cn": "隐形远紫外线灯能否让室内空气更安全？",
       "title_en": "This invisible light could make indoor air safer",
-      "summary_cn": "远紫外线（far-UVC）灯有望在有人活动的室内空间中持续杀灭空气病原体，且对人体皮肤和眼睛的损伤风险低于传统254纳米杀菌紫外线。然而，科学家对其是否已准备好大规模应用存在分歧：现有研究结果不一，且缺乏在真实有人建筑中的独立验证。本文梳理了该技术从实验室走向市场的潜力与争议，值得关注室内空气安全与公共卫生技术的人阅读。",
-      "summary_en": "Far-UVC lamps could continuously scrub pathogens from indoor air in occupied spaces, with less risk of skin and eye damage than conventional 254 nm germicidal UV. But scientists disagree on whether the technology is ready for widespread use: results so far are mixed, and independent testing in occupied buildings is lacking. This article examines the promise and controversy as far-UVC moves from lab to market—essential reading for anyone interested in indoor air safety and public health technology."
+      "summary_cn": "远紫外线（222纳米）能杀灭空气中的病原体，且比传统254纳米紫外线更不易损伤人体皮肤和眼睛，有望在人们呼吸的区域持续净化空气。然而，实验室到市场的转化中，科学家对其是否已准备好大规模应用存在分歧：现有研究结果不一，且缺乏在有人建筑中的独立验证。本文梳理了这项技术的原理、潜力与争议，值得关注室内空气安全与公共卫生的读者阅读。",
+      "summary_en": "Far-UVC light (222 nm) can kill airborne pathogens while being less harmful to human skin and eyes than conventional 254 nm UV, potentially enabling continuous air disinfection right where people breathe. But as the technology moves from lab to market, scientists disagree on whether it is ready for widespread use: studies show mixed results, and independent testing in occupied buildings is lacking. This article examines the science, promise, and controversy—worth reading for anyone interested in indoor air safety and public health."
     },
     {
       "category": "AI科技",
       "source": "MIT Tech Review",
       "original_link": "https://www.technologyreview.com/2026/12/28/1154199/whats-next-in-space-for-2027/",
-      "title_cn": "2027年太空看点：商业空间站、太空反射镜与重返月球的关键一步",
+      "title_cn": "2027年太空看点：商业空间站、太空镜与重返月球的关键一步",
       "title_en": "What’s next in space for 2027",
-      "summary_cn": "2027年恰逢太空时代70周年，也将迎来多项历史性突破：首座商业空间站、备受争议的太空反射镜，以及NASA阿尔忒弥斯3号载人登月演练。文章指出，真正的看点在于着陆器能否从图纸走向可行——没有可用的着陆器，重返月球就无从谈起。这是一份理解未来三年太空竞赛关键节点的必读前瞻。",
-      "summary_en": "2027 marks 70 years since the space age began and is set to deliver several historic firsts: a commercial space station, the first of a controversial series of space mirrors, and NASA's Artemis III crewed lunar rehearsal. The real test, the article argues, is whether landers can move from concept to viability—without them, returning to the Moon is impossible. A must-read preview of the critical milestones in the coming space race."
+      "summary_cn": "2027年恰逢太空时代70周年，也将迎来多项“首次”：商业空间站、争议性太空镜以及载人登月的关键演练。NASA的Artemis III任务计划让宇航员在轨练习与蓝色起源和SpaceX的登月器交会对接，虽非最终登月，却是验证长期目标可行性的“概念验证”之年。值得关注的是，登月器研发进度仍是最大悬念，2027年能否取得实质突破将决定后续登月时间表。",
+      "summary_en": "2027 marks 70 years since the dawn of the space age and is poised to deliver several firsts: a commercial space station, the first of a series of controversial space mirrors aimed at Earth, and key steps toward putting humans on the moon. NASA’s Artemis III mission is scheduled for 2027, sending four astronauts into Earth orbit to practice rendezvousing and docking with moon landers from Blue Origin and SpaceX. It is a “proof of concept” year, demonstrating the capabilities needed for longer-term goals. The catch: the landers are still far from viability, making progress in 2027 critical to the timeline for future lunar landings."
     },
     {
       "category": "AI科技",
-      "source": "MIT Tech Review",
-      "original_link": "https://www.technologyreview.com/2026/12/25/1151688/tiny-trackers-unlocking-lives-insects/",
-      "title_cn": "微型追踪器揭开昆虫生活之谜",
-      "title_en": "Tiny trackers are unlocking the lives of insects",
-      "summary_cn": "当传粉昆虫数量因栖息地丧失和气候变化而骤降，科学家正用比米粒还轻的太阳能追踪器构建“昆虫互联网”。从追踪帝王蝶数百英里迁徙到记录熊蜂一天飞行14英里，这些微小设备首次让昆虫的隐秘移动变得可见，为关键保护决策提供此前无法获取的数据。",
-      "summary_en": "As pollinator populations plummet amid habitat loss and climate change, researchers are building an 'internet of insects' using solar-powered trackers lighter than a grain of rice. From following monarch butterflies hundreds of miles to recording bumblebees flying 14 miles in a day, these tiny devices are making insect movement visible for the first time, providing data crucial for conservation decisions."
+      "source": "The Verge AI",
+      "original_link": "https://www.theverge.com/report/1057753/ai-tech-data-center-influence-energy-electricity-grids",
+      "title_cn": "2026年最大电力博弈：AI数据中心如何重塑能源格局",
+      "title_en": "2026's biggest power play",
+      "summary_cn": "Meta在路易斯安那州投资270亿美元的AI数据中心，年耗电量预计达新奥尔良市的三倍，迫使当地公用事业公司新建三座天然气发电厂。这不仅是科技巨头的能源争夺战，更揭示了AI浪潮下数据中心与社区、电网、电价之间的深层矛盾。文章通过当地居民的真实焦虑，剖析了AI基础设施扩张对能源系统和普通人生活的连锁冲击，值得关注AI与能源交叉领域的读者深入阅读。",
+      "summary_en": "Meta's $27 billion AI data center in rural Louisiana is expected to consume triple the annual electricity of New Orleans, prompting local utility Entergy to build three new gas plants. This is not just a tech giant's energy power play—it reveals the deep tensions between AI-driven data center expansion, local communities, power grids, and electricity bills. Through the real anxieties of nearby residents, the story examines how AI infrastructure growth ripples through energy systems and ordinary lives, making it essential reading for anyone tracking the intersection of AI and energy."
     },
     {
       "category": "AI科技",
       "source": "The Verge AI",
       "original_link": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
-      "title_cn": "谷歌Gemini AI代码遭窃，FBI介入调查",
+      "title_cn": "FBI介入调查谷歌Gemini AI代码泄露事件",
       "title_en": "Google's Gemini AI code breach is being investigated by the FBI",
-      "summary_cn": "谷歌两款新发布的Gemini AI模型（Hydrogen与Carbon）遭遇黑客攻击，代码被窃取，FBI已介入调查。尽管被盗范围尚未确认，但社区猜测可能涉及模型权重——决定AI输出效果的核心参数。若属实，这将是AI领域最严重的安全事件之一，凸显前沿模型知识产权保护的脆弱性，值得关注后续调查进展与谷歌的安全响应。",
-      "summary_en": "Google's two newly released Gemini AI models, Hydrogen and Carbon, were targeted in a cyberattack that allowed hackers to steal code, and the FBI is now investigating. While the scope of the theft remains unconfirmed, speculation on X and Reddit suggests it could involve model weights—the core numerical parameters that determine AI outputs. If true, this would rank among the most serious security incidents in AI, highlighting the fragility of intellectual property protection for frontier models and warranting close attention to the investigation and Google's response."
+      "summary_cn": "谷歌两款新发布的Gemini AI模型（Hydrogen与Carbon）遭黑客窃取代码，FBI已介入调查。目前被盗内容的具体范围尚未确认，但社区猜测可能涉及模型权重——即决定AI输出行为的核心数值参数。若属实，这将构成与模型权重失窃同等级别的严重安全事故。事件凸显了前沿AI模型知识产权保护与网络安全防护的紧迫性，值得关注后续调查进展及其对AI行业安全标准的潜在影响。",
+      "summary_en": "The FBI is investigating a cyberattack on Google that allowed hackers to steal code from two recently released Gemini AI models, Hydrogen and Carbon. The exact scope of what was stolen remains unconfirmed, but speculation on X and Reddit suggests the breach could be as serious as the theft of model weights—the numerical parameters that determine how AI models produce outputs. If true, this would represent a security incident on par with model weight theft. The case underscores the urgent need for protecting intellectual property and strengthening cybersecurity for frontier AI models, and warrants close attention to the investigation's outcome and its potential impact on industry security standards."
     },
     {
       "category": "AI科技",
       "source": "The Verge AI",
       "original_link": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
-      "title_cn": "英伟达一手扶起的AI算力新贵，如今可能被晾在半空",
+      "title_cn": "英伟达一手催生的AI算力新贵，如今可能要任由它们自生自灭",
       "title_en": "Nvidia funded an explosion of AI companies — now it might leave them hanging",
-      "summary_cn": "英伟达既是芯片供应商，又是CoreWeave等“新云”厂商的投资人与大客户，甚至曾出手挽救其IPO。这种循环输血撑起了AI算力租赁的繁荣，却也埋下隐患：一旦英伟达收紧支持，依赖其芯片与资本的新云公司将面临2027年的动荡。本文揭示AI基础设施繁荣背后的脆弱结构，值得关注。",
-      "summary_en": "Nvidia is simultaneously chip supplier, investor, and major customer to neoclouds like CoreWeave — it even stepped in to rescue CoreWeave's IPO. This circular support fueled the boom in AI compute rental, but it also planted risk: if Nvidia pulls back, the neoclouds dependent on its chips and capital could face a turbulent 2027. The piece exposes the fragile structure behind the AI infrastructure boom."
+      "summary_cn": "英伟达通过投资CoreWeave、Crusoe、Lambda等“新云”公司，既卖出芯片又扶持买家，甚至在其IPO濒临失败时出手托底。这种供应商兼投资人的双重角色，实质上是把算力需求提前透支为金融杠杆。一旦英伟达收紧支持，这些靠债务扩张、客户高度集中的算力租赁商将在2027年面临严峻考验。本文揭示了AI基础设施繁荣背后的循环融资风险，值得关注泡沫是否正在被戳破。",
+      "summary_en": "Nvidia has invested in neoclouds like CoreWeave, Crusoe, and Lambda, selling them chips while also propping them up — even rescuing CoreWeave's IPO when it was on the verge of failing. This dual role of supplier and investor effectively turns future compute demand into financial leverage. If Nvidia pulls back its support, these debt-fueled, customer-concentrated compute renters could face a harsh reckoning in 2027. The piece exposes the circular financing risks behind the AI infrastructure boom and asks whether the bubble is finally being pricked."
     },
     {
       "category": "AI科技",
       "source": "The Verge AI",
       "original_link": "https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic",
-      "title_cn": "AI 攻破一切的一年：2026 年 AI 安全灾难回顾",
+      "title_cn": "2026：AI 攻破一切的一年",
       "title_en": "The year AI hacked it all",
-      "summary_cn": "2026 年 AI 安全事件频发：Anthropic 推出的模型能发现“每个主流操作系统和浏览器”的漏洞，却落入未授权用户之手，随后因国家安全担忧被短暂下线。文章梳理了这一年密集曝光的 AI 安全漏洞与事故，以及试图阻止它们的人。值得关注的是，它揭示了 AI 能力快速扩张与安全治理滞后之间的结构性矛盾，也为理解未来 AI 风险提供了年度样本。",
-      "summary_en": "2026 saw a rapid succession of AI security incidents: Anthropic released a model that could find vulnerabilities in 'every major operating system and web browser,' only for it to fall into unauthorized hands and later be briefly pulled offline over national security concerns. The article chronicles the year's dense stream of AI security disclosures and the people trying to stop them. It is worth reading because it exposes the structural tension between rapidly expanding AI capabilities and lagging safety governance, offering an annual sample for understanding future AI risks."
+      "summary_cn": "2026年，AI安全事件从零星披露演变为每月甚至每周爆发的连环危机：Anthropic推出的漏洞挖掘模型先被未授权者获取，又因国家安全顾虑被短暂下线，随后更多厂商接连卷入。本文梳理这一年的关键事故与应对者，揭示AI能力跃升如何同时放大攻击面，值得关注的是：安全不再是产品上线后的补丁，而正成为AI竞争的前置条件。",
+      "summary_en": "In 2026, AI security incidents escalated from sporadic disclosures into a monthly, even weekly chain of crises: Anthropic's vulnerability-hunting model first fell into unauthorized hands, was then briefly pulled offline over national security concerns, and more vendors were drawn in afterward. This piece maps the year's key incidents and the people trying to contain them, showing how leaps in AI capability simultaneously widen the attack surface. The takeaway: security is no longer a post-launch patch but a precondition for AI competition."
     },
     {
       "category": "AI科技",
       "source": "The Verge AI",
       "original_link": "https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature",
-      "title_cn": "谷歌再度砍掉Pixel重磅AI功能：发布时大肆宣传的Camera Coach即将下线",
+      "title_cn": "谷歌再度砍掉Pixel首发宣传的AI功能：Camera Coach将于2027年下架",
       "title_en": "Google pulls yet another Pixel AI feature that it hyped at launch",
-      "summary_cn": "谷歌宣布将于2027年1月31日从Pixel 10和Pixel 11的相机应用中自动移除Camera Coach功能，这是继去年9月Daily Hub被撤下后，第二项被砍掉的Pixel 10发布期AI卖点。谷歌对移除原因只字未提，凸显其AI功能“发布即宣传、后续即收缩”的产品策略风险。值得关注的是，这反映出科技巨头在AI功能落地上的可持续性困境——高调营销与实际长期维护之间的落差，正在消耗用户对Pixel AI生态的信任。",
-      "summary_en": "Google has announced that Camera Coach, a feature designed to help users take better photos, will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31, 2027. It is the second AI-powered Pixel 10 launch feature to be scrapped, following the removal of Daily Hub in September last year. Notably, Google offers no explanation for the removal in its email to users. This highlights a troubling pattern: the company heavily hypes AI features at launch only to quietly retire them later, raising questions about the sustainability of its AI roadmap and eroding user trust in the Pixel AI ecosystem."
+      "summary_cn": "谷歌宣布将于2027年1月31日从Pixel 10和Pixel 11的相机应用中自动移除曾大力宣传的AI拍照助手Camera Coach。这是继去年9月撤下Daily Hub之后，第二款被砍掉的Pixel 10首发AI功能。连续下架首发卖点功能，折射出谷歌在AI功能落地与可持续运营上的反复，也提醒消费者对发布会上的AI承诺保持审慎。",
+      "summary_en": "Google has announced that Camera Coach, the AI-powered photo assistant it heavily promoted at launch, will be automatically removed from the Camera app on Pixel 10 and Pixel 11 devices on January 31, 2027. It is the second Pixel 10 launch AI feature to be scrapped, following the removal of Daily Hub in September last year. The repeated retreat from headline AI features raises questions about Google's ability to sustain its AI promises and suggests consumers should treat launch-day AI hype with caution."
     },
     {
       "category": "AI科技",
       "source": "The Verge AI",
       "original_link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording",
-      "title_cn": "Meta首席AI官私下称人类'愚蠢'，预言AI主导的后工作社会",
+      "title_cn": "Meta首席AI官私下称人类“愚蠢”，并预言AI后社会人类将不再工作",
       "title_en": "Meta’s AI chief called humans ‘stupid’ and predicted a post-AI society where humans don’t work",
-      "summary_cn": "Meta 29岁首席AI官Alexandr Wang在私人活动中的录音被《纽约时报》曝光，他直言'人类太愚蠢'，AI在构建商业上必然超越人类。这与Meta和扎克伯格公开描绘的'人人拥有强大工具'的乐观叙事形成尖锐反差。值得关注的是，这暴露了AI巨头高管私下对人类能力的真实评估——当掌握最前沿AI的人认为人类将被'明显'超越时，公众需要追问：这种技术乐观主义背后，究竟是谁在规划一个人类不再工作的社会？",
-      "summary_en": "A leaked recording obtained by The New York Times reveals Meta's 29-year-old AI chief Alexandr Wang telling a private gathering that 'humans are so stupid' and that AI will 'obviously' outrun human capabilities, predicting a future where humans don't work. The remarks sharply contrast with Meta and Mark Zuckerberg's public narrative of empowering everyone with powerful tools. The key takeaway: when the people building frontier AI privately believe humans will be decisively surpassed, the public should ask who is actually designing a post-work society — and on what terms."
+      "summary_cn": "Meta首席AI官Alexandr Wang在私人活动上直言“人类太蠢了”，并预言AI在构建商业方面必然超越人类。这段泄露录音与Meta和扎克伯格公开描绘的“人人拥有强大工具”的乐观叙事形成刺眼反差，暴露了AI巨头高管私下对人类能力的轻蔑与对AI取代人类的笃定。值得关注的是，这种“AI后社会人类不再工作”的愿景正从边缘言论走向科技权力核心，它关乎的不只是一家公司的公关危机，更是未来劳动价值与社会结构的根本性挑战。",
+      "summary_en": "Meta's chief AI officer Alexandr Wang told a private gathering that 'humans are so stupid' and predicted AI will inevitably outperform humans at building businesses. The leaked recording sharply contradicts the optimistic public narrative Meta and Mark Zuckerberg have cultivated about giving everyone powerful tools. What makes this worth watching is how a vision of a post-AI society where humans don't work is moving from fringe rhetoric into the heart of tech power — raising fundamental questions about the future of labor and social structure, not just a company's PR crisis."
     },
     {
       "category": "AI科技",
       "source": "The Verge AI",
       "original_link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
-      "title_cn": "索尼被曝已用PlayStation用户数据训练AI数月，隐私政策更新滞后",
+      "title_cn": "索尼被曝悄然用PlayStation用户数据训练AI数月，隐私政策更新滞后",
       "title_en": "PlayStation has been training AI on your personal data for months",
-      "summary_cn": "索尼上周才通知PlayStation用户隐私政策更新，允许其使用个人信息开发AI模型，但生效日期却追溯至数月前。这意味着索尼可能已在未明确告知的情况下，自动收集用户数据训练AI数月之久。此事凸显了科技巨头在AI训练数据获取上的透明度问题，以及用户隐私保护的滞后性，值得所有PlayStation用户关注自身数据权益。",
-      "summary_en": "Sony only notified PlayStation users last week of a privacy policy update allowing it to use personal information to develop AI models, yet the changes took effect months earlier. This means Sony may have been automatically collecting user data to train AI for months without explicit disclosure. The case highlights transparency issues in Big Tech's AI training data practices and the lag in user privacy protection, making it worth all PlayStation users' attention regarding their data rights."
+      "summary_cn": "索尼被曝已利用PlayStation账户自动收集的个人数据训练AI模型数月，却直到上周才通知用户。更新后的隐私政策允许其将个人信息用于开发和训练人工智能与机器学习模型，生效日期追溯至9月29日。这一时间差引发对用户知情权与数据使用透明度的质疑，凸显科技巨头在AI训练数据来源上的合规灰色地带，值得关注个人数据被静默利用的风险。",
+      "summary_en": "Sony has reportedly been using personal data automatically collected from PlayStation accounts to train its AI systems for months, only notifying users last week. The updated privacy policy permits the use of personal information to develop and train AI and machine learning models, with an effective date retroactive to September 29. This gap raises questions about user consent and data transparency, highlighting the compliance gray areas around AI training data and the risk of personal data being silently repurposed."
     },
     {
       "category": "AI科技",
       "source": "The Verge AI",
       "original_link": "https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop",
-      "title_cn": "Claude办公套件：迈向职场“垃圾化”的必然一步",
+      "title_cn": "Claude的办公套件：迈向职场“垃圾化”的合理一步",
       "title_en": "Claude’s office suite is a logical step toward workplace slopification",
-      "summary_cn": "Anthropic将文档、表格和幻灯片直接嵌入Claude聊天界面，看似顺理成章——既然员工已习惯与AI协作，何不就地生成可分享的办公文件？但作者在使用一周后感到不安：当办公工具被塞进聊天机器人，提示词取代了真正的编辑与思考，职场内容将不可避免地被AI生成的“垃圾”淹没。这篇文章值得一读，因为它揭示了AI办公套件背后更深层的隐忧：效率提升的代价，可能是工作质量的系统性滑坡。",
-      "summary_en": "Anthropic embeds docs, sheets, and slides directly into Claude's chat interface—a seemingly logical move, since employees already work alongside AI, so why not generate shareable office files right there? But after a week of use, the author felt uneasy: when office tools are stuffed into a chatbot and prompts replace genuine editing and thinking, workplace content will inevitably be flooded with AI-generated slop. This piece is worth reading because it exposes a deeper concern behind AI office suites: the price of efficiency may be a systemic decline in the quality of work."
-    },
-    {
-      "category": "AI科技",
-      "source": "The Verge AI",
-      "original_link": "https://www.theverge.com/policy/1062287/democrats-congress-tech-policy-ai-data-centers",
-      "title_cn": "解读国会针对科技巨头的重大立法计划",
-      "title_en": "A guide to Congress’ big plans for Big Tech",
-      "summary_cn": "2026年中期选举后，民主党凭借对AI数据中心推高能源价格及科技巨头政治影响力的担忧，以较大优势掌控国会两院，迎来落实科技监管的窗口期。本文梳理其针对大型科技公司与AI的立法蓝图，分析哪些提案可能触及特朗普的否决权边界，以及这场博弈对行业格局的潜在影响，值得关注政策走向的读者细读。",
-      "summary_en": "After the 2026 midterms, Democrats won both chambers with wide margins by campaigning on fears that AI data centers are driving up energy costs and tech billionaires are wielding undue influence over policymaking. This guide maps their legislative blueprint for Big Tech and AI regulation, examining which proposals could reach President Trump's desk — and whether he would sign them — offering essential context for anyone tracking the policy landscape."
+      "summary_cn": "Anthropic将文档、表格和幻灯片直接嵌入Claude聊天界面，看似顺理成章——既然用户整天泡在聊天机器人里，何不就地生成可分享的办公文件？但作者在使用一周后感到不安：把办公工具塞进AI对话流，等于为职场内容的“垃圾化”铺平道路。当生成文档的门槛趋近于零，批量产出平庸、无人细读的材料将成为默认状态。这篇文章值得看，因为它点出了一个被效率叙事掩盖的代价：工具越顺手，工作质量越可能滑坡。",
+      "summary_en": "Anthropic has embedded docs, sheets, and slides directly into Claude's chat interface. It seems logical enough — if you spend all day in a chatbot, why not generate shareable office files right there? But after a week of use, the author felt uneasy: putting office tools inside an AI conversation flow charts a direct course toward the slopification of workplace content. When the barrier to producing documents approaches zero, churning out mediocre, unread materials becomes the default. This piece is worth reading because it names a cost that efficiency narratives obscure: the smoother the tool, the more likely the work itself degrades."
     },
     {
       "category": "书籍",
@@ -511,8 +511,8 @@
       "original_link": "https://www.nytimes.com/2023/05/22/books/review/martin-amis.html",
       "title_cn": "马丁·艾米斯：一份文学鉴赏",
       "title_en": "Martin Amis: An Appreciation",
-      "summary_cn": "这篇写于2007年的文章是对英国作家马丁·艾米斯的深度文学鉴赏。作为当代英语文坛最具争议也最具影响力的声音之一，艾米斯以凌厉的文风、对晚期资本主义社会的尖锐讽刺以及对风格近乎偏执的追求著称。本文回顾其创作轨迹与文学地位，剖析他如何以黑色幽默和语言实验直面暴力、欲望与衰败等主题，为读者理解这位“愤怒的青年”后继者为何值得被严肃对待提供了清晰而富洞见的视角。",
-      "summary_en": "Written in 2007, this piece offers a thoughtful literary appreciation of Martin Amis, one of the most controversial and influential voices in contemporary English fiction. Known for his razor-sharp prose, biting satire of late-capitalist society, and near-obsessive devotion to style, Amis is examined here through his career and literary standing. The article explores how his black humor and linguistic experimentation confront themes of violence, desire, and decline, offering readers a clear and insightful case for why this heir to the 'Angry Young Men' tradition deserves to be taken seriously."
+      "summary_cn": "本文是对英国作家马丁·艾米斯的文学鉴赏与回顾。作为当代英语文学最具争议也最具影响力的声音之一，艾米斯以锋利辛辣的文风、对晚期资本主义社会的冷峻剖析以及对语言本身的极致雕琢著称。文章从2007年的视角出发，梳理其创作轨迹与文学遗产，探讨他如何以《金钱》《伦敦场地》等作品挑战道德边界、重塑小说形式。对于理解二十世纪末英国文学的精神气质，以及一位公共知识分子如何以写作介入时代，本文提供了不可或缺的洞见。",
+      "summary_en": "This is a literary appreciation and retrospective of the British writer Martin Amis. One of the most controversial and influential voices in contemporary English literature, Amis is known for his razor-sharp prose, his unflinching dissection of late-capitalist society, and his meticulous craftsmanship with language itself. Writing from a 2007 vantage point, the piece traces his creative trajectory and literary legacy, examining how works such as Money and London Fields challenged moral boundaries and reshaped the novel form. For anyone seeking to understand the spiritual temper of late twentieth-century British literature, and how a public intellectual intervenes in his era through writing, this piece offers indispensable insight."
     },
     {
       "category": "书籍",
@@ -520,17 +520,17 @@
       "original_link": "https://www.nytimes.com/2023/05/22/books/james-campbell-nb-by-jc.html",
       "title_cn": "书评：《NB by J.C.》，詹姆斯·坎贝尔著",
       "title_en": "Book Review: ‘NB by J.C.,’ by James Campbell",
-      "summary_cn": "本书汇集了詹姆斯·坎贝尔在《泰晤士报文学增刊》专栏“NB”中的多样随笔。坎贝尔以敏锐的批评眼光和优雅的文笔，穿梭于文学轶事、作家八卦与严肃评论之间，既提供知识乐趣，又揭示文坛生态。这些专栏文章短小精悍，却充满洞见，展现了文学新闻的独特魅力，值得每一位热爱文学与批评的读者细细品味。",
-      "summary_en": "This book collects the variegated musings of James Campbell from his 'NB' column in the Times Literary Supplement. With a sharp critical eye and elegant prose, Campbell moves between literary anecdotes, writerly gossip, and serious criticism, offering both intellectual pleasure and insight into the literary world. These short, pithy columns are rich in perception and showcase the unique charm of literary journalism—a rewarding read for anyone who loves literature and criticism."
+      "summary_cn": "本书汇集了詹姆斯·坎贝尔在《泰晤士报文学增刊》专栏“NB”中的多彩随笔。坎贝尔以犀利而风趣的笔触，穿梭于文学轶事、作家八卦与出版秘闻之间，既有对文坛巨擘的独到品评，也不乏对文学体制的机智反讽。这些文字既是二十世纪末至二十一世纪初英美文坛的鲜活侧写，也展现了随笔作为一种文体的持久魅力。对于热爱文学批评与出版文化的读者而言，这是一部兼具知识密度与阅读快感的精选集，值得细细品味。",
+      "summary_en": "This book collects the variegated musings of James Campbell from his 'NB' column in the Times Literary Supplement. With a sharp and witty pen, Campbell moves between literary anecdotes, writerly gossip, and publishing lore, offering both distinctive assessments of literary giants and sly ironies about the literary establishment. These pieces serve as a vivid portrait of the Anglo-American literary world from the late twentieth to the early twenty-first century, while demonstrating the enduring appeal of the essay as a form. For readers who relish literary criticism and publishing culture, this is a curated volume that combines intellectual density with reading pleasure—well worth savoring."
     },
     {
       "category": "书籍",
       "source": "纽约时报书评",
       "original_link": "https://www.nytimes.com/2023/05/22/books/fires-in-the-dark-kay-redfield-jamison.html",
-      "title_cn": "《黑暗中的火焰》：凯·雷德菲尔德·贾米森转向疗愈者",
+      "title_cn": "《黑暗中的火光》：凯·雷德菲尔德·贾米森转向疗愈者",
       "title_en": "In ‘Fires in the Dark,’ Kay Redfield Jamison Turns to Healers",
-      "summary_cn": "贾米森曾以自身精神疾病经历打动无数读者，如今在《黑暗中的火焰》中将目光从患者转向疗愈者。本书探讨那些在绝望中伸出援手的人——他们的勇气、局限与人性。对于身处心理困境或关心他人的人来说，这是一次关于希望与联结的深刻审视，提醒我们疗愈从来不是单向的施予。",
-      "summary_en": "Kay Redfield Jamison, whose writing about her own mental illness has changed countless lives, now turns her gaze from patients to healers in 'Fires in the Dark.' The book examines those who reach out in despair—their courage, limitations, and humanity. For anyone struggling with mental distress or caring for others, this is a profound look at hope and connection, reminding us that healing is never a one-way gift."
+      "summary_cn": "贾米森曾以亲身经历书写精神疾病，触动无数读者，也遭遇大量退稿。在新作《黑暗中的火光》中，她将目光从患者转向疗愈者——那些在绝望中守护生命的人。本书融合临床洞察与人文叙事，追问：是什么让一个人愿意成为他人的光？对于关心心理健康、医学伦理与人性韧性的读者，这是一部值得细读的深思之作。",
+      "summary_en": "Kay Redfield Jamison once wrote about her own experience with mental illness, moving countless readers while also facing much rejection. In 'Fires in the Dark,' she turns from patients to healers—those who guard life amid despair. Blending clinical insight with humanistic narrative, the book asks: what makes a person willing to become light for others? For readers interested in mental health, medical ethics, and human resilience, this is a deeply rewarding read."
     },
     {
       "category": "书籍",
@@ -538,35 +538,35 @@
       "original_link": "https://www.nytimes.com/2023/05/21/books/review/dorothy-sayers-whose-body-at-100.html",
       "title_cn": "多萝西·L·塞耶斯《谁的尸体？》百年纪念：侦探小说的里程碑",
       "title_en": "The Detective Novel ‘Whose Body?,’ by Dorothy L. Sayers, Turns 100",
-      "summary_cn": "多萝西·L·塞耶斯的《谁的尸体？》迎来百年诞辰。这部1923年问世的作品不仅塑造了贵族侦探彼得·温西勋爵这一经典形象，更以机智的对话、对社会阶层的敏锐观察和严谨的推理，开创了侦探小说的新范式。塞耶斯作为侦探俱乐部创始成员，推动了犯罪写作的文学化与专业化。百年后重读，仍能感受其叙事魅力与思想深度，是理解黄金时代侦探小说演变不可或缺的经典。",
-      "summary_en": "Dorothy L. Sayers's 'Whose Body?' turns 100. Published in 1923, this debut novel not only introduced the aristocratic detective Lord Peter Wimsey but also set a new standard for detective fiction with its witty dialogue, sharp social observation, and rigorous plotting. As a founding member of the Detection Club, Sayers helped elevate crime writing into a literary craft. A century later, the novel remains a compelling read and an essential touchstone for understanding the evolution of Golden Age detective fiction."
+      "summary_cn": "多萝西·L·塞耶斯的《谁的尸体？》迎来百年诞辰。这部1923年问世的作品不仅塑造了贵族侦探彼得·温西勋爵这一经典形象，更以机智的对话、社会观察与对侦探小说规则的自觉探索，推动了黄金时代侦探小说的成熟。塞耶斯参与创立侦探俱乐部，与切斯特顿、克里斯蒂等人共同奠定了类型文学的尊严。重读此书，可见一位女性作家如何在通俗文学中植入严肃思考，其影响力延续至今。",
+      "summary_en": "Dorothy L. Sayers's 'Whose Body?' turns 100. Published in 1923, the novel introduced Lord Peter Wimsey and helped mature the Golden Age detective story with wit, social observation, and self-aware play with genre rules. Sayers co-founded the Detection Club, lending dignity to crime fiction alongside Chesterton and Christie. A century on, the book reveals how a woman writer embedded serious thought in popular fiction, a legacy that endures."
     },
     {
       "category": "书籍",
       "source": "纽约时报书评",
       "original_link": "https://www.nytimes.com/2023/05/22/books/review/machado-de-assis-dom-casmurro.html",
-      "title_cn": "书评：《堂卡斯穆罗》，马查多·德·阿西斯著",
+      "title_cn": "书评：《堂卡斯穆罗》，马沙多·德·阿西斯著",
       "title_en": "Book Review: ‘Dom Casmurro,’ by Machado de Assis",
-      "summary_cn": "这部巴西文学经典以不可靠叙述者本托的回忆展开，讲述他与青梅竹马卡皮图的爱恨纠葛。阿西斯用精密的细节与高超的模糊性，迫使读者在字里行间反复推敲：卡皮图究竟是否背叛了他？小说不仅是一个关于嫉妒与猜疑的故事，更是一场关于阅读本身的训练——教会我们以审慎的目光重读每一个细节，在叙述者的修辞迷宫中辨别真相与自欺。值得一读，因为它让读者亲身体验叙事如何塑造、扭曲并最终定义我们对现实的认知。",
-      "summary_en": "This Brazilian classic unfolds through the unreliable recollection of Bento, tracing his love and jealousy toward his childhood sweetheart Capitu. Machado de Assis employs precise detail and masterly obfuscation, forcing readers to scrutinize every line: did Capitu betray him? More than a tale of jealousy and suspicion, the novel is a training in reading itself—teaching us to reread with careful attention, navigating the narrator's rhetorical maze to distinguish truth from self-deception. It is worth reading because it lets readers experience firsthand how narrative shapes, distorts, and ultimately defines our perception of reality."
+      "summary_cn": "马沙多·德·阿西斯的《堂卡斯穆罗》是一部关于阅读与重读的杰作。小说以精密的细节和大师级的模糊叙事，邀请读者在字里行间反复推敲，审视记忆、嫉妒与真相的边界。这部巴西文学经典之所以值得看，在于它不提供确定答案，而是让读者在叙述者的自我辩护中学会怀疑与细读，体验文学如何以精巧的遮蔽揭示人性的复杂。",
+      "summary_en": "Machado de Assis's 'Dom Casmurro' is a masterpiece about reading and rereading. With precise detail and masterly obfuscation, the novel invites readers to scrutinize every line, examining the boundaries of memory, jealousy, and truth. This Brazilian classic is worth reading because it offers no definitive answers; instead, it teaches us to doubt and read closely through the narrator's self-defense, revealing how literature can illuminate human complexity through artful concealment."
     },
     {
       "category": "书籍",
       "source": "纽约时报书评",
       "original_link": "https://www.nytimes.com/2023/05/21/books/review-the-late-americans-brandon-taylor.html",
-      "title_cn": "书评：《晚期美国人》——布兰登·泰勒笔下的爱荷华城众生相",
+      "title_cn": "书评：《晚熟的人》，布兰登·泰勒著",
       "title_en": "Book Review: ‘The Late Americans,’ by Brandon Taylor",
-      "summary_cn": "布兰登·泰勒的新作《晚期美国人》将镜头对准爱荷华城的居民——有人享有特权，有人一无所有，但所有人都清楚自己的可能性正在收窄。小说以细腻而锋利的笔触，描绘了一群在阶级、欲望与艺术抱负之间挣扎的年轻人，揭示了当代美国梦的裂缝与幻灭。值得一读，因为它不仅是一部关于特定群体的故事，更是一面映照我们时代焦虑与希望的镜子。",
-      "summary_en": "Brandon Taylor’s novel turns its lens on Iowa City residents—some privileged, some not, but all aware that their possibilities are contracting. With prose both tender and sharp, it portrays a group of young people grappling with class, desire, and artistic ambition, exposing the fissures and disillusionment of the contemporary American dream. It is worth reading not only as a story of a particular community but as a mirror reflecting the anxieties and hopes of our time."
+      "summary_cn": "布兰登·泰勒的新作《晚熟的人》以爱荷华城为背景，围绕一群居民展开——有人享有特权，有人则没有，但所有人都意识到自己的可能性正在收窄。小说敏锐捕捉了当代青年在阶层、欲望与艺术追求之间的挣扎，揭示了美国梦叙事下个体命运的紧缩感。泰勒以细腻笔触描绘了这群人在亲密关系与职业选择中的焦虑与妥协，值得读者深入体会其对当代社会流动困境的深刻洞察。",
+      "summary_en": "Brandon Taylor's novel 'The Late Americans' is set in Iowa City and follows a group of residents—some privileged, some not—all aware that their possibilities are contracting. The novel acutely captures contemporary young people's struggles with class, desire, and artistic ambition, revealing the sense of constriction in individual destinies beneath the American Dream narrative. With delicate prose, Taylor portrays this group's anxieties and compromises in intimacy and career choices, offering readers a profound insight into the dilemmas of social mobility in contemporary society."
     },
     {
       "category": "书籍",
       "source": "纽约时报书评",
       "original_link": "https://www.nytimes.com/2023/05/20/books/best-martin-amis-books.html",
-      "title_cn": "马丁·艾米斯最佳书籍指南",
+      "title_cn": "马丁·艾米斯最佳作品指南",
       "title_en": "Martin Amis’s Best Books: A Guide",
-      "summary_cn": "这份指南梳理了英国文坛巨匠马丁·艾米斯十五部小说中的精华，展现其以机智与语言创造力著称的独特风格。艾米斯以犀利的社会观察、黑色幽默和实验性叙事闻名，作品涵盖《金钱》《伦敦场地》《时间箭》等经典。本指南为读者提供进入其文学世界的路径，揭示他如何以文字游戏和道德拷问捕捉时代精神，是理解这位当代重要小说家不可或缺的参考。",
-      "summary_en": "This guide distills the best of Martin Amis's fifteen novels, showcasing the wit and linguistic ingenuity that defined his style. Known for sharp social observation, black humor, and experimental narrative, Amis produced classics such as Money, London Fields, and Time's Arrow. The guide offers a path into his literary world, revealing how his wordplay and moral inquiry captured the spirit of his age, making it an essential reference for understanding this major contemporary novelist."
+      "summary_cn": "这份指南梳理了英国文坛巨匠马丁·艾米斯十五部小说中的精华，展现其以机智文风与语言创造力著称的文学世界。文章不仅帮助读者快速把握艾米斯创作脉络与风格演变，更揭示了其作品为何在当代英语文学中占据重要地位。对于想入门或重读艾米斯的读者，这是一份兼具洞察力与实用性的阅读地图。",
+      "summary_en": "This guide distills the essentials from Martin Amis’s fifteen novels, showcasing the wit and linguistic ingenuity that define his literary world. It helps readers quickly grasp the arc of his career and stylistic evolution while revealing why his work holds a significant place in contemporary English literature. For those new to Amis or revisiting his oeuvre, this is an insightful and practical reading map."
     },
     {
       "category": "书籍",
@@ -574,80 +574,8 @@
       "original_link": "https://www.nytimes.com/article/best-romance-books.html",
       "title_cn": "2024年最佳爱情小说（迄今）",
       "title_en": "The Best Romance Novels of 2024 (So Far)",
-      "summary_cn": "这份书单精选2024年上半年最令人心动的爱情小说，涵盖从甜蜜浪漫到火辣激情的多元风格，为寻求逃离现实的读者提供完美阅读指南。每本书都经过专业筛选，确保故事兼具情感深度与娱乐性，无论是渴望 swoon-worthy 的经典桥段，还是追求新鲜大胆的叙事视角，都能在此找到满足。值得一看的理由在于：它不仅是流行趋势的风向标，更帮助读者在快节奏生活中快速定位高质量的爱情故事，节省选书时间，直接进入沉浸式阅读体验。",
-      "summary_en": "This curated list highlights the most swoon-worthy romance novels of the first half of 2024, spanning from sweet and tender to steamy and passionate, offering the perfect reading guide for escapist readers. Each book has been professionally selected to ensure both emotional depth and entertainment value, whether you crave classic swoon-worthy tropes or fresh, bold narrative perspectives. It's worth reading because it serves not only as a trend indicator but also helps readers quickly locate high-quality love stories in a fast-paced world, saving time on book selection and diving straight into an immersive reading experience."
-    },
-    {
-      "category": "成长视频",
-      "source": "Huberman Lab (YouTube)",
-      "original_link": "https://www.youtube.com/shorts/Dq7gY9Q2lw4",
-      "title_cn": "运动如何提升身心能量并“消除”低动力状态",
-      "title_en": "HOW MOVEMENT INCREASES MENTAL & PHYSICAL ENERGY & “ERASES” LOW MOTIVATION",
-      "summary_cn": "这篇内容揭示了运动提升能量与动力的神经科学机制：大肌群运动通过脑-肾上腺轴触发肾上腺素释放，进而激活迷走神经并促使蓝斑核释放去甲肾上腺素，从而增强大脑警觉性、动机及运动皮层兴奋性，形成“越动越想动”的正反馈循环。文章强调运动本身不能替代学习，但能通过提升警觉性为认知活动创造最佳状态，并指出在睡眠、营养充足的前提下，只需几分钟中等强度热身即可打破低动力僵局，对克服拖延与提升专注力具有直接实操价值。",
-      "summary_en": "This post reveals the neuroscience behind how movement boosts energy and motivation: engaging large muscle groups triggers adrenaline release via brain-adrenal pathways, which activates the vagus nerve and prompts norepinephrine release from the locus coeruleus, enhancing alertness, motivation, and motor cortex excitability—creating a positive feedback loop where movement begets more movement. It clarifies that exercise alone doesn't make you smarter but primes the brain for learning by increasing alertness, and offers a practical takeaway: assuming adequate sleep and nutrition, just a few minutes of moderate-intensity warm-up can break the low-motivation cycle and restore both physical and mental energy."
-    },
-    {
-      "category": "成长视频",
-      "source": "Huberman Lab (YouTube)",
-      "original_link": "https://www.youtube.com/shorts/trXk1LZVaL0",
-      "title_cn": "你的筋膜是运动历史的地图，改变它就能获得更好的灵活性",
-      "title_en": "YOUR FASCIA IS A MAP OF YOUR MOVEMENT HISTORY & YOU CAN CHANGE IT TO ACHIEVE BETTER MOBILITY",
-      "summary_cn": "本期节目深入解析筋膜——这一对运动、感受和表现至关重要的结缔组织网络。节目探讨筋膜如何适应运动模式，并介绍简单有效的训练方案，可改善灵活性、体态、运动表现和健康衰老。内容涵盖动态与静态拉伸、跳绳、自我筋膜放松等几分钟即可完成的练习，有助于缓解下背、髋部和足部疼痛。节目还邀请多位筋膜专家分享见解，并辨析围绕筋膜的夸大说法，将其与微生物组和淋巴系统的发展历程类比。核心观点：筋膜系统强大且易于激活，能显著提升日常活动能力、减少疼痛、增强灵活性和能量水平。",
-      "summary_en": "In this episode, I explain the biology of fascia, the connective tissue network essential to how you move, feel, and perform. I discuss how fascia adapts to movement patterns and how training the fascial system with simple yet effective protocols improves mobility, posture, athletic performance, and healthy aging. I cover dynamic and static stretching, skipping, and self-myofascial release—practices taking just minutes that can help reduce pain, particularly in the lower back, hips, and feet. I also reference experts like @bill_parisi, @thereadystate, @thejillmiller, @carla.stecco, @athleanx, @fingermash, Dr. Langevin, and others, several of whom generously shared their time and knowledge. I address some of the wackier claims around fascia, comparing its current state to where the microbiome and lymphatic system were a few years ago—a combination of great science and practices alongside fringe views. Make no mistake, this is a powerful system, and accessing it properly takes little time but can bring tremendous health benefits: improved everyday movement, reduced pain, increased mobility and performance, and even higher baseline readiness and energy. You'll also learn amazing parallels between the fascia system and the nervous system in terms of how it can be changed in beneficial ways. #fasciaplasticity"
-    },
-    {
-      "category": "成长视频",
-      "source": "Huberman Lab (YouTube)",
-      "original_link": "https://www.youtube.com/watch?v=B4dLttZy77I",
-      "title_cn": "改善筋膜健康：提升活动度、缓解疼痛的科学方法与零成本工具",
-      "title_en": "Improve Fascia for Health, Mobility & Pain Relief",
-      "summary_cn": "本期节目深入解析筋膜的生物学机制——这一遍布全身的结缔组织网络如何影响活动度与运动表现。Huberman教授阐释筋膜可塑性（类似大脑神经可塑性）的原理，并分享动态末端拉伸、自我筋膜释放等零成本工具，帮助改善下背部、髋部与足部疼痛，提升姿势与灵活性。内容兼具科学深度与实操性，适合关注身体机能与疼痛管理的观众。",
-      "summary_en": "In this episode, Huberman explains the biology of fascia—the connective tissue network throughout the body that influences mobility and performance. He discusses fascial plasticity (akin to neuroplasticity) and shares zero-cost tools such as dynamic end-range stretching and self-myofascial release to reduce pain and improve mobility, particularly in the lower back, hips, and feet. A science-rich yet practical guide for anyone interested in physical function and pain management."
-    },
-    {
-      "category": "成长视频",
-      "source": "Huberman Lab (YouTube)",
-      "original_link": "https://www.youtube.com/shorts/vxlhv0Y9NG8",
-      "title_cn": "迷幻药真能让其他疗法更有效吗？",
-      "title_en": "DO PSYCHEDELICS IS THEY WORK TO MAKE OTHER THERAPIES MORE EFFECTIVE?",
-      "summary_cn": "迷幻药正成为精神健康领域的热点，但关键不在于药物本身，而在于它必须与严格的心理和行为治疗结合才能起效。本文梳理了四项核心发现：治疗前后中全程配合谈话治疗的必要性、特定人群（如双相或精神病史者）的安全风险、迷幻体验时长与脑可塑性窗口的关联，以及疗法标准化的迫切需求。还提醒读者：美国尚无迷幻药获FDA批准用于医疗，部分地方非刑罪化不等于合法。想了解迷幻药真实疗效与边界的人值得一看。",
-      "summary_en": "Psychedelics are a hot topic in mental health, but the key is not the drug alone—they only work when combined with rigorous talk and/or behavioral therapy before, during, and after. This piece outlines four core findings: the necessity of accompanying therapy throughout, safety risks for certain groups (e.g., those with bipolar or psychosis history), the link between journey duration and the window of brain plasticity, and the urgent need for therapy standardization. It also reminds readers that no psychedelic is yet FDA-approved for medical use in the US, and decriminalization in some places does not mean legality. Worth reading for anyone seeking a grounded understanding of psychedelics' real efficacy and limits."
-    },
-    {
-      "category": "成长视频",
-      "source": "Huberman Lab (YouTube)",
-      "original_link": "https://www.youtube.com/watch?v=MOSVyWCCFnQ",
-      "title_cn": " essentials：利用热情、驱动力与坚持实现终身成功 | Tony Hawk",
-      "title_en": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
-      "summary_cn": "传奇滑板手Tony Hawk在Huberman Lab Essentials中分享了他如何发现滑板、持续开发新动作的内在驱动力，以及从股骨骨折中恢复并重返540 McTwist的历程。他深入探讨了睡眠、营养与物理治疗在康复中的作用，并反思滑板文化的演变与推广公共滑板公园为何是他最自豪的事业。这期节目揭示了热情、坚持与科学恢复如何共同支撑终身成长，适合所有追求长期卓越的人观看。",
-      "summary_en": "In Huberman Lab Essentials, legendary skateboarder Tony Hawk discusses how he discovered skateboarding, the intrinsic drive behind his decades of continual progress, and his recovery from a broken femur—including setbacks, the role of sleep, nutrition, and physical therapy, and his return to the 540 McTwist. He also reflects on the evolution of skateboarding culture and why expanding access to public skateparks is his proudest work. This episode reveals how passion, persistence, and science-based recovery support lifelong growth, making it valuable for anyone pursuing long-term excellence."
-    },
-    {
-      "category": "成长视频",
-      "source": "Huberman Lab (YouTube)",
-      "original_link": "https://www.youtube.com/shorts/3SoIQKS3FP8",
-      "title_cn": "迷幻体验的持续时间决定后续大脑变化的时长 | Gül Dölen 博士",
-      "title_en": "DURATION OF A PSYCHEDELIC TRIP DETERMINES THE DURATION OF LATER BRAIN CHANGES | Dr. Gül Dölen",
-      "summary_cn": "迷幻药物如何用于治疗？加州大学伯克利分校神经可塑性专家 Gül Dölen 博士深入解析多巴胺、血清素与催产素在不同学习类型中的作用，揭示迷幻体验时长如何决定大脑变化的持久性。本期还明确讨论了不同年龄、心理健康状况及治疗环境下使用迷幻药的风险，并涵盖心理治疗、创伤治疗、中风康复等应用。无论你关注神经科学还是临床治疗，这都是一期不容错过的深度对话。",
-      "summary_en": "How can psychedelics be used therapeutically? Dr. Gül Dölen, a neuroplasticity expert at UC Berkeley, explores the roles of dopamine, serotonin, and oxytocin in different types of learning, revealing how the duration of a psychedelic trip determines the longevity of brain changes. The episode also clearly discusses risks based on age, mental health status, and therapy setting, and covers applications in psychotherapy, trauma therapy, stroke recovery, and more. A must-listen for anyone interested in neuroscience or clinical treatment."
-    },
-    {
-      "category": "成长视频",
-      "source": "Huberman Lab (YouTube)",
-      "original_link": "https://www.youtube.com/watch?v=P6OZG0k3w_U",
-      "title_cn": "迷幻药如何改变你的大脑｜Gül Dölen博士",
-      "title_en": "How Psychedelics Change Your Brain | Dr. Gül Dölen",
-      "summary_cn": "加州大学伯克利分校心理学家Gül Dölen深入解析迷幻药如何重新打开大脑的“关键期”，增强神经可塑性，并探讨多巴胺、血清素与催产素在不同学习类型中的作用。她不仅阐释了迷幻药辅助心理治疗、创伤恢复和中风康复的潜力，还根据年龄、心理健康状况和治疗环境明确了风险边界。这期对话为理解迷幻药的科学机制与安全使用提供了难得的专业视角。",
-      "summary_en": "UC Berkeley psychologist Dr. Gül Dölen explains how psychedelics reopen critical periods in the brain to enhance neuroplasticity, and explores the roles of dopamine, serotonin, and oxytocin in different types of learning. She discusses the therapeutic potential of psychedelic-assisted psychotherapy, trauma recovery, and stroke rehabilitation, while clearly outlining risks based on age, mental health status, and therapy setting. This conversation offers a rare expert perspective on the science and safe use of psychedelics."
-    },
-    {
-      "category": "成长视频",
-      "source": "Huberman Lab (YouTube)",
-      "original_link": "https://www.youtube.com/shorts/rmUBOdXRjSA",
-      "title_cn": "大脑改变的过程：神经可塑性",
-      "title_en": "THE PROCESS OF BRAIN CHANGE: NEUROPLASTICITY",
-      "summary_cn": "大脑如何通过刻意学习重塑自身？本文提炼了神经可塑性的关键步骤：从警觉、专注、刻意尝试到犯错、限时学习，再到充足睡眠（尤其是REM睡眠）巩固神经回路。作者强调错误是触发可塑性的核心，挫败感是必要但不充分条件，并补充了心理演练与间隔重复的辅助作用。这套流程为成年人主动优化学习效率提供了可操作的框架。",
-      "summary_en": "How does the brain rewire itself through deliberate learning? This piece distills the key steps of neuroplasticity: alertness, focus, deliberate attempts, error-making, time-limited bouts, and adequate sleep (especially REM) to consolidate neural circuits. The author stresses that errors drive plasticity, and frustration is necessary but not sufficient. Mental rehearsal and spacing repetitions further aid consolidation, offering an actionable framework for adults to optimize learning."
+      "summary_cn": "这份2024年迄今最佳爱情小说书单，专为渴望逃离现实的读者打造。精选作品兼具性感张力与令人心动的浪漫情节，涵盖多种子类型，既有新锐作家的惊艳之作，也有知名作者的稳定发挥。榜单不仅关注销量与口碑，更注重情感共鸣与叙事创新，帮助读者在快节奏生活中找到沉浸式的阅读体验。无论你偏爱慢热深情还是火花四溅的相遇，这份书单都能提供值得投入时间的优质选择，是年度爱情小说阅读的实用指南。",
+      "summary_en": "This list of the best romance novels of 2024 so far is curated for readers seeking an escapist love story. The selected titles combine sexy tension with swoon-worthy romance across various subgenres, featuring standout works from emerging authors as well as reliable releases from established names. The list goes beyond sales and buzz to prioritize emotional resonance and narrative innovation, helping readers find immersive reading experiences amid busy lives. Whether you prefer slow-burn depth or spark-filled encounters, this guide offers worthwhile picks and serves as a practical companion for romance reading in 2024."
     }
   ]
 }
